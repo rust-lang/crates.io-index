@@ -6,3 +6,4 @@
 {"name":"iter-scanb","vers":"0.2.0","deps":[],"cksum":"187f88ea7d2921ab17ba76b20cf4666b338ea2b9968cb1c21ca61fa14f343771","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2024-09-30T05:58:04Z"}
 {"name":"iter-scanb","vers":"0.3.0","deps":[],"cksum":"62135397ce16716862c3bae925ca91c282b83ba122e5b165021cb1dcc6a3454a","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2024-09-30T06:08:43Z"}
 {"name":"iter-scanb","vers":"0.3.1","deps":[],"cksum":"ed55b4e1e3c43e3e1238eafcf926a781d2e6ee39507c04c29833c01ea78309eb","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2024-10-19T09:25:20Z"}
+{"name":"iter-scanb","vers":"0.3.2","deps":[],"cksum":"3b929829e07e6c60e21fac72e016b430834a087d7bdf7e588bc38e42ee8779f0","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2026-11-30T19:48:58Z"}
