@@ -1,0 +1,1 @@
+{"name":"typefloat","vers":"0.1.0","deps":[{"name":"typenum","req":"^1.20.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"04664021bc5a4eb6c486964925a8668072173bda19fd763bd687d039b617ae71","features":{"consts":[],"default":["consts"]},"yanked":false,"rust_version":"1.85.0","pubtime":"2026-11-30T19:08:06Z"}
