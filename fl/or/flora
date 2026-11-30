@@ -1,1 +1,2 @@
 {"name":"flora","vers":"0.1.0","deps":[],"cksum":"f693741c668ce769e72b65297168b3c75f6b887e3e0d152eda56e98f23f07629","features":{},"yanked":false,"pubtime":"2026-11-10T18:14:04Z"}
+{"name":"flora","vers":"0.2.0","deps":[],"cksum":"4ff796e34c8f17eaf378877394f4b6f04dc2c35779d6edfc7f707aa57cce1b76","features":{"alloc":[],"color_code":[],"default":["color_code","direct_color","string"],"direct_color":[],"reset_default_color":[],"string":["alloc"]},"yanked":false,"pubtime":"2026-11-30T18:55:22Z"}
