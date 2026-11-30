@@ -8,3 +8,4 @@
 {"name":"pidfrees","vers":"0.2.1","deps":[],"cksum":"b039cde99b42a54f4f4c04d137ee5e19d6d81384ee7b836860817de36d236047","features":{"default":[],"f32":[]},"yanked":false,"pubtime":"2026-04-27T18:54:12Z"}
 {"name":"pidfrees","vers":"0.3.0","deps":[],"cksum":"26890f429b95a6373ddbc52502b3d441ca557c3595ee9304c65ab776a93181ca","features":{"default":[],"f32":[]},"yanked":false,"pubtime":"2026-07-25T21:46:38Z"}
 {"name":"pidfrees","vers":"0.4.0","deps":[],"cksum":"26ca1287e7549208da310c05233ddf3e648574cc9938d8de82a4c9d1129422b3","features":{"default":[],"f32":[]},"yanked":false,"pubtime":"2026-11-30T19:42:07Z"}
+{"name":"pidfrees","vers":"0.5.0","deps":[],"cksum":"123643472b87ce6e3eeacc3cfe1e79cc5707addc5bc82e557c1a44b4f5b5d384","features":{"default":["f64"],"f32":[],"f64":[]},"yanked":false,"pubtime":"2026-11-30T19:52:50Z"}
