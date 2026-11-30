@@ -6,3 +6,4 @@
 {"name":"obfus-rs","vers":"0.1.5","deps":[],"cksum":"2bf4a65118ec27581edf038ff0d2cba0b7cb0e5672fe079e37a1830b2b4d2640","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-11-29T22:09:01Z"}
 {"name":"obfus-rs","vers":"0.1.6","deps":[],"cksum":"0b26c2d6ae0f32133cfaa7a10719aafc0afa061cb47e982fa4ae0825f5c831c2","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-11-29T22:18:42Z"}
 {"name":"obfus-rs","vers":"0.1.7","deps":[],"cksum":"d02fe3f1b57809f5173871d54997aa9d985945f99a7a89777eb3b74398dbb2c7","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-11-29T22:32:04Z"}
+{"name":"obfus-rs","vers":"0.1.8","deps":[{"name":"criterion","req":"^0.8","features":["html_reports"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"f1a5b2d739623fe0f6b287ecae804c48ec13fc864ca55b948b75ee99aa71f223","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-11-30T16:47:39Z"}
