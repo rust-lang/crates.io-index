@@ -119,3 +119,4 @@
 {"name":"truce-utils","vers":"6.3.0","deps":[],"cksum":"c16c39b3d4b34d50004d7e0e752344bb0c048207528adc72ca7118391eb3140e","features":{},"yanked":false,"rust_version":"1.92","pubtime":"2026-07-18T15:36:19Z"}
 {"name":"truce-utils","vers":"7.0.0","deps":[],"cksum":"ea97358b4a18bb13a2a8849922514742f63de0a6a19b475e494e86113b8f1d3e","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-27T03:46:03Z"}
 {"name":"truce-utils","vers":"7.0.1","deps":[],"cksum":"83cb433916eeffe52417f7f67bd42637fa4f99f7b69678815f1e132c43b2d0d5","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-27T10:25:19Z"}
+{"name":"truce-utils","vers":"7.0.2","deps":[],"cksum":"b96b8fa1a8746c64649866c91f94553f773e27df2c7dd9a4e1832ef63ae789ea","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-30T13:31:42Z"}
