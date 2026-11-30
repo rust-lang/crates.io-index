@@ -1,0 +1,1 @@
+{"name":"hio_slab","vers":"0.1.0","deps":[{"name":"hio_trait","req":"^0.1.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"2fddc4446693c757da9657c4343a2f3b4db2bab49aed8034d6cdf74989259b10","features":{"default":["std"],"std":["hio_trait/std"]},"yanked":false,"rust_version":"1.92","pubtime":"2026-11-30T19:00:04Z"}
