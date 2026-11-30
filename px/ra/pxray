@@ -1,0 +1,1 @@
+{"name":"pxray","vers":"0.3.1","deps":[{"name":"clap","req":"^4.6.10","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"eecb2c10e7e8efe87921cd5f962245dcdca5bb3b95ee6696dee7f057263a7f14","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-29T17:19:38Z"}

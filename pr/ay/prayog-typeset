@@ -1,0 +1,1 @@
+{"name":"prayog-typeset","vers":"0.2.1","deps":[{"name":"ttf-parser","req":"^0.25","features":["std","opentype-layout"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"f1fa4f12a838d73eff5952dce4a878bedd0f23f52b37873bbc8ca4eb666d5d8a","features":{},"yanked":false,"pubtime":"2026-11-28T19:14:45Z"}

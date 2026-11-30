@@ -1,0 +1,1 @@
+{"name":"rs-reals2zeek","vers":"0.1.0","deps":[{"name":"zrip","req":"^0.8.20","features":["frame","ldm","simd","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8f07490fe868589244ad76f4a689bc98fc1f9b534e86565f93406b99ee3b1a23","features":{},"yanked":false,"pubtime":"2026-11-28T23:56:35Z"}
