@@ -11,3 +11,4 @@
 {"name":"vix-tags","vers":"2.0.2","deps":[],"cksum":"f7085dc3eca569b78d3c8921158cec9e19d8b9634f808a69b21a57169d082d52","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-11-07T20:02:30Z"}
 {"name":"vix-tags","vers":"2.1.0","deps":[],"cksum":"a67e67210f436339cc70a1254734e5b530ad5d4ce622f279e1cc646e49b41423","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-20T17:16:39Z"}
 {"name":"vix-tags","vers":"3.0.0","deps":[],"cksum":"dd7542604f75071fbc58d91e3440484e356b5429ec191a06ab88eacfc6869c72","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-24T20:53:40Z"}
+{"name":"vix-tags","vers":"3.1.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"d4b638bee03d3089358bb82f48ca2796064985720a09a96a85d39221086dbd49","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-30T11:51:41Z"}
