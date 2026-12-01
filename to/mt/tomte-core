@@ -1,0 +1,1 @@
+{"name":"tomte-core","vers":"0.0.1","deps":[{"name":"proptest","req":"^1.12.0","features":["alloc","no_std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"45c21e28d7a43d5714e543174793d9ee91fd4b17b05dc13466e5e791c33bf4bd","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-01T10:35:33Z"}
