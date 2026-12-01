@@ -6,3 +6,4 @@
 {"name":"or-die","vers":"1.4.0","deps":[],"cksum":"3d2861bfca9538865c9dd2ef24a1c40ac89850c3f752718aa4f86697ef46ae81","features":{"no-std":[]},"yanked":false,"pubtime":"2026-12-01T12:49:09Z"}
 {"name":"or-die","vers":"1.4.1","deps":[],"cksum":"4b85405d05ed7015af8eb25a838ab5446ee005a868ff63927fbfd94af820dc1f","features":{"no-std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-01T13:04:36Z"}
 {"name":"or-die","vers":"2.0.0","deps":[],"cksum":"247467893b96b84abdf80a5bea381d7aa37a543f4ca6218175729f3630e5bf70","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-01T13:15:02Z"}
+{"name":"or-die","vers":"2.0.1","deps":[],"cksum":"279fa18e74b6791239b3b577d6543e391a4311bfbc6c05953dbeaea543aee063","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-01T13:26:25Z"}
