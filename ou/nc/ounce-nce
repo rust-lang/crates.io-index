@@ -1,0 +1,1 @@
+{"name":"ounce-nce","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2.191","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"80f9a238154f832aae76aa713373c6a3d0c0c3f2a5a589df0d461f4c86c88292","features":{},"yanked":false,"pubtime":"2026-12-01T10:50:53Z"}
