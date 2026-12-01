@@ -1,0 +1,1 @@
+{"name":"forebay-core","vers":"0.1.0-rc.1","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"c61fd7c3361e4c43eadef6d7d2d17c088cd489faf69e0e10c5235df08d6da4aa","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-01T13:11:37Z"}
