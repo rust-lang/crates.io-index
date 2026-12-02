@@ -27,3 +27,4 @@
 {"name":"sunspec-models","vers":"0.5.24","deps":[],"cksum":"0fd3bbfe2f7451f9b6a74ee844a423b424347751e26af46e67ec26e743b35999","features":{},"yanked":false,"pubtime":"2025-07-12T19:16:11Z"}
 {"name":"sunspec-models","vers":"0.5.25","deps":[],"cksum":"854a19e4af809b2f7ab18a421ce5708f40aadb795951ae7b1fe5f572d66ef820","features":{},"yanked":false,"pubtime":"2025-07-15T18:44:34Z"}
 {"name":"sunspec-models","vers":"0.5.26","deps":[],"cksum":"08075056ecec8ea7b873f52cc13efdbc3fd4a44632faf494295a2c8ebcf5c45b","features":{},"yanked":false,"pubtime":"2025-07-15T19:01:42Z"}
+{"name":"sunspec-models","vers":"0.6.0","deps":[{"name":"roxmltree","req":"^0.21.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"0e35dd432ffc2f34ce6329400bc0d2a167570a25f6443ef51267da884f158cd7","features":{},"yanked":false,"pubtime":"2026-12-02T19:20:54Z"}
