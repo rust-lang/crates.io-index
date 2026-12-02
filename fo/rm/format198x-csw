@@ -1,1 +1,2 @@
 {"name":"format198x-csw","vers":"0.1.0","deps":[],"cksum":"46bb3dd3ed30167b24c5eef182e3c731d4a1a4217218f51f13c87b8a051922a2","features":{},"yanked":false,"pubtime":"2026-12-01T20:17:44Z"}
+{"name":"format198x-csw","vers":"0.2.0","deps":[{"name":"format198x-deflate","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d0b89769c30c111bb603788c16c0e462851fcb97af876b9ca138530bbef8afae","features":{},"yanked":false,"pubtime":"2026-12-02T09:34:14Z"}
