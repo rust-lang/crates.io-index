@@ -30,3 +30,4 @@
 {"name":"shiguredo_http11","vers":"2026.7.0-canary.0","deps":[],"cksum":"73445373e34765fcd2ef09b6f13802f6a1ce36ed9f9c6177e73b52b41becf897","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-07-08T03:48:19Z"}
 {"name":"shiguredo_http11","vers":"2026.7.0-canary.1","deps":[],"cksum":"85f458081d2fb977d788d319f1ff59106f7d133a3c395ff08b2891d7e052c5e3","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-07-10T03:37:43Z"}
 {"name":"shiguredo_http11","vers":"2026.7.0-canary.2","deps":[],"cksum":"c64998e8f4f4f520c6c9d409700af0b7b64cc98f5da3de71b0dc3fa14a2ddb44","features":{},"yanked":false,"rust_version":"1.93","pubtime":"2026-08-18T06:52:44Z"}
+{"name":"shiguredo_http11","vers":"2026.7.0-canary.3","deps":[],"cksum":"61a61239e1c29b3f52a2ed9268010f9fa51a13b3314155a3b8d13b46d06c683b","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-02T12:43:11Z"}
