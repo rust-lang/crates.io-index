@@ -1,1 +1,2 @@
 {"name":"KikoConf","vers":"0.0.1","deps":[],"cksum":"7efd1ab5d63538daea311573489b10e1747ac4e363f1cba34e61638fc8d6bc78","features":{},"yanked":false,"pubtime":"2026-12-02T11:51:45Z"}
+{"name":"KikoConf","vers":"0.0.2","deps":[{"name":"dirs","req":"^7.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0e67da9b6cfc81f38265445e89a4c86f3e49de1417521681ee848c3ddde51ec8","features":{},"yanked":false,"pubtime":"2026-12-02T18:44:57Z"}
