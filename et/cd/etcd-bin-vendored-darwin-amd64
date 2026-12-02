@@ -45,3 +45,4 @@
 {"name":"etcd-bin-vendored-darwin-amd64","vers":"3.5.35","deps":[],"cksum":"04d3d7cb748da3e6947cdec075251c642f5d8c323b0eac63321c98d709ba9b2c","features":{},"yanked":false,"pubtime":"2026-11-04T00:03:36Z"}
 {"name":"etcd-bin-vendored-darwin-amd64","vers":"3.6.16","deps":[],"cksum":"e42869d801a7aafe3310d3efad274971559ea7c0144fc2140a95f2b54e26b577","features":{},"yanked":false,"pubtime":"2026-11-04T00:05:18Z"}
 {"name":"etcd-bin-vendored-darwin-amd64","vers":"3.7.3","deps":[],"cksum":"38bf31f9e51fcd9f240a3b08a3c6553f77b16946ddcd3182d803432d372a6066","features":{},"yanked":false,"pubtime":"2026-11-04T00:06:54Z"}
+{"name":"etcd-bin-vendored-darwin-amd64","vers":"3.5.36","deps":[],"cksum":"1459426d32c198d88c7afa2728d7d6ce6c6295316039de55bfe86edd8bce99f2","features":{},"yanked":false,"pubtime":"2026-12-02T00:52:58Z"}
