@@ -20,3 +20,4 @@
 {"name":"neogeo-memcard","vers":"0.10.5","deps":[],"cksum":"39889d376facf5f65640a877ccb4eb1276d994a4edb2f05b68fa4a95e26a0324","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-26T00:23:28Z"}
 {"name":"neogeo-memcard","vers":"0.11.0","deps":[],"cksum":"45facfb0ca2150dfa8c3be05bb1518bb2ca1de7902eaf848369d6378c3739de3","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-26T06:57:12Z"}
 {"name":"neogeo-memcard","vers":"0.11.1","deps":[],"cksum":"94f7275371fa3d5ad28e16d5cc60fa78b1296c10c640bd6753eb30371f9c03e0","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-01T22:54:46Z"}
+{"name":"neogeo-memcard","vers":"0.11.2","deps":[],"cksum":"1a09e80c30924d5d641d2fb56b5fffc88e6d6d2ef39104209ba92f238fb88df5","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-02T00:54:45Z"}
