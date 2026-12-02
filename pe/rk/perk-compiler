@@ -1,1 +1,2 @@
 {"name":"perk-compiler","vers":"0.0.0","deps":[],"cksum":"7aae08bc6b9f5f0aa5db6f9fb89dac23828de79b459f763bfd878357d99637a9","features":{},"yanked":false,"pubtime":"2026-12-02T10:07:12Z"}
+{"name":"perk-compiler","vers":"0.1.0","deps":[{"name":"perk-config","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"76843e9957d76d8c8675b47de986d6b0feb8ff0139dda9c85f0fcd0bec5d159b","features":{},"yanked":false,"pubtime":"2026-12-02T13:04:49Z"}
