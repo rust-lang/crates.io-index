@@ -1,1 +1,2 @@
 {"name":"leylinedb","vers":"0.0.1-alpha.0","deps":[],"cksum":"06d2d14bca9304ccbf953784bf2993f7dc82ed42ab89a1582cc9400032ae56ba","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-02T01:22:57Z"}
+{"name":"leylinedb","vers":"0.1.0","deps":[{"name":"crucible-client-runtime-rust","req":"=0.10.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"da7480a6add4f8fb96cafce8c54c2eddef785992ee4bcf175ded66cb13a2612e","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-02T08:56:01Z"}
