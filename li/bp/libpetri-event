@@ -51,3 +51,4 @@
 {"name":"libpetri-event","vers":"12.0.0","deps":[],"cksum":"8cc08b7d7652f3938a6ab6268575974d1df04620b97eec95e9c82579499d6703","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-10T14:53:40Z"}
 {"name":"libpetri-event","vers":"12.1.0","deps":[],"cksum":"49a170095241bcc8895c759293e208a9050e2787c7df0f81e0d092172662cd41","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-26T14:18:56Z"}
 {"name":"libpetri-event","vers":"12.2.0","deps":[],"cksum":"5b1138acf6ad8c1904f24476049d1e6301d621d62aff8f430bdcba861dae19fc","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-01T18:26:25Z"}
+{"name":"libpetri-event","vers":"12.3.0","deps":[],"cksum":"f34be74857aa9ad7f3c4b264f3258875f3a613aac7e1d262429b12090cc0064c","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-02T19:41:15Z"}
