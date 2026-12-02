@@ -38,3 +38,4 @@
 {"name":"etcd-bin-vendored-linux-s390x","vers":"3.7.3","deps":[],"cksum":"fac1e555bee1f05fab069d28599a35475c5884c31285382dbacd41cb49b749d4","features":{},"yanked":false,"pubtime":"2026-11-04T00:07:05Z"}
 {"name":"etcd-bin-vendored-linux-s390x","vers":"3.5.36","deps":[],"cksum":"70fa080a1aec1ddc69546234b6995391b2144dd7a9c2a7e339aa0f49e7587148","features":{},"yanked":false,"pubtime":"2026-12-02T00:53:14Z"}
 {"name":"etcd-bin-vendored-linux-s390x","vers":"3.6.17","deps":[],"cksum":"c82913e5cd1c60846e0165d72a12272d17e5c40914c0cf59b5bce7201d4055d0","features":{},"yanked":false,"pubtime":"2026-12-02T00:58:44Z"}
+{"name":"etcd-bin-vendored-linux-s390x","vers":"3.7.4","deps":[],"cksum":"09741b12acea028ecc2bdf2953c0710687cab684209227b5c2a94ca51725d98b","features":{},"yanked":false,"pubtime":"2026-12-02T01:01:34Z"}
