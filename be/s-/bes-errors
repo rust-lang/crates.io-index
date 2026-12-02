@@ -1,1 +1,2 @@
 {"name":"bes-errors","vers":"0.0.0","deps":[],"cksum":"b0fed609dc25393cce4742ded07fc3aaf8ce59f21fdeda68855622a5bf2c1357","features":{},"yanked":false,"rust_version":"1.81.0","pubtime":"2026-12-02T04:18:47Z"}
+{"name":"bes-errors","vers":"0.1.0","deps":[{"name":"snafu","req":"^0.9.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c0ee41f09966b16c94cff95586c85d07269b6d5cf219d1b09ddf3216694cbe8a","features":{},"yanked":false,"rust_version":"1.81.0","pubtime":"2026-12-02T08:50:09Z"}
