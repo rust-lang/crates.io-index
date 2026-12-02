@@ -45,3 +45,4 @@
 {"name":"etcd-bin-vendored-linux-ppc64le","vers":"3.5.35","deps":[],"cksum":"3a583d863b5fea153d126799ef82ee8d6541042b62b379f96722e0f5b17cf773","features":{},"yanked":false,"pubtime":"2026-11-04T00:03:45Z"}
 {"name":"etcd-bin-vendored-linux-ppc64le","vers":"3.6.16","deps":[],"cksum":"b13a462b6c435c6c69fc1548bc65a916a5a09039e9bcb10e58b8ecf940252245","features":{},"yanked":false,"pubtime":"2026-11-04T00:05:27Z"}
 {"name":"etcd-bin-vendored-linux-ppc64le","vers":"3.7.3","deps":[],"cksum":"66b9715d862296fa9418fa18522e52fe477186aedf0e09bde4db63c5ee320b46","features":{},"yanked":false,"pubtime":"2026-11-04T00:07:03Z"}
+{"name":"etcd-bin-vendored-linux-ppc64le","vers":"3.5.36","deps":[],"cksum":"90cbbef3b728da29284b77086eecfea76f4a69ae600942b39599ed346871a186","features":{},"yanked":false,"pubtime":"2026-12-02T00:53:11Z"}
