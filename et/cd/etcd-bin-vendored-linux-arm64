@@ -47,3 +47,4 @@
 {"name":"etcd-bin-vendored-linux-arm64","vers":"3.7.3","deps":[],"cksum":"a9bb5ccbf5d4e24a957b7680a06f2697799b3b7037d588f1357e3081666fa13a","features":{},"yanked":false,"pubtime":"2026-11-04T00:07:01Z"}
 {"name":"etcd-bin-vendored-linux-arm64","vers":"3.5.36","deps":[],"cksum":"6fe4424748c86f8c777240c9e64c9c6299b76ccf9d402f64fa367dc67dad0f55","features":{},"yanked":false,"pubtime":"2026-12-02T00:53:08Z"}
 {"name":"etcd-bin-vendored-linux-arm64","vers":"3.6.17","deps":[],"cksum":"73118a9f597a94634313259eb745c5c327e2caed01f8d832ea28183882743ec6","features":{},"yanked":false,"pubtime":"2026-12-02T00:58:38Z"}
+{"name":"etcd-bin-vendored-linux-arm64","vers":"3.7.4","deps":[],"cksum":"f2bf6c2605e3a4ed95e43afd20deb7ee6abf937b5f39fc6e90b0010ebf725726","features":{},"yanked":false,"pubtime":"2026-12-02T01:01:28Z"}
