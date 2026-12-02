@@ -23,3 +23,4 @@
 {"name":"wasmrt-core","vers":"3.0.0","deps":[],"cksum":"00a12c64a88893b07a7421042ab986313b93a6442fafbaf93cac04b6025eb25f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-25T19:07:23Z"}
 {"name":"wasmrt-core","vers":"4.0.0","deps":[],"cksum":"b795cb729ee94a2407865a25438d48f21e6f04c0fac56f87d429134be51ec7aa","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-30T16:10:18Z"}
 {"name":"wasmrt-core","vers":"4.1.0","deps":[],"cksum":"40b0656e7657784468a6a7a2922102722201f2d55d8f269d31e8b576421797a2","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-30T20:26:24Z"}
+{"name":"wasmrt-core","vers":"5.0.0","deps":[],"cksum":"8cc55895f0dfcd836f2f77d1faefca8fe451dcf93016f67468036cf16d50b79b","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-02T21:16:16Z"}
