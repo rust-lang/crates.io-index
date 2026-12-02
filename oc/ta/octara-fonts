@@ -14,3 +14,4 @@
 {"name":"octara-fonts","vers":"0.0.14","deps":[],"cksum":"196744517089008586e3a70e6a7826c8a447d22bd511d471e0f397f457f7e01c","features":{"cjk":[],"default":["cjk"]},"yanked":true,"rust_version":"1.100","pubtime":"2026-11-29T07:36:41Z"}
 {"name":"octara-fonts","vers":"0.0.15","deps":[],"cksum":"3de66abd117ede53cfff867ad149005283e994c182c6ee810bf4375cce84f284","features":{"cjk":[],"default":["cjk"]},"yanked":true,"rust_version":"1.100","pubtime":"2026-11-29T08:17:46Z"}
 {"name":"octara-fonts","vers":"0.1.10","deps":[],"cksum":"bb0f0a512df32b982511a1b4050fd4651da2924c05b0b3c914dd055cb4a09a87","features":{"cjk":[],"default":["cjk"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-01T23:05:41Z"}
+{"name":"octara-fonts","vers":"0.1.11","deps":[],"cksum":"00e4bf0eda943f612d5532b2056db34ab0728dec81cb8b15f7cf0b0b01bb0eba","features":{"cjk":[],"default":["cjk"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-02T01:00:04Z"}
