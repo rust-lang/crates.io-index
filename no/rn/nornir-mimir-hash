@@ -1,0 +1,1 @@
+{"name":"nornir-mimir-hash","vers":"0.1.0","deps":[{"name":"lblake3","req":"^0.3.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"239c5ab321af293b7496eeed99a9dad5c176204fb0b6456cb8b048d374692558","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-03T18:22:30Z"}
