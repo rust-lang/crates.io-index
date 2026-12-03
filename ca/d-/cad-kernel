@@ -37,3 +37,4 @@
 {"name":"cad-kernel","vers":"0.29.1","deps":[],"cksum":"8d9ba2fe99d0089f29eff2d9fb1b296733c251474bc57a785276b7ac2fd6dbe3","features":{},"yanked":false,"pubtime":"2026-11-30T20:11:23Z"}
 {"name":"cad-kernel","vers":"0.30.0","deps":[],"cksum":"3c1def8c69845f6457730dd67253c4e65a5fa05d600a706614c098846583cdb4","features":{},"yanked":false,"pubtime":"2026-12-01T22:09:25Z"}
 {"name":"cad-kernel","vers":"0.31.0","deps":[],"cksum":"22337d69cec1135b3530fcd6e3899e306acfa43683dcb52cf5622e9f56fa0550","features":{},"yanked":false,"pubtime":"2026-12-02T22:31:40Z"}
+{"name":"cad-kernel","vers":"0.32.0","deps":[{"name":"nalgebra","req":"^0.35","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"9818287e719eaf3a982c8172235f078d39359c7c040bc319276103d691dd19f8","features":{"slow":[]},"yanked":false,"pubtime":"2026-12-03T23:14:31Z"}
