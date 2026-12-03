@@ -1,0 +1,1 @@
+{"name":"axross-buddy-media","vers":"0.1.1","deps":[{"name":"image","req":"^0.25.10","features":["jpeg","png","bmp"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"a999f591564ab5b2f97e56fe56877a2e016230914db582fba4fc5b05cc7bb23e","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-03T13:32:08Z"}
