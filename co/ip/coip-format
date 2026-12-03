@@ -1,2 +1,2 @@
-{"name":"coip-format","vers":"0.1.0","deps":[],"cksum":"20815e9863aff0379c71b7c836983d754283d8e372450ded638b6640e3bd978c","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-03T03:10:37Z"}
-{"name":"coip-format","vers":"0.2.0","deps":[],"cksum":"7323e08a4eba2b39835cfc2fe5c9b140023c0112353c9c702bb520d583c32d21","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-03T11:04:46Z"}
+{"name":"coip-format","vers":"0.1.0","deps":[],"cksum":"20815e9863aff0379c71b7c836983d754283d8e372450ded638b6640e3bd978c","features":{"default":["std"],"std":[]},"yanked":true,"rust_version":"1.85","pubtime":"2026-12-03T03:10:37Z"}
+{"name":"coip-format","vers":"0.2.0","deps":[],"cksum":"7323e08a4eba2b39835cfc2fe5c9b140023c0112353c9c702bb520d583c32d21","features":{"default":["std"],"std":[]},"yanked":true,"rust_version":"1.85","pubtime":"2026-12-03T11:04:46Z"}
