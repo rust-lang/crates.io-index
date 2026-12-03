@@ -1,3 +1,4 @@
 {"name":"noonoo-net","vers":"0.20.0","deps":[],"cksum":"ef9fd4d4d31d16e0a61660d3d0306232dd7ebd77578bf80e89009f3495e509aa","features":{"default":["std"],"http":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-20T10:47:14Z"}
 {"name":"noonoo-net","vers":"0.20.1","deps":[],"cksum":"c3dca4c316e68fb212d5ec41ee26a0a7df12b0ea4b0265a7d06169e0a9ba7008","features":{"default":["std"],"http":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-02T22:19:59Z"}
 {"name":"noonoo-net","vers":"0.20.2","deps":[],"cksum":"9dfe8ddab60f526155653896410665816746bd7502f4247e42cd897f4e665f7b","features":{"default":["std"],"http":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-03T02:29:52Z"}
+{"name":"noonoo-net","vers":"0.21.0","deps":[],"cksum":"151fcabd336ae889c25dbf4eeca90c6b2b9994e8e8ba69f34edfb5e5ea7ab4fd","features":{"default":["std"],"http":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-03T03:22:32Z"}
