@@ -1,1 +1,2 @@
 {"name":"leptoskit_plugin_health","vers":"0.0.0","deps":[],"cksum":"71a954c681e2d473e800d2a0dd49d5d1fcf378d12df67e4a5607e8c2eadb2535","features":{},"yanked":false,"pubtime":"2026-11-28T11:36:13Z"}
+{"name":"leptoskit_plugin_health","vers":"0.4.0","deps":[{"name":"leptoskit_bridge","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5d305df4c3ef5ace34513357e88bf33742c3a1fb95cb4a2c35b5cc67f42e586d","features":{"guest":["leptoskit_bridge/guest"]},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-03T08:09:32Z"}
