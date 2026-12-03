@@ -1,2 +1,2 @@
-{"name":"nibe","vers":"0.1.0","deps":[{"name":"wesl","req":"^0.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d1ad49b3e2baa9a441b0da80e3fbd9939acc23991cf29ca71f66b741a0af4ef7","features":{},"yanked":false,"pubtime":"2026-12-02T21:02:23Z"}
+{"name":"nibe","vers":"0.1.0","deps":[{"name":"wesl","req":"^0.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d1ad49b3e2baa9a441b0da80e3fbd9939acc23991cf29ca71f66b741a0af4ef7","features":{},"yanked":true,"pubtime":"2026-12-02T21:02:23Z"}
 {"name":"nibe","vers":"0.2.0","deps":[],"cksum":"c3755ac0bfc73f15bbd083a94994e752ef415d20b88297b761f84d3ff16f2708","features":{},"yanked":false,"pubtime":"2026-12-03T04:00:18Z"}
