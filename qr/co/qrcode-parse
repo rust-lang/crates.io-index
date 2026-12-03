@@ -3,3 +3,4 @@
 {"name":"qrcode-parse","vers":"2.1.1","deps":[],"cksum":"1ae80b5d21e40035a88f449e2031985522de0d6a2c16bbfacc75b983698bf731","features":{"default":[],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-09-16T04:10:21Z"}
 {"name":"qrcode-parse","vers":"2.2.0","deps":[],"cksum":"674b81fb75c3ae22430804961c50286c35312e278ae729499fa4cf4e1367b77a","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-10-05T02:42:54Z"}
 {"name":"qrcode-parse","vers":"2.2.1","deps":[],"cksum":"65daafa63c2cec9dcdf31eb25fb7f1ebc8ef1c40f527b057f19d36c70338d02d","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-12-01T19:43:56Z"}
+{"name":"qrcode-parse","vers":"2.2.2","deps":[],"cksum":"16f6ad99b08bede1e141ba6647666a33660be4e078468b0f0f5ad7ffe3dec98e","features":{"default":[],"std":[]},"yanked":false,"pubtime":"2026-12-03T03:58:53Z"}
