@@ -1,2 +1,3 @@
 {"name":"exploidus-nano","vers":"0.1.0","deps":[],"cksum":"9067dcce7a6d549d9337540f2650f49ae67b335ce3ee590013a49a1acb329789","features":{"baremetal":[],"default":[],"uefi":[]},"yanked":false,"pubtime":"2026-11-30T04:37:58Z"}
 {"name":"exploidus-nano","vers":"0.2.0","deps":[],"cksum":"e491115291c782607078e8084b4c01d1542c85a8681dabe398ef6c569b1ef8c7","features":{"arm64":[],"baremetal":[],"default":[],"riscv64":[],"uefi":[]},"yanked":false,"pubtime":"2026-12-02T03:55:59Z"}
+{"name":"exploidus-nano","vers":"0.2.1","deps":[],"cksum":"f183a6acc9d2979bfa13bd1e003f4384fd59a9b5857c16bdec074d22736c4f7d","features":{"arm64":[],"baremetal":[],"default":[],"riscv64":[],"uefi":[]},"yanked":false,"pubtime":"2026-12-03T05:06:17Z"}
