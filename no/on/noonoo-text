@@ -1,2 +1,3 @@
 {"name":"noonoo-text","vers":"0.20.0","deps":[],"cksum":"2effc94d0617cfa1a1299a1f7eadfc60e373621271cd6d08539b82a225e4129d","features":{"default":["std"],"parley":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-20T10:16:36Z"}
 {"name":"noonoo-text","vers":"0.20.1","deps":[],"cksum":"47702098c2ebe8a98b2ffd2a05fbe1466eabdf81e4779192132c7b412873504b","features":{"default":["std"],"parley":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-02T22:20:00Z"}
+{"name":"noonoo-text","vers":"0.20.2","deps":[],"cksum":"b2a1729d9056d46c74195a00fa59b8c2d764ed18c7ba415902db0623ef6655e4","features":{"default":["std"],"parley":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-03T02:29:53Z"}
