@@ -1,1 +1,2 @@
 {"name":"iron-platform","vers":"0.0.0","deps":[],"cksum":"7d81463cb165d58c40f0555cb990c191dda1246257d0bb0231cfb37d9fcf4726","features":{},"yanked":false,"pubtime":"2026-12-03T17:27:09Z"}
+{"name":"iron-platform","vers":"0.1.0","deps":[{"name":"wasm-bindgen-test","req":"=0.3.79","features":[],"optional":false,"default_features":true,"target":"cfg(target_arch = \"wasm32\")","kind":"dev"}],"cksum":"7cf940db08696952a7a60e949f1f4e6e92215b784d98d80b77d4573f92e71e38","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-03T23:13:53Z"}
