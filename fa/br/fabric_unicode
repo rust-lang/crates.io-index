@@ -1,1 +1,2 @@
 {"name":"fabric_unicode","vers":"0.1.56","deps":[],"cksum":"f48bdef292d223665713cf203ccf2e988961cbe3fabf55c60d4f7ecb8ab616ea","features":{"bidi":[],"scripts":[]},"yanked":false,"pubtime":"2026-12-02T18:23:47Z"}
+{"name":"fabric_unicode","vers":"0.1.57","deps":[],"cksum":"433276da60aee1fa5d391ba846dd7e856e97601ac248210293cbb1501e0e580d","features":{"bidi":[],"normalization":[],"scripts":[]},"yanked":false,"pubtime":"2026-12-03T21:07:42Z"}
