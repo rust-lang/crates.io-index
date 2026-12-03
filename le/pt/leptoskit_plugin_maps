@@ -1,1 +1,2 @@
 {"name":"leptoskit_plugin_maps","vers":"0.0.0","deps":[],"cksum":"0835e19e4746316f21b555f59872ffcdc0762da1a7a5ea7e44c057663e902271","features":{},"yanked":false,"pubtime":"2026-11-09T08:34:50Z"}
+{"name":"leptoskit_plugin_maps","vers":"0.4.0","deps":[{"name":"leptoskit_bridge","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c4e8766f325e4d702a4c611eec67a960fa089c011f956fd6f693741fb9607f52","features":{"guest":["leptoskit_bridge/guest"]},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-03T08:09:35Z"}
