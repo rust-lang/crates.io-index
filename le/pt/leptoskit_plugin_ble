@@ -1,1 +1,2 @@
 {"name":"leptoskit_plugin_ble","vers":"0.0.0","deps":[],"cksum":"a7c3eaa001448220563679b064e65f944b264b43583933bb25241154d97c8c5e","features":{},"yanked":false,"pubtime":"2026-11-28T11:26:03Z"}
+{"name":"leptoskit_plugin_ble","vers":"0.4.0","deps":[{"name":"leptoskit_bridge","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"96ea9cd20e5095c577d03cc32c42bb0863dde9c26db28554c2fe8c4cf4d937de","features":{"guest":["leptoskit_bridge/guest"]},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-03T08:09:28Z"}
