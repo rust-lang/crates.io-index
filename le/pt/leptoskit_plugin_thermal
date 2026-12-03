@@ -1,1 +1,2 @@
 {"name":"leptoskit_plugin_thermal","vers":"0.0.0","deps":[],"cksum":"c71519a895961aa85ccdfa3beab2f2759f11d8eeb36739dfcfb11c15cdc6d256","features":{},"yanked":false,"pubtime":"2026-11-28T11:46:23Z"}
+{"name":"leptoskit_plugin_thermal","vers":"0.4.0","deps":[{"name":"leptoskit_bridge","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"bd44227cdf9b706075610c8284efe72ed8ac3d0c75275deded5e75e4e05e64d0","features":{"guest":["leptoskit_bridge/guest"]},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-03T08:09:39Z"}
