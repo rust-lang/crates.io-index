@@ -1,0 +1,1 @@
+{"name":"dcat-rust","vers":"0.1.0","deps":[{"name":"admin-core","req":"^0.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"366697fdab8b066d41a89b43c2dff92be50157be438d11fb731bbea122804ac1","features":{"default":[],"xlsx":["admin-core/xlsx"]},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-03T14:24:01Z"}
