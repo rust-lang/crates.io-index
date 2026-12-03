@@ -1,2 +1,3 @@
 {"name":"yip-transport","vers":"0.1.0","deps":[{"name":"yip-wire","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ff6a0ec2c4de3fd4213467e5b29f373e77e8f32e55973701191a45f18a2e4cac","features":{},"yanked":false,"rust_version":"1.89.0","pubtime":"2026-10-27T21:03:17Z"}
 {"name":"yip-transport","vers":"0.2.0","deps":[],"cksum":"da02cf3c44a0fcc66559b8455aeaeaa8759ac7f7847b15087fb1028265268f7a","features":{},"yanked":false,"rust_version":"1.89.0","pubtime":"2026-11-28T18:56:22Z"}
+{"name":"yip-transport","vers":"0.2.1","deps":[],"cksum":"44395e6dfeb6b9a7e57cd0380b0fca595b3566e6881bc9545cd2d79b74558c80","features":{},"yanked":false,"rust_version":"1.89.0","pubtime":"2026-12-03T18:57:05Z"}
