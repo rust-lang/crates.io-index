@@ -1,0 +1,1 @@
+{"name":"tanny-cli","vers":"0.4.0","deps":[{"name":"clap","req":"^4.5","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ee6e23a82a3de274efe427c92cc2e7ee5e5a6d074319341aaa5b126b99c7129c","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-03T06:59:04Z"}
