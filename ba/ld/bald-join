@@ -1,0 +1,1 @@
+{"name":"bald-join","vers":"1.0.0","deps":[{"name":"rayon","req":"^1.12.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"bald-rayon"}],"cksum":"d05a713fc38e09b1251ccd6dce78d7e2dca1c4f231880e33fd4afd0df985539e","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T17:50:02Z"}
