@@ -59,3 +59,4 @@
 {"name":"cosmwasm-core","vers":"3.0.11","deps":[],"cksum":"9c3dea9ae63d472e351b5bc7a7864c605fcd19bb09e0bab418f331bdaedcbf1d","features":{},"yanked":false,"rust_version":"1.82","pubtime":"2026-10-08T13:20:04Z"}
 {"name":"cosmwasm-core","vers":"2.3.6","deps":[],"cksum":"a3dcbca9ca4a9851d8e46f2870d4944e74b27f4eba1405f1d15fbd2ea5b68d49","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-10-08T16:29:12Z"}
 {"name":"cosmwasm-core","vers":"2.2.11","deps":[],"cksum":"a73843e7634cf3fa94bd000a2e5610a87d9bfe184fc5ae72bb1ebd19d72b3852","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-10-08T17:12:08Z"}
+{"name":"cosmwasm-core","vers":"2.2.12","deps":[],"cksum":"dd1c2c6f9f9190336fb7b62a2c14ef3f30bedc1cb9ff52c51ccd214d82c4ecbd","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-04T23:08:06Z"}
