@@ -5,4 +5,4 @@
 {"name":"octara-kernel","vers":"0.1.12","deps":[],"cksum":"f5eb6eecbe977c6953d71ad8fadd54e8a6a82f5f4836b6bd563bfa4c931ffd34","features":{"default":["vm-arena"],"vm-arena":[]},"yanked":true,"rust_version":"1.100","pubtime":"2026-12-02T04:13:16Z"}
 {"name":"octara-kernel","vers":"0.1.13","deps":[],"cksum":"9c643fb4b4e3059941ca8ab0a0db4f5aa32aa9db86ad24485b5090e351aaff82","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-02T17:32:45Z"}
 {"name":"octara-kernel","vers":"0.1.14","deps":[],"cksum":"7db7171f774aa64f395cdee933db8fea2ba3877295b33ad0edeec7c6170071cb","features":{},"yanked":true,"rust_version":"1.100","pubtime":"2026-12-02T23:08:42Z"}
-{"name":"octara-kernel","vers":"0.1.15","deps":[],"cksum":"1082123c288b04d1fce1cca3fe44c3e6c7538ef9ec478a7ac7513ca411a22bb8","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-02T23:37:24Z"}
+{"name":"octara-kernel","vers":"0.1.15","deps":[],"cksum":"1082123c288b04d1fce1cca3fe44c3e6c7538ef9ec478a7ac7513ca411a22bb8","features":{},"yanked":true,"rust_version":"1.100","pubtime":"2026-12-02T23:37:24Z"}
