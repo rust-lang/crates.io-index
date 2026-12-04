@@ -1,0 +1,1 @@
+{"name":"anvil-md","vers":"0.1.0","deps":[{"name":"serde_json","req":"^1","features":["float_roundtrip","preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"3449d36f37127e65e2d6997355334ba04617474e7b78a72e807c92b0f7c9d90e","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-04T06:13:43Z"}
