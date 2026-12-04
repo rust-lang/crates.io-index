@@ -122,3 +122,4 @@
 {"name":"wasi-preview1-component-adapter-provider","vers":"36.0.24","deps":[],"cksum":"02a323cc00265f0d6f0950f8b18d9179d211de7dca3aaa6a123d25c7e21c79ae","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-04T20:18:02Z"}
 {"name":"wasi-preview1-component-adapter-provider","vers":"50.0.4","deps":[],"cksum":"437f8ba76e6b6a4450459cdf3be6613279d8214436b1c7a5e7c9b68908a0f6f7","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-04T20:49:42Z"}
 {"name":"wasi-preview1-component-adapter-provider","vers":"51.0.1","deps":[],"cksum":"3a9727307af907eb1102f5ffe7390a59f9491f67a01750fdba0f52408df14308","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-04T20:56:38Z"}
+{"name":"wasi-preview1-component-adapter-provider","vers":"48.0.11","deps":[],"cksum":"7716d0fc78a33c00db37d7799da82c92a3faebcc9b40fb19dfe0aa2cfdeb4715","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-04T20:58:01Z"}
