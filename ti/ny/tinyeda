@@ -1,0 +1,1 @@
+{"name":"tinyeda","vers":"0.1.0","deps":[{"name":"miniz_oxide","req":"^0.8","features":["with-alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"602f7e784f3fdc16cc8432f9e8516853f9d6d004843eebd12d5f30e5fe103795","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-04T22:55:45Z"}
