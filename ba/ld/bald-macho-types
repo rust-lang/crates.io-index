@@ -1,0 +1,1 @@
+{"name":"bald-macho-types","vers":"1.0.0","deps":[{"name":"bytemuck","req":"^1.25.1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0b415be3423af9f30ec96239d1e855ce7698879021a3b1fd89e2632c68e99011","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T20:00:02Z"}
