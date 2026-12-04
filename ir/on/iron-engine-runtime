@@ -1,2 +1,2 @@
-{"name":"iron-engine-runtime","vers":"0.0.0","deps":[],"cksum":"2ed22cea110e0d168b79085dea652ad56b5c0fd2a6eef877e6685f6f1c7f13de","features":{},"yanked":false,"pubtime":"2026-12-03T15:55:34Z"}
+{"name":"iron-engine-runtime","vers":"0.0.0","deps":[],"cksum":"2ed22cea110e0d168b79085dea652ad56b5c0fd2a6eef877e6685f6f1c7f13de","features":{},"yanked":true,"pubtime":"2026-12-03T15:55:34Z"}
 {"name":"iron-engine-runtime","vers":"0.1.0","deps":[{"name":"wasm-bindgen-test","req":"=0.3.79","features":[],"optional":false,"default_features":true,"target":"cfg(target_arch = \"wasm32\")","kind":"dev"}],"cksum":"3d13c545e0f354cd4340a07dffd67786a97589ef283dbacd70f0c4279998973b","features":{"distributed":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-03T23:13:40Z"}
