@@ -97,3 +97,4 @@
 {"name":"wasmtime-internal-wmemcheck","vers":"51.0.0","deps":[],"cksum":"06f6926404651cb7e3ea37cc03f171149da642250b3205230b3f33887a9fad32","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-11-20T16:23:32Z"}
 {"name":"wasmtime-internal-wmemcheck","vers":"36.0.24","deps":[],"cksum":"effd5b6b39948b8eab6c307709c527b3ef45106fe5d8684cc94981250977b5c8","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-04T20:05:58Z"}
 {"name":"wasmtime-internal-wmemcheck","vers":"50.0.4","deps":[],"cksum":"b0c84231dc00142a4645c05b0d2f23348a69f0ecec1141667a7a9d0a9d5555ef","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-04T20:48:33Z"}
+{"name":"wasmtime-internal-wmemcheck","vers":"51.0.1","deps":[],"cksum":"3e016aa01d235a92b25da5eab25c18d7abb3e6b858767274bc1164ce6f5830c9","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-04T20:55:31Z"}
