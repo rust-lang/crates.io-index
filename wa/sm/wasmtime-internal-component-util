@@ -97,3 +97,4 @@
 {"name":"wasmtime-internal-component-util","vers":"51.0.0","deps":[],"cksum":"df5c080e39583056af5ed1a31d3909f35abc4d9b39b99dd90d944aae5e881844","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-11-20T16:22:56Z"}
 {"name":"wasmtime-internal-component-util","vers":"36.0.24","deps":[],"cksum":"4ff284f63ac5ff7347602b2e941b8c1cb6f8cec389b4f7f7ba109d2b96799202","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-04T20:05:44Z"}
 {"name":"wasmtime-internal-component-util","vers":"50.0.4","deps":[],"cksum":"37825b5597cb8e708468dcb3529b421e1de90eed8cc2e61448c6df210294bfb3","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-04T20:48:00Z"}
+{"name":"wasmtime-internal-component-util","vers":"51.0.1","deps":[],"cksum":"56db007f81976ef523c554928318e1ec5cb1e65247f9c964a9f223cab063d99e","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-04T20:54:58Z"}
