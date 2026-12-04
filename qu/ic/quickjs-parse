@@ -33,3 +33,4 @@
 {"name":"quickjs-parse","vers":"0.16.8","deps":[],"cksum":"e5ea9d23fb4e9a6430aed1539c25df43ac4b34095b5495352ebea13ac3916ef2","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T13:27:24Z"}
 {"name":"quickjs-parse","vers":"0.16.9","deps":[],"cksum":"bcf680359f17ffdb1ec9757cc9696fb61c9dac801414d228929ebff20d21bf08","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T15:12:03Z"}
 {"name":"quickjs-parse","vers":"0.17.0","deps":[],"cksum":"b0fae379638ce27dae3a8cbe2594c9fa7ebe49030e083a6daea72c3d894bb017","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T22:55:03Z"}
+{"name":"quickjs-parse","vers":"0.17.1","deps":[],"cksum":"7cf49ccf1cbc9a2a482868428eabfd04127f981aa8f6b4c6399977171169ce01","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T23:35:49Z"}
