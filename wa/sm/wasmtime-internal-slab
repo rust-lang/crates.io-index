@@ -45,3 +45,4 @@
 {"name":"wasmtime-internal-slab","vers":"36.0.21","deps":[],"cksum":"2652fc800965c03acb4e5a2a2bb0ce52650a1f1b3d23e91cd3f65ebafbd68ff0","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-11-16T20:51:03Z"}
 {"name":"wasmtime-internal-slab","vers":"36.0.22","deps":[],"cksum":"74593ee7303b7194054269f0ac76a780d84c804c192de9820d85ea790059b461","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-11-19T17:02:48Z"}
 {"name":"wasmtime-internal-slab","vers":"36.0.23","deps":[],"cksum":"638a2cff31ff9f6aab12dfed712518af4974f6264d92e84c6b69c49895217916","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-11-19T19:38:03Z"}
+{"name":"wasmtime-internal-slab","vers":"36.0.24","deps":[],"cksum":"29dbc46600e67cf88b7090ea59c8d51ee719f3fdf307f2edf2bed9167fa47017","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-04T20:05:42Z"}
