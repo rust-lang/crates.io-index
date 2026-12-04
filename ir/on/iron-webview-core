@@ -1,2 +1,2 @@
-{"name":"iron-webview-core","vers":"0.0.0","deps":[],"cksum":"02e178402baa7300f879d454f13cca14d41959822fb956419a67a9cf646bbc71","features":{},"yanked":false,"pubtime":"2026-12-03T20:15:11Z"}
+{"name":"iron-webview-core","vers":"0.0.0","deps":[],"cksum":"02e178402baa7300f879d454f13cca14d41959822fb956419a67a9cf646bbc71","features":{},"yanked":true,"pubtime":"2026-12-03T20:15:11Z"}
 {"name":"iron-webview-core","vers":"0.1.0","deps":[{"name":"wasm-bindgen-test","req":"=0.3.79","features":[],"optional":false,"default_features":true,"target":"cfg(target_arch = \"wasm32\")","kind":"dev"}],"cksum":"bffd9cd79092f062a59a3dcd3f305175f891783fa1f8151eacf1c48f31c72890","features":{"default":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-03T23:13:57Z"}
