@@ -259,3 +259,4 @@
 {"name":"cranelift-codegen-shared","vers":"0.123.24","deps":[],"cksum":"63ec81f00c3dcc5044537510e101904f541e0ac504f5443e3e3fe38451f6c38c","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-04T20:04:58Z"}
 {"name":"cranelift-codegen-shared","vers":"0.137.4","deps":[],"cksum":"d551c69e6c47a3dcf7eb14311b33536cada4d77ada4b5c051f6691ff09f44e9c","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-04T20:47:30Z"}
 {"name":"cranelift-codegen-shared","vers":"0.138.1","deps":[],"cksum":"3cc33acbe213c870f12a8533f063e00bce075155492506f342ac0105603acbee","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-04T20:54:26Z"}
+{"name":"cranelift-codegen-shared","vers":"0.135.11","deps":[],"cksum":"6e240be46447cdb2fd4352df46285409e7dcf01d6275573d5d3d66f496d8beaa","features":{},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-04T20:55:55Z"}
