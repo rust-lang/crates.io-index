@@ -1,0 +1,1 @@
+{"name":"bald-parallel-write","vers":"1.0.0","deps":[{"name":"rayon","req":"^1.12.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"bald-rayon"}],"cksum":"520cf302462267174393049cd031e262294be29ed027496c1f1b0988da80bbdd","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T22:19:58Z"}
