@@ -1,0 +1,1 @@
+{"name":"bald-bucket-sort","vers":"1.0.0","deps":[{"name":"rayon","req":"^1.12.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"bald-rayon"}],"cksum":"f0f0c548ae3dc14f6b10b19298b08756ae3bc6572fcbf11ccb28d77822a9b8a3","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T11:30:01Z"}
