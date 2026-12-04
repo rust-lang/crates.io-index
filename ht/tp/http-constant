@@ -221,3 +221,4 @@
 {"name":"http-constant","vers":"23.2.0","deps":[],"cksum":"5724a369558a07c9eebb03af7ca64c8219c46d86c42e7000640f960cc1252983","features":{},"yanked":false,"pubtime":"2026-11-29T11:05:20Z"}
 {"name":"http-constant","vers":"23.3.0","deps":[],"cksum":"ddf39cc23f8e261ed4ba2048c11ce95e100f4ed64ab435baebd8b3849f67d281","features":{},"yanked":false,"pubtime":"2026-12-01T19:12:38Z"}
 {"name":"http-constant","vers":"23.3.1","deps":[],"cksum":"b3de00b7f36d03e77c2de737759dde187b410bed1ea193e8d8e3a17fe36ccd63","features":{},"yanked":false,"pubtime":"2026-12-03T16:28:11Z"}
+{"name":"http-constant","vers":"23.3.2","deps":[],"cksum":"b8996c79fb243b1fce0d43442eb671b6e6cd595a976b5cc633e16ead522e97cd","features":{},"yanked":false,"pubtime":"2026-12-04T01:53:10Z"}
