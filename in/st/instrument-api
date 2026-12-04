@@ -1,3 +1,4 @@
 {"name":"instrument-api","vers":"0.2.0-alpha.1","deps":[],"cksum":"1fe7e440626b42d9fafee84b7ec1418b3255624a84eb299a7f914ece4a44c0ea","features":{"async":[],"default":[]},"yanked":false,"pubtime":"2026-11-11T22:30:33Z"}
 {"name":"instrument-api","vers":"0.3.0-alpha.1","deps":[],"cksum":"57866b363ab82935b76aba9eb194ee9ed928f2cb82bcd5ff745cb7ef9787e66a","features":{"async":[],"default":[]},"yanked":false,"pubtime":"2026-11-14T00:41:15Z"}
 {"name":"instrument-api","vers":"0.4.0-alpha.1","deps":[],"cksum":"d43785e663209910b9d1ce91824d384d488891b14fb7f2d50989aa00814bf20c","features":{"async":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-03T08:22:59Z"}
+{"name":"instrument-api","vers":"0.4.0-alpha.2","deps":[],"cksum":"b6590e2ef3508ae7661bd5b716a6e028e773de49f74297a966326ad381b3473e","features":{"async":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T20:10:11Z"}
