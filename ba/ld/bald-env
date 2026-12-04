@@ -1,0 +1,1 @@
+{"name":"bald-env","vers":"1.0.0","deps":[{"name":"windows-sys","req":"^0.61.2","features":["Win32_System_Environment"],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"normal"}],"cksum":"3d3eb0d0fb70daeef9029b9f360d54a3517b3b39016857618b60f4705e4880a3","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T16:09:58Z"}
