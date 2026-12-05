@@ -1,0 +1,1 @@
+{"name":"estema","vers":"0.1.0","deps":[{"name":"pyo3","req":"^0.26","features":["abi3-py310","macros"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ec69eca7629ec09b9e9d385d95500acb72403b9cc1faa2cf48a56c741f7fe90e","features":{},"features2":{"python":["dep:pyo3"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T17:13:53Z","v":2}
