@@ -27,3 +27,4 @@
 {"name":"styloria","vers":"0.23.0","deps":[],"cksum":"2a8038d404a5990e6f8f6048135e2e293769e766f9702d924c456cdabcf311d2","features":{"legacy-cjk":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-22T01:36:37Z"}
 {"name":"styloria","vers":"0.23.1","deps":[],"cksum":"103fa6ebe67a23a30f8eb4d8fcad472c568cc2e051a5ccf2c2fc7695cb4338e5","features":{"legacy-cjk":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-22T20:14:07Z"}
 {"name":"styloria","vers":"0.23.2","deps":[],"cksum":"027dbc0a49b1348022933d07a7d50d5e0c5d820e3c037ae74e296a0fcf4b4a94","features":{"legacy-cjk":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-28T21:16:57Z"}
+{"name":"styloria","vers":"0.24.0","deps":[],"cksum":"5d40b084ad3995a7699332b68d35fa3c6517f036950e622aa2ec3b18d2a1275e","features":{"legacy-cjk":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-05T10:38:24Z"}
