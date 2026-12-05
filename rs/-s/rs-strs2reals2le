@@ -1,0 +1,1 @@
+{"name":"rs-strs2reals2le","vers":"0.1.0","deps":[{"name":"fast-float2","req":"^0.2.4","features":[],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"069f94d890647eae9d051c4e1f5f16633b754e28e2dbf622c8880fa7c3d97a1b","features":{"default":["fastfloat2"],"fastfloat2":["fast-float2"]},"yanked":false,"pubtime":"2026-12-05T21:41:09Z"}
