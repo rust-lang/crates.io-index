@@ -1,0 +1,1 @@
+{"name":"hazard3-cli","vers":"0.1.0","deps":[{"name":"clap","req":"^4.5","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b332a4cc0c5e555ac0c6c5185d8c81f6f9263781f979adc67b252aa6818af38a","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T14:41:50Z"}
