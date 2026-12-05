@@ -1,0 +1,1 @@
+{"name":"drifters-gnss","vers":"0.1.0","deps":[{"name":"drifters-core","req":"^0.1.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"bef22870338815264dac8ede152c9bcc74939e098ee1536b7cf0ce941af20a32","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T18:44:25Z"}
