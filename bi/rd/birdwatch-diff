@@ -1,0 +1,1 @@
+{"name":"birdwatch-diff","vers":"0.1.0","deps":[{"name":"image","req":"^0.25","features":["png"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8011ad9646cf00d600263128d5f540cc7b3717eff9eace1434b25e5be40b4ade","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-05T14:02:39Z"}
