@@ -1,0 +1,1 @@
+{"name":"auth_service_btom","vers":"0.1.0","deps":[{"name":"rand","req":"^0.10.4","features":["thread_rng"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3c89aa8cda3b4e459a51fead6e09244e611f18de5409dc30408a2ff58bcb4fb6","features":{},"yanked":false,"pubtime":"2026-12-05T03:55:50Z"}
