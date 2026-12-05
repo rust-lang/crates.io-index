@@ -11,10 +11,10 @@
 {"name":"fuel-vulkan-kernels","vers":"0.25.10","deps":[],"cksum":"546fbc3f87e5e1a14764086096c36f1d9fa719c19312b36b7826347decca0943","features":{},"yanked":false,"pubtime":"2026-10-24T14:24:54Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.35.2","deps":[],"cksum":"ce3f13c1c8e39e96835c07fa809d26b8bfa131dd092a24b330a0fb9dfb619cdd","features":{},"yanked":false,"pubtime":"2026-11-01T10:37:30Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.36.4","deps":[],"cksum":"a0583c15259349f0e4d29d3192fdbbab61b8e20892714babf9481ee78fd58d5d","features":{},"yanked":false,"pubtime":"2026-11-02T04:43:01Z"}
-{"name":"fuel-vulkan-kernels","vers":"0.36.7","deps":[],"cksum":"ffc23d9f055d29da6498bb85539e37894b514fb72b57a2de4866d69bbb318a51","features":{},"yanked":false,"pubtime":"2026-11-02T09:14:04Z"}
-{"name":"fuel-vulkan-kernels","vers":"0.43.2","deps":[],"cksum":"e9ce31ff4cbb907bd08e192bb578ddb2d39751914e5decb71a49be9730a539dc","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-07T14:51:57Z"}
-{"name":"fuel-vulkan-kernels","vers":"0.46.2","deps":[],"cksum":"8a150e2bd582c6b69d9bbc314b720ad2153ca820134d0fc42a983d38608bbfc9","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-10T01:02:34Z"}
-{"name":"fuel-vulkan-kernels","vers":"0.47.32","deps":[],"cksum":"dd1ca034df1c679ae653f118bc09167a0a1a282d6823fcf5fa64218cd33586cd","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-15T00:51:48Z"}
+{"name":"fuel-vulkan-kernels","vers":"0.36.7","deps":[],"cksum":"ffc23d9f055d29da6498bb85539e37894b514fb72b57a2de4866d69bbb318a51","features":{},"yanked":true,"pubtime":"2026-11-02T09:14:04Z"}
+{"name":"fuel-vulkan-kernels","vers":"0.43.2","deps":[],"cksum":"e9ce31ff4cbb907bd08e192bb578ddb2d39751914e5decb71a49be9730a539dc","features":{},"yanked":true,"rust_version":"1.88","pubtime":"2026-11-07T14:51:57Z"}
+{"name":"fuel-vulkan-kernels","vers":"0.46.2","deps":[],"cksum":"8a150e2bd582c6b69d9bbc314b720ad2153ca820134d0fc42a983d38608bbfc9","features":{},"yanked":true,"rust_version":"1.88","pubtime":"2026-11-10T01:02:34Z"}
+{"name":"fuel-vulkan-kernels","vers":"0.47.32","deps":[],"cksum":"dd1ca034df1c679ae653f118bc09167a0a1a282d6823fcf5fa64218cd33586cd","features":{},"yanked":true,"rust_version":"1.88","pubtime":"2026-11-15T00:51:48Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.56.1","deps":[],"cksum":"d59f0053262daf9f3a6e37fb4e82fe11b7594b33f20ed5b51fbd638432f738eb","features":{},"yanked":true,"rust_version":"1.88","pubtime":"2026-11-26T16:21:35Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.57.0","deps":[],"cksum":"14c1cda38a436e091aeb0f728a69db50cd77785431f30a8d7f1cce226179e722","features":{},"yanked":true,"rust_version":"1.88","pubtime":"2026-11-26T22:35:50Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.58.0","deps":[],"cksum":"1495cde16a7fe79cd1065942a629b89cb7171440e2b6c2266aa387a44f3964fd","features":{},"yanked":true,"rust_version":"1.88","pubtime":"2026-11-27T03:37:27Z"}
