@@ -1,0 +1,1 @@
+{"name":"zwire-tx","vers":"0.1.0","deps":[{"name":"zwire-core","req":"^0.1.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"9ad4d7f84daf71e4c2293b5f7c7720633f916a523ca15bd3518946f7b5accf86","features":{"default":["std"],"std":["zwire-core/std"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T15:46:40Z"}
