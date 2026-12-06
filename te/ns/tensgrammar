@@ -1,0 +1,1 @@
+{"name":"tensgrammar","vers":"0.2.0","deps":[{"name":"serde_json","req":"^1","features":["float_roundtrip","preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9b459dd8af91b802344f9a187969690efd5c325f4c51786149e3266931c110ce","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-06T00:39:43Z"}
