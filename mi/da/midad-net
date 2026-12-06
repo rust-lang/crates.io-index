@@ -1,0 +1,1 @@
+{"name":"midad-net","vers":"0.2.0","deps":[{"name":"ureq","req":"^2","features":["tls"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"d863c8a3ea3f4422e6edeb8561e36e5a7b28ee36c0f40257e9193073c84af5bd","features":{},"features2":{"client":["dep:ureq"]},"yanked":false,"pubtime":"2026-12-06T02:14:27Z","v":2}
