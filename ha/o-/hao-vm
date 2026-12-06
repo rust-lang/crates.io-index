@@ -1,0 +1,1 @@
+{"name":"hao-vm","vers":"0.0.1","deps":[{"name":"hao","req":"^0.0.21","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e2715f22809498115ede86e5615ffa5200ddf05628a06bd23771fc84a6dc97dd","features":{"default":["std-fs"],"std-fs":[]},"yanked":false,"pubtime":"2026-12-06T13:32:14Z"}
