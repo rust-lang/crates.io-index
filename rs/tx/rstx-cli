@@ -1,1 +1,2 @@
 {"name":"rstx-cli","vers":"0.0.0","deps":[],"cksum":"67b6b67cec8dbd2abdc09f0072432b69d5c104eb05820c6d2f0a63fbfe074f90","features":{},"yanked":false,"pubtime":"2026-12-06T09:06:57Z"}
+{"name":"rstx-cli","vers":"0.1.0","deps":[{"name":"rstx","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a6a0f05fc2f5ab3f023557473bd887c7e4dd8809cd059680a4327dc9604169f4","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-06T14:42:31Z"}
