@@ -9,3 +9,4 @@
 {"name":"kernite-cpu","vers":"0.7.0","deps":[],"cksum":"af04b9b057bc5b14b6776b7eb1e55ce8fbc17567dfc43778dccc059faecefbaa","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-25T20:22:29Z"}
 {"name":"kernite-cpu","vers":"0.8.0","deps":[],"cksum":"2e8fca94841e22b8e01e2d6fcc4da6129096d212b4c6d4f71c121ecfd64101b4","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-27T14:16:05Z"}
 {"name":"kernite-cpu","vers":"0.8.1","deps":[],"cksum":"c5c96bb4cd052110b299d4cc86b1e5416fd0a27075c2c146a13d0444976466e3","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-30T06:37:53Z"}
+{"name":"kernite-cpu","vers":"0.9.0","deps":[{"name":"kernite-launch","req":"^0.9.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a65ad67d14b88d4d90760f32404790207e1946e4befcccb076964ee7dd019e14","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T09:01:14Z"}
