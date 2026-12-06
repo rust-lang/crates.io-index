@@ -14,3 +14,4 @@
 {"name":"keyvaluedb","vers":"0.2.4","deps":[],"cksum":"cb64e62d343e5cb85c7e36e60403bcea00fe71ecd6702ebfa03258db92e91d5c","features":{},"yanked":false,"rust_version":"1.82.0","pubtime":"2026-08-26T02:29:40Z"}
 {"name":"keyvaluedb","vers":"0.2.5","deps":[],"cksum":"fe6d4f7c813a6072025fc34565fdcc829cd0f6cf424af1a4a972abefc976e806","features":{},"yanked":false,"rust_version":"1.82.0","pubtime":"2026-10-14T18:26:32Z"}
 {"name":"keyvaluedb","vers":"0.2.6","deps":[],"cksum":"fe01f5c6c9792659723c47bf6d5337de5f455f4c749f93bcf4813faa5cf642d7","features":{},"yanked":false,"rust_version":"1.82.0","pubtime":"2026-10-17T20:21:35Z"}
+{"name":"keyvaluedb","vers":"0.2.7","deps":[],"cksum":"d0c3f88cd175c9abbb4c954694a954e7d7ef2ec6fb973d0e8d855ff12572142e","features":{},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-06T16:02:26Z"}
