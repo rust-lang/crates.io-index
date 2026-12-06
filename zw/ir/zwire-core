@@ -1,2 +1,3 @@
 {"name":"zwire-core","vers":"0.1.0","deps":[],"cksum":"d76e44aae925a01c38b84a94a3220ccbb00230a9d7fff9754d81bfb8672f1cc9","features":{"default":["std","sync"],"std":[],"sync":["std"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T15:46:27Z"}
 {"name":"zwire-core","vers":"0.2.0","deps":[],"cksum":"c666894026f7699dff0aa8f1fd5db90f2c18913c55bcba61748e339091018064","features":{"default":["std","sync"],"std":[],"sync":["std"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T18:52:29Z"}
+{"name":"zwire-core","vers":"0.3.0","deps":[],"cksum":"4e2a5cface38f92d1b286d76e926065ccf3f72d4736ddec6a22c23080d99fe2b","features":{"default":["std","sync"],"std":[],"sync":["std"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T09:48:58Z"}
