@@ -9,3 +9,4 @@
 {"name":"kernite-cuda","vers":"0.7.0","deps":[],"cksum":"21c232050fb749893f1774f646dcf725e1b223708df64184e82bbd870331f5bc","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-25T20:22:33Z"}
 {"name":"kernite-cuda","vers":"0.8.0","deps":[],"cksum":"47f718275e17de1fdd821b6d70e118a72690e368cd4f2b03af40357d129aa6fe","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-27T14:16:09Z"}
 {"name":"kernite-cuda","vers":"0.8.1","deps":[],"cksum":"310687f5f4b876af1d7516dca5881259cd8d2a251e7f6bef9ac27d4c5ee6b6fa","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-30T06:37:57Z"}
+{"name":"kernite-cuda","vers":"0.9.0","deps":[{"name":"kernite-launch","req":"^0.9.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"12b871174e9914d5f650317ce1c4ae05d007ddcad8c24c3efb2817cb4be463e5","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T09:01:18Z"}
