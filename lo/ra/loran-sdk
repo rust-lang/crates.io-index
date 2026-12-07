@@ -1,0 +1,1 @@
+{"name":"loran-sdk","vers":"0.11.0","deps":[{"name":"admin","req":"^0.11.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"loran-admin"}],"cksum":"bce8fe53b707e0330f5360abd8dc31818fc0233df4917cd85558f709b8837e77","features":{"default":[],"testing":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-07T14:37:03Z"}
