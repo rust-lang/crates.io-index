@@ -1,0 +1,1 @@
+{"name":"ricemath-aero-basic","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"f3fff0067dc9db67f7cb1ece17f29aa2dcb4125ef844e85324e6a833170fcdc5","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T21:24:02Z"}
