@@ -71,3 +71,4 @@
 {"name":"quickjs-gc","vers":"0.17.43","deps":[],"cksum":"6d5fdb9d479bdaf7c394391bcf2f44ee097ea5b7d180a9c05fab6bceaa424406","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T05:40:39Z"}
 {"name":"quickjs-gc","vers":"0.17.44","deps":[],"cksum":"9da3a049b4cd73d6be784caed76f713723cfe559084f498b55ed8499e74d01f4","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T07:37:27Z"}
 {"name":"quickjs-gc","vers":"0.17.45","deps":[],"cksum":"47f91733d781827dca74ffa9b6dceecf925dcd04c89d01e05d9252bb21d45903","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T08:09:41Z"}
+{"name":"quickjs-gc","vers":"0.17.46","deps":[],"cksum":"06cef73924c1d46d778d4413c06b2b1c7e5cc686e3d05ed558941124b1751cfe","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T08:45:08Z"}
