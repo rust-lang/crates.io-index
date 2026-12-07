@@ -1,0 +1,1 @@
+{"name":"cogzilla-raster","vers":"0.15.0","deps":[{"name":"serde_json","req":"^1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4a60ee1cc0ed841f228ff0f23e3ed4e2c4302f57091cdbd539e5d830b69dbfe1","features":{},"features2":{"geojson":["dep:serde_json"]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T17:07:29Z","v":2}
