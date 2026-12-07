@@ -1,1 +1,2 @@
 {"name":"qtherm","vers":"0.1.0","deps":[],"cksum":"69eb54fda3f75468c5c6390f63ae3f7dddb03c831ae08dfbb0c99c121d2e4dda","features":{"classical":[],"default":["classical","thermal","quantum"],"quantum":[],"thermal":[]},"yanked":false,"pubtime":"2026-12-07T10:08:21Z"}
+{"name":"qtherm","vers":"0.2.0","deps":[],"cksum":"7f7b809b633502f3b0679121f7e2f9d662ffa27744903fb3db50ccc332bdfd9a","features":{"classical":[],"default":["classical","thermal","quantum"],"quantum":[],"thermal":[]},"yanked":false,"pubtime":"2026-12-07T10:45:33Z"}
