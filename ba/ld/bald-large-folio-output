@@ -1,0 +1,1 @@
+{"name":"bald-large-folio-output","vers":"1.0.0","deps":[{"name":"libc","req":"^0.2.186","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"6049f70cba3b4c89d823a152bdedfb2710fb919779084ca20874200b7307b7a5","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-07T14:10:01Z"}
