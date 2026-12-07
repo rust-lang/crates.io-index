@@ -1,0 +1,1 @@
+{"name":"blanket-data-structures","vers":"0.0.1","deps":[{"name":"sha2","req":"=0.11.3","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"d03a9934a353a1b7c491d6aacb9a6555de63f12eda7fa84bc94239c8108bb3ce","features":{"alloc":[],"default":["std"],"std":["alloc"]},"yanked":false,"pubtime":"2026-12-07T22:21:06Z"}
