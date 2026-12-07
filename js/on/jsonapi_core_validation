@@ -2,3 +2,4 @@
 {"name":"jsonapi_core_validation","vers":"1.0.0-rc.2","deps":[],"cksum":"16f986ec5157a40b14842f6841632ff1d47bf46f6b148c1f1caa71ee791bc196","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-10-20T02:40:05Z"}
 {"name":"jsonapi_core_validation","vers":"1.0.0","deps":[],"cksum":"a64af418d0c3723f1cfc787a45413be65fd4da9562eb20827738cfaebc14936c","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-11-13T17:53:08Z"}
 {"name":"jsonapi_core_validation","vers":"1.1.0","deps":[],"cksum":"750128311825c40ae369fbf2c74ac59b544587efaa43ea4f1817f781ec136fe4","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-06T18:35:33Z"}
+{"name":"jsonapi_core_validation","vers":"1.2.0","deps":[],"cksum":"c739bd31fdc24ee6d65dbd5cc295fe7e416954f63c1d3e0fe7c00ccd6883f0c0","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-07T15:50:17Z"}
