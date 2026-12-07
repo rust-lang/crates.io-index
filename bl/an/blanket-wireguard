@@ -1,0 +1,1 @@
+{"name":"blanket-wireguard","vers":"0.0.1","deps":[{"name":"wireguard-sans-io","req":"=1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"4fa96cda7ef221c7f575cf3394373a13c6ee90dee534657396c85e4bb3411de9","features":{"compact-replay":[],"default":[]},"yanked":false,"pubtime":"2026-12-07T16:53:20Z"}
