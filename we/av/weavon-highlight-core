@@ -1,0 +1,1 @@
+{"name":"weavon-highlight-core","vers":"0.3.0","deps":[{"name":"weavon-ast","req":"^0.3.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"124c14d239707ff5716170566bf3b1e8f9d68aef2dbaa6d52d3447ea8f2b9ab5","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T10:06:36Z"}
