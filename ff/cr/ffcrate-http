@@ -1,0 +1,1 @@
+{"name":"ffcrate-http","vers":"0.9.0","deps":[{"name":"ffcrate-android-bridge","req":"^0.9.0","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"android\")","kind":"normal"}],"cksum":"fb40432141351db19393b06400acc3e098e5c79333f417ae10712375927d3c33","features":{},"yanked":false,"pubtime":"2026-12-07T23:41:41Z"}
