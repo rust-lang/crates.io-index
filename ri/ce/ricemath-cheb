@@ -1,0 +1,1 @@
+{"name":"ricemath-cheb","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"394389ba1ebea2b80eb6d03a2fc0a705a27a41e47afcab9ccc9d9e3c7bf7689b","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T22:07:19Z"}
