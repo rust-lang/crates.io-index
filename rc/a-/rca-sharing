@@ -1,0 +1,1 @@
+{"name":"rca-sharing","vers":"0.1.0","deps":[{"name":"futures-executor","req":"^0.3.34","features":["thread-pool"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"54c247224a6a43b869b0af238179d64445fcb8c0c60e9fe4da086daf72f82e85","features":{},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-02T15:06:26Z"}

@@ -1,0 +1,1 @@
+{"name":"rs-ints2tinylut2zeek","vers":"0.1.0","deps":[{"name":"zrip","req":"^0.8.20","features":["frame","ldm","simd","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"fa844695ef904230e2f697911e17a2d4f9b3a4a55b0b5675d8c77b8e62d6ce99","features":{},"yanked":false,"pubtime":"2026-12-01T23:15:22Z"}

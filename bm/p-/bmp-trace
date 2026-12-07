@@ -1,0 +1,1 @@
+{"name":"bmp-trace","vers":"0.1.0","deps":[{"name":"criterion","req":"^0.5.1","features":["html_reports"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"4b764d04ba5304c97826b2300a84916188d8550b302cd88bc533c70a365e2b1a","features":{"default":[]},"yanked":false,"pubtime":"2026-12-01T12:51:44Z"}

@@ -1,0 +1,1 @@
+{"name":"coxswain-plugin","vers":"2.39.0","deps":[{"name":"wit-bindgen","req":"^0.63","features":["macros","realloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"784d1dba5d05aa6de3c239fbc14abeffa2870c747a036d353a78d24a820b4e78","features":{},"yanked":false,"pubtime":"2026-12-06T14:32:11Z"}

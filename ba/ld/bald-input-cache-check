@@ -1,0 +1,1 @@
+{"name":"bald-input-cache-check","vers":"1.0.0","deps":[{"name":"twox-hash","req":"^2.1.2","features":["xxhash3_128"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"a6fcc95919547afd2e1f3797b684d5c9943e4c18fda694aab365d6450a10c511","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T17:19:59Z"}

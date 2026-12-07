@@ -1,0 +1,2 @@
+{"name":"balise-ts","vers":"0.0.0","deps":[],"cksum":"11010833a0cd494067e283aa7a0761ba6bfdd933573d305f0d2584956861b9a9","features":{},"yanked":false,"pubtime":"2026-10-10T16:43:56Z"}
+{"name":"balise-ts","vers":"0.1.0-beta.1","deps":[{"name":"balise-core","req":"=0.1.0-beta.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a0d33c9e632434903b08742d1ba59fd721c364de59f3ccfb7ff195521873f855","features":{},"yanked":false,"pubtime":"2026-12-05T20:05:01Z"}

@@ -1,0 +1,2 @@
+{"name":"rstx-render","vers":"0.0.0","deps":[],"cksum":"d3bc373eb2c9d066fa4b031bb9247749684faf886be29c7674a4cbd9a5383d7a","features":{},"yanked":false,"pubtime":"2026-12-06T08:37:01Z"}
+{"name":"rstx-render","vers":"0.1.0","deps":[{"name":"rstx-core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b9c40daa7ea0b7b637de594fc8d95fe5a5d115169b251775419c9e3d6b5c2a45","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-06T14:42:23Z"}

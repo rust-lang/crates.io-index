@@ -1,0 +1,1 @@
+{"name":"cx-transcript","vers":"1.0.0-rc.1","deps":[{"name":"cx-sha2","req":"=1.0.0-rc.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"549856c8994d6b3fea646d40fe7baa256add92eb346af5acc91f68439b168347","features":{"default":[],"std":["cx-sha2/std"]},"yanked":false,"rust_version":"1.79","pubtime":"2026-12-02T17:47:18Z"}

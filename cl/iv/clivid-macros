@@ -1,0 +1,1 @@
+{"name":"clivid-macros","vers":"0.1.1","deps":[{"name":"clivid","req":"^0.1.1","features":["encode","lz4"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4bed84d878d115fd28f7340ac913269662c0340dc2a606a733fce2532649afb1","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-05T21:57:39Z"}

@@ -1,0 +1,1 @@
+{"name":"nativeview-hash","vers":"0.1.0-rc.1","deps":[{"name":"criterion","req":"^0.8.2","features":[],"optional":false,"default_features":true,"target":"cfg(not(target_arch = \"wasm32\"))","kind":"dev"}],"cksum":"67a6010915053e96fe7b13080d99a8a1591a4adaa3652144d4aa5203a155ab7a","features":{},"yanked":false,"pubtime":"2026-12-06T12:45:08Z"}

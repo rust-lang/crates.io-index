@@ -1,0 +1,1 @@
+{"name":"tinymem","vers":"0.1.0","deps":[],"cksum":"1f672ed17a6fc27d3ea1d522c3733f3735248b496dc555071694013534ad8221","features":{"compact":[],"default":[],"unrolled":["unrolled-memcpy","unrolled-memset"],"unrolled-memcpy":[],"unrolled-memset":[]},"yanked":false,"links":"tinymem","rust_version":"1.64","pubtime":"2026-12-06T00:27:10Z"}

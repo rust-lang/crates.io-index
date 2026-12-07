@@ -1,0 +1,1 @@
+{"name":"bald-lto-abi","vers":"1.0.0","deps":[{"name":"libc","req":"^0.2.186","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"f3b089b9fb7572a362635e86b4c545727cba7a6cbf4a9a248b4acfff58a00304","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T19:00:00Z"}

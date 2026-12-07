@@ -1,0 +1,1 @@
+{"name":"square_avoider","vers":"0.1.0","deps":[{"name":"crossterm","req":"^0.29.0","features":["windows","events"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"3e8161b8cbd95e7bd682631f315953de87ea828580680daef3e8760c004e858e","features":{},"yanked":false,"pubtime":"2026-12-03T11:16:24Z"}

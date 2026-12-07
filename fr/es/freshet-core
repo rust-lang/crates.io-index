@@ -1,0 +1,1 @@
+{"name":"freshet-core","vers":"0.3.1","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"dff8279bd95f0a515e261f91b98162e38fc99878705795be21844476df9a1d7f","features":{},"yanked":false,"pubtime":"2026-12-06T06:37:00Z"}

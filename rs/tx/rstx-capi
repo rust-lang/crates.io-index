@@ -1,0 +1,2 @@
+{"name":"rstx-capi","vers":"0.0.0","deps":[],"cksum":"d9645bdff4fec369734867eaec88df88a95943ec2c61d7e2fa278e5ffb1d7e85","features":{},"yanked":false,"pubtime":"2026-12-06T08:49:35Z"}
+{"name":"rstx-capi","vers":"0.1.0","deps":[{"name":"rstx","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"eaac86a7037c30bd61de241123344fb2604e9674fb1eeb32c52c611bd4f73641","features":{"capi":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-06T14:42:28Z"}

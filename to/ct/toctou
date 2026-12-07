@@ -1,0 +1,1 @@
+{"name":"toctou","vers":"0.1.0","deps":[{"name":"oscall","req":"^0.1.2","features":["alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"a602e0fd4b241a0afd6c7f51b706ce99b70f0e444bac2f1585116358fec3a58f","features":{"default":["std"],"std":["oscall/std"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-06T08:01:18Z"}

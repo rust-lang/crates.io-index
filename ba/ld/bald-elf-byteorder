@@ -1,0 +1,1 @@
+{"name":"bald-elf-byteorder","vers":"1.0.0","deps":[{"name":"rayon","req":"^1.12.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"bald-rayon"}],"cksum":"5cd29a1a03a509cac6df4cdfd48daf4b7544038dc53f0fd120469c73a9a31b78","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T14:19:59Z"}

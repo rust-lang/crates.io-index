@@ -1,0 +1,1 @@
+{"name":"quantaegis-sha3","vers":"0.1.1","deps":[{"name":"quantaegis-core","req":"^0.1.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5b658e1e50cd1768b0964fcd968f098cc60cc97146e86de10dc673ea2869ef2b","features":{"default":[],"std":["quantaegis-core/std"]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-06T21:33:22Z"}

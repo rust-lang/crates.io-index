@@ -1,0 +1,1 @@
+{"name":"kache-hash-sys","vers":"0.8.0","deps":[{"name":"cc","req":"^1.2","features":["parallel"],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"3cb068c4d8f488f22fb6ff19257862d21e7fc37bdf37d29aeacc144696818d9f","features":{},"yanked":false,"links":"kache_capi","rust_version":"1.85","pubtime":"2026-12-02T17:17:47Z"}

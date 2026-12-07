@@ -1,0 +1,1 @@
+{"name":"nativeview-physics","vers":"0.1.0-rc.1","deps":[{"name":"criterion","req":"^0.8.2","features":[],"optional":false,"default_features":true,"target":"cfg(not(target_arch = \"wasm32\"))","kind":"dev"}],"cksum":"197cd0dc453ad694bc111f21f4533bcf79739d30cf52a7bf5cc3dca6e4783494","features":{},"yanked":false,"pubtime":"2026-12-06T12:45:16Z"}

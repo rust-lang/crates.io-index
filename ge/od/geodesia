@@ -1,0 +1,2 @@
+{"name":"geodesia","vers":"0.0.1","deps":[],"cksum":"068edb018457bd106c5485594a907fd11f3c502c3c788098bb58136cb8702187","features":{},"yanked":false,"pubtime":"2026-11-10T00:13:30Z"}
+{"name":"geodesia","vers":"0.1.0","deps":[{"name":"elementa","req":"^0.1.3","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"360e8a73c8cc735979955dbfd38497993a5761b46cc69e9eb31994f3fbaa52c8","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-05T17:58:18Z"}
