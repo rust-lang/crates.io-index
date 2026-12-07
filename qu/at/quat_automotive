@@ -1,1 +1,2 @@
 {"name":"quat_automotive","vers":"0.1.0","deps":[],"cksum":"299fabab11aa5e5bc225ca23c51012afbb691b7651eff7b8a9cb630bbb578307","features":{},"yanked":false,"pubtime":"2026-11-23T14:56:55Z"}
+{"name":"quat_automotive","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"3cdae43e730bd7eaca893ea9b06e9709437c49a2b30b1bf2f552550f833afbde","features":{},"yanked":false,"pubtime":"2026-12-07T19:00:29Z"}
