@@ -1,0 +1,1 @@
+{"name":"ricemath-conjunction","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b7557d39c9034a8a11cfa95aee859b23f86f1d7bfcb07ad25ca7d70c8a2df866","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T22:37:19Z"}
