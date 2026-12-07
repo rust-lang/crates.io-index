@@ -1,0 +1,1 @@
+{"name":"heimdall-hints","vers":"0.1.0","deps":[{"name":"linux-raw-sys","req":"^0.12","features":["general","no_std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"bbebeacc96c7b880302f79d6fc2c95600c9b78f48f233cbfd98b78ca17035174","features":{},"yanked":false,"pubtime":"2026-12-07T18:17:30Z"}
