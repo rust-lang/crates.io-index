@@ -1,0 +1,1 @@
+{"name":"ricemath-dynamics","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"57aeffb70131be0a40e9e176a20bd5745671da32e03e7b326d51416d11cca771","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T23:37:18Z"}
