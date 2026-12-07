@@ -1,1 +1,2 @@
 {"name":"gaia-cartesian","vers":"0.1.0","deps":[],"cksum":"4d725e0a051eae7c07cc3e2afed510464bc0944eeb5b2b3533173e1350cb69a4","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-03T16:03:20Z"}
+{"name":"gaia-cartesian","vers":"0.1.1","deps":[{"name":"eunomia","req":"^0.12.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ecbcea18702cbfcd4c487ef5abffc4af02118b30f043e7e72c3ab5f39edf9c9e","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-07T18:28:13Z"}
