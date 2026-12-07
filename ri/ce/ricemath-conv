@@ -1,0 +1,1 @@
+{"name":"ricemath-conv","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e8fd3bb535f66b88dfa1310d9d8361713d87baae9dde6baf310b7d2212056554","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T22:47:18Z"}
