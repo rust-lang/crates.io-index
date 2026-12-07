@@ -1,1 +1,2 @@
 {"name":"proc-macro-unique","vers":"0.1.0","deps":[],"cksum":"b22e359c1ecc618737a94bef1a273e47967de9d137b34ad13692f1bdca947730","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-05T11:44:19Z"}
+{"name":"proc-macro-unique","vers":"0.2.0","deps":[{"name":"cargo_metadata","req":"^0.23","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"26c6823c1a751b1879279a89e03651dac76d939664aa6a1e6ff6bf50ef9074cd","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T23:37:58Z"}
