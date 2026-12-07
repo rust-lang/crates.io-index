@@ -3,3 +3,4 @@
 {"name":"luagee","vers":"0.1.4","deps":[],"cksum":"a9b715af8dfddc668be765e63b011827fccfbf1c01475c5c3b61d59fd10a93b2","features":{"default":["fs"],"fs":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-27T10:10:52Z"}
 {"name":"luagee","vers":"0.1.5","deps":[],"cksum":"043f5922eb5b1eda3ad0b7747640fa5c94fa93e90c1884e71f8635216cf795d9","features":{"default":["fs"],"fs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-27T13:13:39Z"}
 {"name":"luagee","vers":"1.0.0","deps":[],"cksum":"af2af85cffb6cf2767c3334055663c14a462bfb6e4806ff1b6b9e6db42713297","features":{"default":["fs"],"fs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T11:47:24Z"}
+{"name":"luagee","vers":"1.0.1","deps":[],"cksum":"689054c01942973b107aac16c5b0b7c2b24b5d5632bdeb954719840f5a842251","features":{"default":["fs"],"fs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-07T17:24:55Z"}
