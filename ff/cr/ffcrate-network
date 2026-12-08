@@ -1,0 +1,1 @@
+{"name":"ffcrate-network","vers":"0.9.0","deps":[{"name":"ffcrate-system","req":"^0.9.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fa15f9a9eef0cb7193c1a28ce83538e1b164cac4a511662cca1abde67bee5b55","features":{"graphql":[]},"yanked":false,"pubtime":"2026-12-08T03:21:41Z"}
