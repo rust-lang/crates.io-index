@@ -1,0 +1,1 @@
+{"name":"lumink-core","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ca00f3084ef398d8e119cc92a49461f76d79f7a3e3d7ceb29a0bffb07962f378","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-08T18:59:59Z"}
