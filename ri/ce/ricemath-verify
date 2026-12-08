@@ -1,0 +1,1 @@
+{"name":"ricemath-verify","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"cd801ac2aaca39f53f0870503c015a37d540cf99a5a31762a9a3ef6d8d994d01","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T06:57:17Z"}
