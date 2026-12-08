@@ -1,0 +1,1 @@
+{"name":"cuprite_wire_web","vers":"0.5.0","deps":[{"name":"cuprite_wire","req":"^0.5.0","features":["shared-ngspice"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6864f148f8420a316c6b5915cda4e266a3d014eadc3a806339711df4bed7df3e","features":{},"yanked":false,"links":"cuprite_wire_web","rust_version":"1.89","pubtime":"2026-12-08T11:27:11Z"}
