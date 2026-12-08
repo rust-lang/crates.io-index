@@ -1,0 +1,1 @@
+{"name":"ricemath-paraxial","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"21ddf36410e8674ce24d8d322974acde3b15588d995e24dcf0b54c7f8685db3f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T04:27:17Z"}
