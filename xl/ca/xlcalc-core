@@ -1,0 +1,1 @@
+{"name":"xlcalc-core","vers":"0.7.0","deps":[{"name":"smallvec","req":"^1.13","features":["union"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"056fb01533a3da64eee42520c1d0f0cba603bb74b4bbe9514221c7c3d4981fc0","features":{"x87-emulate":[]},"yanked":false,"pubtime":"2026-12-08T04:40:31Z"}
