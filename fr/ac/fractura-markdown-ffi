@@ -1,0 +1,1 @@
+{"name":"fractura-markdown-ffi","vers":"0.0.1","deps":[{"name":"fractura-markdown","req":"^0.0.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"af6657477ca0ddc9bfae0ff84a8355ccd295c7bae1f1ad67ae62745543984120","features":{"default":["regex"],"regex":["fractura-markdown/regex"]},"yanked":false,"pubtime":"2026-12-08T18:08:01Z"}
