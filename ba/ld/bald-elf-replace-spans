@@ -1,1 +1,2 @@
 {"name":"bald-elf-replace-spans","vers":"1.0.0","deps":[],"cksum":"3cf748a684efb8d21ef5eb3e4ae959db1b9c5bbb2f5fb6b159df7455311a1b1a","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T15:29:59Z"}
+{"name":"bald-elf-replace-spans","vers":"1.1.0","deps":[{"name":"bald-arithmetic","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0536f3ea09322a5c0417e1a0ab59585c378e881910b8123ee10e722c0c029868","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-08T10:10:45Z"}
