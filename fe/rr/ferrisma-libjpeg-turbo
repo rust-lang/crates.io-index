@@ -1,1 +1,2 @@
 {"name":"ferrisma-libjpeg-turbo","vers":"0.1.0","deps":[],"cksum":"f39af28254f3510b2b217adbe8aa1d94dcf824391343ba76147eea6c1061db91","features":{"default":["simd"],"oracle":[],"simd":[]},"yanked":false,"rust_version":"1.93","pubtime":"2026-11-27T21:43:05Z"}
+{"name":"ferrisma-libjpeg-turbo","vers":"0.2.0","deps":[],"cksum":"8579609f0f00ff39b3447f10adedb9e41e2a31ad43a683766fcd956ed1f92b8d","features":{"default":["simd"],"oracle":[],"simd":[]},"yanked":false,"rust_version":"1.93","pubtime":"2026-12-08T12:46:26Z"}
