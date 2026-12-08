@@ -4,3 +4,4 @@
 {"name":"cli_contracts_runtime","vers":"0.36.3","deps":[],"cksum":"98b5f836cd61df04b61fcb5fddf7daa1af0975b1766145d6d878ab0c105bd827","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-03T04:20:34Z"}
 {"name":"cli_contracts_runtime","vers":"0.37.0","deps":[],"cksum":"5cfd82db3aa783bd586198728cf91415a63746e314492a2cc4b489ee001dc351","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-07T08:22:30Z"}
 {"name":"cli_contracts_runtime","vers":"0.37.1","deps":[],"cksum":"9dc0f83b640910b8419695ddf8d7a100c5740065182ada90f4a22b305db0a144","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-07T15:22:42Z"}
+{"name":"cli_contracts_runtime","vers":"0.37.2","deps":[],"cksum":"b0c7f763acce5e938b30fb5bce08cb6000b0d0cfb13c0d42a6d3f21b0eeb5f6c","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-08T04:27:01Z"}
