@@ -1,0 +1,1 @@
+{"name":"ricemath-helmholtz","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"daf70d216d0ba3a92cfc7a947fa6630db348fde02ceb73c8dc31acd5150e9017","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T02:07:21Z"}
