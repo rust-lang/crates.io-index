@@ -1,0 +1,1 @@
+{"name":"ricemath-outdoor-sound","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"38935e27282dce046d91d7ad4014ef8d6a07df392e93ebf6bc56497c51222d69","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T07:47:17Z"}
