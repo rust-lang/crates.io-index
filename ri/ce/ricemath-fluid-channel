@@ -1,0 +1,1 @@
+{"name":"ricemath-fluid-channel","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"25817d1a62980d4eea7c60626742bdbea1a3b385242fbd035617a28c220eb7e2","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T00:47:18Z"}
