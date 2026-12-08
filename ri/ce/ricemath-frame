@@ -1,0 +1,1 @@
+{"name":"ricemath-frame","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fccf6bf8524f2829ba3fa8610003515f967985b89b7e6ff2d45d8cde8d91836d","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T01:37:18Z"}
