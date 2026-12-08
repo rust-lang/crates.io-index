@@ -64,3 +64,4 @@
 {"name":"tari_features","vers":"6.3.0-pre.5","deps":[],"cksum":"9a217f66d31bb0e8bedc222f2024ac2f2bb201b8eb324259d731551f7cb42e88","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-11-19T13:47:15Z"}
 {"name":"tari_features","vers":"6.3.0-pre.6","deps":[],"cksum":"a635bef9959afea7331fe0798c1bbc5b42584b1c100cd9e8aee58ed2a42dd4fd","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-11-27T06:32:38Z"}
 {"name":"tari_features","vers":"6.3.0-pre.8","deps":[],"cksum":"d773b07080760f866b955942f8b1df94f28a1831cda18d8db11a32c19353b0f3","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-08T09:07:42Z"}
+{"name":"tari_features","vers":"6.3.0","deps":[],"cksum":"87e94fda79ddac27801d636f35077a1085f0014b1c64c9f0371b1fc03feb9655","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-08T10:15:35Z"}
