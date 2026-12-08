@@ -42,3 +42,4 @@
 {"name":"hawdb-sql-syntax","vers":"0.43.1","deps":[],"cksum":"eae4cdf0d4090ba23d2376187c3dfa3b814cde10d1d14a85646e014d7d8626d0","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-04T13:40:52Z"}
 {"name":"hawdb-sql-syntax","vers":"0.44.0","deps":[],"cksum":"548b9cc4b9586e6310693d961d3bf7a4c74f3bb480937eb64d874c936ede184d","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-05T06:35:02Z"}
 {"name":"hawdb-sql-syntax","vers":"0.45.0","deps":[],"cksum":"b48035d48d24308df1be85b3643406888fea507d4e5e9f1e3b82401dc5efb836","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-07T01:59:23Z"}
+{"name":"hawdb-sql-syntax","vers":"0.46.0","deps":[],"cksum":"8579f3abd44d9028a7a5ecfd1b7e10b669c7a1f50f70e1bd43ec1af15ef6e959","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-08T04:15:57Z"}
