@@ -1,1 +1,2 @@
 {"name":"safenum","vers":"0.0.1","deps":[],"cksum":"1a1f15c907cf1f7142cee2c28f97dc22f2a36f9c6113282b07e419d177920c23","features":{},"yanked":false,"pubtime":"2026-10-26T06:43:52Z"}
+{"name":"safenum","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"a32b87099316e6fd8771feb894a2cb53db8773ef381517f27218c14fcb65c176","features":{},"yanked":false,"pubtime":"2026-12-08T18:29:49Z"}
