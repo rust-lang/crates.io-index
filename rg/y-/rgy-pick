@@ -6,3 +6,4 @@
 {"name":"rgy-pick","vers":"0.1.8","deps":[],"cksum":"78e58478cb5e98449bd8408859b839e52da8a0fa95f727142ea292603380a93c","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-03T19:26:24Z"}
 {"name":"rgy-pick","vers":"0.1.9","deps":[],"cksum":"484042b12d856aa2c9d54fea8c1f041453afd1d3e5829743efee127335365b21","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-04T02:40:58Z"}
 {"name":"rgy-pick","vers":"0.1.10","deps":[],"cksum":"ba6a33caadd30ae8dd30904aa3dfad76567865e48fe78b2f843a3f666f50da60","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T13:02:42Z"}
+{"name":"rgy-pick","vers":"0.1.12","deps":[],"cksum":"39862986b47f39c8cdcc1325bae4e9f45098ed1ea636a6d8fd682e0c0308afd5","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-08T21:08:46Z"}
