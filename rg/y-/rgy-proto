@@ -7,3 +7,4 @@
 {"name":"rgy-proto","vers":"0.1.8","deps":[],"cksum":"95147ef07c654715953dc14903c5db2132220a0a0eff7fdcd5a2945719d17aba","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-03T19:26:29Z"}
 {"name":"rgy-proto","vers":"0.1.9","deps":[],"cksum":"cd5f9fce5cbd4d9ed172ec786ace57fad089520d67664ec3f3d20cd66dfe66f9","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-04T02:41:02Z"}
 {"name":"rgy-proto","vers":"0.1.10","deps":[],"cksum":"4e96946b415dcbbf624c44f8689f0350af6ad3aee8de9aaf4caf8283323b58f3","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T13:02:47Z"}
+{"name":"rgy-proto","vers":"0.1.12","deps":[],"cksum":"4ce2802c11f85305d4427d8a5c0826d64ec529609ddf1807700564e967f91a16","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-08T21:08:55Z"}
