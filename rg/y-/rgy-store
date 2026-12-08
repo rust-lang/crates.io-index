@@ -1,0 +1,1 @@
+{"name":"rgy-store","vers":"0.1.12","deps":[{"name":"rgy-core","req":"^0.1.12","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"b4a9c63a0489908a2a24460e81e486ad874a6f553243c92fe0756d4ce04cae4e","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-08T21:47:15Z"}
