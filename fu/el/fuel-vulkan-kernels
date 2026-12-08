@@ -42,3 +42,4 @@
 {"name":"fuel-vulkan-kernels","vers":"0.81.0","deps":[],"cksum":"3515d2ac60e24db05f6f5c57bbc51055f7715a4b23d8108e6ae224364d968783","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-06T17:53:49Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.81.1","deps":[],"cksum":"a704b4bced1e2e3c1b5dac7ad70ea1800250dc339cfa103dc6d4072fc66d92d3","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T02:49:05Z"}
 {"name":"fuel-vulkan-kernels","vers":"0.83.0","deps":[],"cksum":"0f7fe552221e922fc2ff0c45c29ad0e0ae3cf1ca547418affb0c5122d058d136","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T21:26:59Z"}
+{"name":"fuel-vulkan-kernels","vers":"0.84.0","deps":[],"cksum":"bbe699875909d3a821eabaf44aa0566fdb13961c9d6144b289cf8ff3bed62d9e","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-08T04:00:02Z"}
