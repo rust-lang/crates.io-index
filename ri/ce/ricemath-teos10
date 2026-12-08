@@ -1,0 +1,1 @@
+{"name":"ricemath-teos10","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b2ccdd7d0fd8845882ec8e644832f56dc375dcc2bd7c7f9291c2bc32e17eedcc","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T06:17:17Z"}
