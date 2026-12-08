@@ -1,1 +1,2 @@
 {"name":"quat_sensor","vers":"0.1.0","deps":[],"cksum":"5905b187a78f725599cb679e8aac30e3436aa7ba2611270269bd1712bc90e64b","features":{},"yanked":false,"pubtime":"2026-11-23T17:13:46Z"}
+{"name":"quat_sensor","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"97350222b7792e192401a6794d5fc7ea30dd6768389871f2bb149d6c046409c5","features":{},"yanked":false,"pubtime":"2026-12-08T03:18:04Z"}
