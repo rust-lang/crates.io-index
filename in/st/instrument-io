@@ -1,0 +1,1 @@
+{"name":"instrument-io","vers":"0.1.0-alpha.1","deps":[{"name":"instrument-api","req":"=0.4.0-alpha.3","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"53cba5fa4a6fe77bdfc467670bcf7d71256dfe8b1ce5308cdd715286d9fc1702","features":{"async":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T06:46:18Z"}
