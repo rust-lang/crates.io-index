@@ -1,0 +1,1 @@
+{"name":"mm-io","vers":"0.1.0","deps":[{"name":"xxhash-rust","req":"^0.8","features":["xxh3"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"bd8a848a754f79f2e0b24f1f9f78beb45b5bbbde7d289e52425b2577ec3e6101","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-08T23:12:19Z"}
