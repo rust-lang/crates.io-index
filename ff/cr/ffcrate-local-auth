@@ -1,0 +1,1 @@
+{"name":"ffcrate-local-auth","vers":"0.9.0","deps":[{"name":"ffcrate-secrets","req":"^0.9.0","features":["local-auth"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"7e19d3690cb54110a03f29992142e7a12110bc43b8102ffc0c44d219d3bc7ac6","features":{},"yanked":false,"pubtime":"2026-12-08T01:31:41Z"}
