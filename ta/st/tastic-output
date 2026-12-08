@@ -1,1 +1,2 @@
 {"name":"tastic-output","vers":"0.0.1","deps":[],"cksum":"7b7eabaf88533161ecb18b03adbd065b19cc1b9b477ce752ea6380c51b969041","features":{},"yanked":false,"pubtime":"2026-12-04T04:36:45Z"}
+{"name":"tastic-output","vers":"1.5.1","deps":[{"name":"serde_json","req":"^1","features":["preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fb83ee858d4212d895035aa8d52ee91e0e0589e5486e82c97fb50f1135d67480","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-08T22:40:31Z"}
