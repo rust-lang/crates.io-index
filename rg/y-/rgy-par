@@ -6,3 +6,4 @@
 {"name":"rgy-par","vers":"0.1.8","deps":[],"cksum":"825f7f95f50a386c70fc446859d910675a9ddca9eba71e86405d7e6524bdb088","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-03T19:26:19Z"}
 {"name":"rgy-par","vers":"0.1.9","deps":[],"cksum":"e2846d40105f8de7443b66ef241750e11aea0d5e16172ef72fc574cf3bf03139","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-04T02:40:53Z"}
 {"name":"rgy-par","vers":"0.1.10","deps":[],"cksum":"1d3024491de5c0ba1b216db02bfd70a5d1950b88aab17d6e61c66319c45c678c","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-29T13:02:37Z"}
+{"name":"rgy-par","vers":"0.1.12","deps":[],"cksum":"013ab469ecc8fd72e0826ac9c948053e6317167416639a1e10b5709f8a90df05","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-08T21:08:39Z"}
