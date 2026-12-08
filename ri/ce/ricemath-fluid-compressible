@@ -1,0 +1,1 @@
+{"name":"ricemath-fluid-compressible","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"f67bc663a9b11ee76cd33febf83b8ad3d91cf45c9b312287de147e999cdb9b53","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T00:57:17Z"}
