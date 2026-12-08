@@ -1,0 +1,1 @@
+{"name":"usb4-llama-rpc","vers":"0.1.0","deps":[{"name":"usb4-rdma-core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a5be471b546dcfbae9d16107190e4cdff87c92af71321f56920f92de945165dd","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-08T12:11:06Z"}
