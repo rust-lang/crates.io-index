@@ -1,0 +1,1 @@
+{"name":"ricemath-optim-small","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8216b211cf9ebacb9eaedc831763b217ced27fa8dbda394d00337703bb019bdd","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T03:47:18Z"}
