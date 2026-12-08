@@ -1,0 +1,1 @@
+{"name":"rgy-index","vers":"0.1.12","deps":[{"name":"rgy-core","req":"^0.1.12","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"a70160063e94343269832154b4336a665ce6dafc0e80a8c9a6186102da16faa6","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-08T21:16:00Z"}
