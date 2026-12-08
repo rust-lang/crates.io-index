@@ -1,0 +1,1 @@
+{"name":"ricemath-sky","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5097006bd8a9e593a5c89bdb4e21afb9545f8e854a7577de4e957711255553ae","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T05:47:18Z"}
