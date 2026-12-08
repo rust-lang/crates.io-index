@@ -1,3 +1,4 @@
 {"name":"mkp-say-hello","vers":"0.1.0","deps":[],"cksum":"a049deebd8730cd174556a58c855e11018b1446af3a6cf075612ce1208a48f3c","features":{},"yanked":false,"pubtime":"2026-12-08T04:46:19Z"}
 {"name":"mkp-say-hello","vers":"0.2.0","deps":[],"cksum":"904ddb8a8325a3fe38a0eb738b4e78ef0597d37d4da1f82b4a34e38cd642fbc6","features":{},"yanked":false,"pubtime":"2026-12-08T06:08:09Z"}
 {"name":"mkp-say-hello","vers":"0.3.0","deps":[],"cksum":"d7f570feb0b4c80e0b92df2abdeb636f3184418f4ea7a9106e15c3a3b98a72e2","features":{"all":["hello","goodbye"],"default":["hello"],"goodbye":[],"hello":[]},"yanked":false,"pubtime":"2026-12-08T07:17:47Z"}
+{"name":"mkp-say-hello","vers":"0.3.1","deps":[],"cksum":"bf23f8b75a63caacedfdae446a6e35c503818836c7d90d888f5557759a40f1dd","features":{"all":["hello","bye"],"bye":[],"default":["hello"],"hello":[]},"yanked":false,"pubtime":"2026-12-08T07:21:37Z"}
