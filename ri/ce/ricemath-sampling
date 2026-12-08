@@ -1,0 +1,1 @@
+{"name":"ricemath-sampling","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b23f682c62f8c8d9a46105cfacd74ec03219baae7db79fd93fc37173bfd40627","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T05:27:17Z"}
