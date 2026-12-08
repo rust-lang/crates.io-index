@@ -78,3 +78,4 @@
 {"name":"fuel-storage","vers":"0.66.2","deps":[],"cksum":"ae6958d391942b4ed8a27fde3a534ffb89f18817627d2372e6ccf8d6a222a5cc","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-03-23T21:24:58Z"}
 {"name":"fuel-storage","vers":"0.66.3","deps":[],"cksum":"bbf0672e91d9547ac9eca36d4b117c0c664828251755542d6d7dd6d567ac7677","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-04-16T20:55:12Z"}
 {"name":"fuel-storage","vers":"0.66.4","deps":[],"cksum":"520caeef5d7c35eeb178da71956d151bb5ceb60cfb518329dd26899cfd5043bc","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-04-29T17:31:31Z"}
+{"name":"fuel-storage","vers":"0.66.5","deps":[],"cksum":"8547102f957295c94b5f32d14548ae8f3fa97ddef8ad223650f399a2376a8d26","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-08T16:41:11Z"}
