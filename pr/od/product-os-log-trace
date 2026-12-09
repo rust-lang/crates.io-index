@@ -1,1 +1,2 @@
 {"name":"product-os-log-trace","vers":"0.0.1","deps":[],"cksum":"b7999ad0ebe859caf00586cd7daac95fbebd4de662ba31738ab6617adcd539cc","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.69","pubtime":"2026-12-05T09:21:35Z"}
+{"name":"product-os-log-trace","vers":"0.0.2","deps":[],"cksum":"4dd3e938bda0029e5e7f56f514dcea7eb547ec862fdc7fbc581198e4727a837d","features":{"alloc":[],"default":["std"],"std":["alloc"]},"yanked":false,"rust_version":"1.69","pubtime":"2026-12-09T01:20:24Z"}
