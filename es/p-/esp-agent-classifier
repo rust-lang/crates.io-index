@@ -1,0 +1,1 @@
+{"name":"esp-agent-classifier","vers":"0.7.0","deps":[{"name":"esp-agent-model","req":"^0.7","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2728390d2e562cd66b8d5e7cc56aa620395390622fe263d32fb6c7e297ee9ca3","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-09T14:18:25Z"}
