@@ -1,0 +1,1 @@
+{"name":"r_engine_netcode","vers":"0.2.1","deps":[{"name":"bevy_ecs","req":"^0.20.1","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"e6104b6534d623c5d12260e6e527313704615877aa821271719010ac1e8ab80e","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-09T02:23:53Z"}
