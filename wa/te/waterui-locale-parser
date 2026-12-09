@@ -1,1 +1,2 @@
 {"name":"waterui-locale-parser","vers":"0.0.0","deps":[],"cksum":"a34a3fc7a2fd8e5b596a8577a2a61264a4719a857141b9c06287fc2aa6c7b75e","features":{},"yanked":false,"pubtime":"2026-12-05T02:11:40Z"}
+{"name":"waterui-locale-parser","vers":"0.5.1","deps":[{"name":"toml","req":"^1.1.8","features":["std","parse","serde"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"82b612373c430ea9db507a972ee32e72b298ebd29e74d81d794e9d003c66bf77","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-09T01:43:08Z"}
