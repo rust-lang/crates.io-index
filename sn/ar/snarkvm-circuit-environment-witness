@@ -102,3 +102,4 @@
 {"name":"snarkvm-circuit-environment-witness","vers":"4.13.0","deps":[],"cksum":"b4349785d6c482092d6bafb6da2a5934f41bc616e735e794d73397c0d40e3798","features":{},"yanked":false,"pubtime":"2026-11-16T22:44:13Z"}
 {"name":"snarkvm-circuit-environment-witness","vers":"4.13.1","deps":[],"cksum":"5cc679ed89d1b841388fb760fd9f9b53d96df1eb1efef6898b929b5dcf78ba3c","features":{},"yanked":false,"pubtime":"2026-11-17T04:49:38Z"}
 {"name":"snarkvm-circuit-environment-witness","vers":"5.0.0","deps":[],"cksum":"3b8e500c520e1b8152fa4baf044e220c41597fa24af950287ca8514ace49786a","features":{},"yanked":false,"pubtime":"2026-12-01T17:27:28Z"}
+{"name":"snarkvm-circuit-environment-witness","vers":"5.1.0","deps":[],"cksum":"1fa4d14e9922205c746c633378450b240e48aac1798953337f0873bb85e81846","features":{},"yanked":false,"pubtime":"2026-12-09T18:43:59Z"}
