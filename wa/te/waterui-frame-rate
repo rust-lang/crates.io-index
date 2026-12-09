@@ -1,1 +1,2 @@
 {"name":"waterui-frame-rate","vers":"0.0.0","deps":[],"cksum":"34da2eaebe40d5599b234cb0f44f0df839bece28694279a5bc0b6e4e9ed13d97","features":{},"yanked":false,"pubtime":"2026-12-05T02:16:50Z"}
+{"name":"waterui-frame-rate","vers":"0.5.1","deps":[{"name":"nami","req":"^0.14","features":["derive"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"42c3dde8e9aae937f05e252032aa79d94fe9d59fbfaf6b4b07011f79303d4c71","features":{},"features2":{"nami":["dep:nami"]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-09T01:42:55Z","v":2}
