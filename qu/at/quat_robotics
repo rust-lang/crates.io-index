@@ -1,2 +1,3 @@
 {"name":"quat_robotics","vers":"0.1.0","deps":[],"cksum":"b11f43a57ee6a1ba61849e928d6096380094597baeafe5b6388c739c68ae3ed0","features":{},"yanked":false,"pubtime":"2026-11-23T16:45:23Z"}
 {"name":"quat_robotics","vers":"0.1.1","deps":[],"cksum":"c8bfe7a6dcfebb3dc862d20035695c39e2155b46bedcf66afea7fee5b6ddfcfb","features":{},"yanked":false,"pubtime":"2026-11-23T16:48:45Z"}
+{"name":"quat_robotics","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"ce6be7e1339534d8c3fc3cc057402b09db91e8e249b9bbc851f87b3871849ec0","features":{},"yanked":false,"pubtime":"2026-12-09T01:21:15Z"}
