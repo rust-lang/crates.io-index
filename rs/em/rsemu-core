@@ -1,0 +1,1 @@
+{"name":"rsemu-core","vers":"0.1.0","deps":[],"cksum":"3e6b1fec89598d5eefeb27865fef489bb3654a0bf0d66d830307f6937da2a5e3","features":{"default":["std"],"dev-fdt":[],"dev-medium":[],"dev-pc":["dev-medium"],"display-png":["std"],"ram-wide":[],"std":[],"test-support":[],"trace":[],"wasm-threads":["std"]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-09T03:07:01Z"}
