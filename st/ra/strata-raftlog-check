@@ -1,0 +1,1 @@
+{"name":"strata-raftlog-check","vers":"0.1.0","deps":[{"name":"proptest","req":"^1.12.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"3a4be9b1eab67ac92fd2210f31a475d6d388a47d104be0365bcd09bc8a5f041f","features":{},"yanked":false,"pubtime":"2026-12-09T18:54:09Z"}
