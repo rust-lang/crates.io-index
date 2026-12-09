@@ -1,0 +1,1 @@
+{"name":"bald-parallel-reads","vers":"1.0.0","deps":[{"name":"tempfile","req":"^3.27.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"9826f66f8e8b6cae91ac5b67d4cb779ddc19295f4909fda6ae96721be5de2c18","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-09T20:01:16Z"}
