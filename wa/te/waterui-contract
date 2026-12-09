@@ -1,1 +1,2 @@
 {"name":"waterui-contract","vers":"0.0.0","deps":[],"cksum":"7bf6fa88711c0cca206e6efaf85181cac7134f7e2325106d113699d309d9b4da","features":{},"yanked":false,"pubtime":"2026-12-05T02:11:51Z"}
+{"name":"waterui-contract","vers":"0.5.1","deps":[{"name":"tracing","req":"^0.1.44","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"f2c2e417f9dcb796dbaf95dfd0996bb00d066d3db92b704b4707b51ab0eaeee4","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-09T01:42:25Z"}
