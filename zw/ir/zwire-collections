@@ -2,3 +2,4 @@
 {"name":"zwire-collections","vers":"0.2.0","deps":[],"cksum":"636f21106d6e7cb852e965282025ff580989d23ce8ad530bafc410c652314f5a","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-05T18:52:31Z"}
 {"name":"zwire-collections","vers":"0.3.0","deps":[],"cksum":"00d8b2bec0847dc6e7b3cab9f67b1f1140709f0fdd80eadf1cd9b99175ea5d6f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T09:49:00Z"}
 {"name":"zwire-collections","vers":"0.4.0","deps":[],"cksum":"aba42b850560fbe2415f6d7f1d9e4b784e27f2deaed491698ac00aad1f0e8507","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-06T11:27:44Z"}
+{"name":"zwire-collections","vers":"0.5.0","deps":[],"cksum":"11e291387a7a38d0f27615e65911cb729a9b4dca90ca82bccdd91d31629bd886","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-09T12:39:49Z"}
