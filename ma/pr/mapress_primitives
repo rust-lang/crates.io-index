@@ -1,0 +1,1 @@
+{"name":"mapress_primitives","vers":"0.1.0-rc.1","deps":[{"name":"geo-types","req":"^0.7.19","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"029c99d40e588f9778e2f08a3bdee31870b0be07cb36338806055566bb381033","features":{"default":[],"serde":["geo-types/serde"]},"yanked":false,"pubtime":"2026-12-09T13:50:39Z"}
