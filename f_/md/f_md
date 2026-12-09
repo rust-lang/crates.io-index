@@ -1,1 +1,2 @@
 {"name":"f_md","vers":"0.1.0","deps":[],"cksum":"706b20ddd721fae3b6d23f953a461e97b571abed7552ea7b79a134d1736e25cb","features":{},"yanked":false,"pubtime":"2026-11-21T14:34:58Z"}
+{"name":"f_md","vers":"0.1.1","deps":[{"name":"serde","req":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"26eb6731014200e6d018737a106aae21c8a7d4d8d0cd4ac721a0c41ed068dfb9","features":{},"yanked":false,"pubtime":"2026-12-09T15:43:23Z"}
