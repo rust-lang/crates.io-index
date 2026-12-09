@@ -1,1 +1,2 @@
 {"name":"rivio-liburing-sys","vers":"0.0.1","deps":[],"cksum":"11a685d47a93bfaba1ab31ef49354c48bc19e50cfec6b0102bfbf47ea31b88b9","features":{},"yanked":false,"pubtime":"2026-12-09T22:25:09Z"}
+{"name":"rivio-liburing-sys","vers":"0.1.0","deps":[{"name":"bindgen","req":"^0.73.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"63f53899793f37b6a089c006c8fae80c3dec6400be682569cda4ad2bd7d065b3","features":{},"yanked":false,"pubtime":"2026-12-09T22:52:45Z"}
