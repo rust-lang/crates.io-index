@@ -1,1 +1,2 @@
 {"name":"mateodb","vers":"0.1.0","deps":[],"cksum":"cfaf7d95d79ec640b1e1f9033a44f6e30c47f408d1c8559da84d011c8529c950","features":{},"yanked":false,"pubtime":"2026-12-10T23:02:03Z"}
+{"name":"mateodb","vers":"0.2.0","deps":[{"name":"serde_json","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1eed0e6a1de75923c400a146f549c076279c7b84a62d078ae877c35fae199dc2","features":{},"yanked":false,"pubtime":"2026-12-10T23:15:57Z"}
