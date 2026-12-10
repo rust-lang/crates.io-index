@@ -1,0 +1,1 @@
+{"name":"aimer_transpiler","vers":"26.0.0-alpha","deps":[{"name":"naga","req":"^30.0.0","features":["wgsl-in"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"44214e9a45102e2aacf5eda235128848336a3f00cd09758cc264b16dc07e73af","features":{},"yanked":false,"pubtime":"2026-12-10T23:13:04Z"}
