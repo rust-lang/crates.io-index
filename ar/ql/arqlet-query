@@ -6,3 +6,4 @@
 {"name":"arqlet-query","vers":"0.13.0","deps":[],"cksum":"e6d2c0ed7e04446276078d515459f9778503d7eb1bccd51d10e182630f75d140","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-02T16:32:59Z"}
 {"name":"arqlet-query","vers":"0.14.0","deps":[],"cksum":"b704cbe2161ac67f08709558e061fd86ec59bf6fccde36fd850a5c3fffde7c2a","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-07T15:01:33Z"}
 {"name":"arqlet-query","vers":"0.14.1","deps":[],"cksum":"fb139e7e42b19bca495fd174cbbc092bfd7f52a751333b2e879bdbe562cf41b8","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-07T16:27:14Z"}
+{"name":"arqlet-query","vers":"0.15.0","deps":[],"cksum":"8736f973b5916f157573f36907893257144f8e64a8d04f0e8452594c0a7ba2d2","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-10T13:40:13Z"}
