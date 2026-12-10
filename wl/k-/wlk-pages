@@ -1,0 +1,1 @@
+{"name":"wlk-pages","vers":"0.0.1","deps":[{"name":"libc","req":"^0.2.178","features":["std"],"optional":false,"default_features":false,"target":"cfg(unix)","kind":"normal"}],"cksum":"9bf6055fecbe8f8e6cd795e05f8d8efb709f9056ebeb1b0835c1113c270211ac","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-10T21:35:49Z"}
