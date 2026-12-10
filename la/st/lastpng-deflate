@@ -1,1 +1,2 @@
 {"name":"lastpng-deflate","vers":"0.0.0-bootstrap","deps":[],"cksum":"236f320cc9f1fa2e3f22ac83ee5e3d77b359016f84bf517c9c6f527ad7c02a5f","features":{},"yanked":false,"pubtime":"2026-12-10T08:29:27Z"}
+{"name":"lastpng-deflate","vers":"0.4.0","deps":[{"name":"miniz_oxide","req":"=0.9.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"3f8ee0058d1ef535e1aa7d6cfe6b972accd8b6675acc1661a697f7eb8c82dc8e","features":{"internals":[]},"yanked":false,"pubtime":"2026-12-10T08:46:01Z"}
