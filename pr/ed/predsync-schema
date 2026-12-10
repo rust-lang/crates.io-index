@@ -1,3 +1,4 @@
 {"name":"predsync-schema","vers":"0.1.0-rc.4","deps":[],"cksum":"8140b6a28c9d6046614669448ec1e5c700f3fa9945b82894cdbca46770f6941e","features":{"alloc":[],"default":["alloc"]},"yanked":false,"pubtime":"2026-12-02T11:48:53Z"}
 {"name":"predsync-schema","vers":"0.1.0","deps":[],"cksum":"9aca2f0f693b802c32a5d2ab45de1da5574355c4fe1e1a5ae38cba3fe0448217","features":{"alloc":[],"default":["alloc"]},"yanked":false,"pubtime":"2026-12-02T12:37:36Z"}
 {"name":"predsync-schema","vers":"0.1.1","deps":[],"cksum":"92fb12b26c9f28ac788bac167ecb36a3dd20dedb46885bda3cf670303dac7137","features":{"alloc":[],"default":["alloc"]},"yanked":false,"pubtime":"2026-12-10T13:48:31Z"}
+{"name":"predsync-schema","vers":"0.1.2","deps":[],"cksum":"fff2645f4b020236f44159740c3ff51e16ad3a89049c59be4df0cd5c27ec4b37","features":{"alloc":[],"default":["alloc"]},"yanked":false,"pubtime":"2026-12-10T14:01:35Z"}
