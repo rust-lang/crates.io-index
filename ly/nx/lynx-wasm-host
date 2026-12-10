@@ -1,0 +1,1 @@
+{"name":"lynx-wasm-host","vers":"0.1.0","deps":[{"name":"lynx-renderer","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"f07e4c98c58ecc2a3e4f5fb3116cf8a91c05d15ab45c24148f594e9d44280b20","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-10T13:24:14Z"}
