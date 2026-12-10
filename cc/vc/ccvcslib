@@ -1,0 +1,1 @@
+{"name":"ccvcslib","vers":"0.7.1","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"e5f5b75ffc836af9a91bda1b43f20dabd23345edb472bec47160f4b1ab59fb40","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-10T01:47:07Z"}
