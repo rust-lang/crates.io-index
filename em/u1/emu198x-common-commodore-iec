@@ -1,0 +1,1 @@
+{"name":"emu198x-common-commodore-iec","vers":"0.53.3","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0960dae8873a20f852f5df74702232c4669ad21c82e4535887cd7dcc6878e465","features":{},"yanked":false,"pubtime":"2026-12-10T16:43:49Z"}
