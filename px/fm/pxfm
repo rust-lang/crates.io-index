@@ -29,3 +29,4 @@
 {"name":"pxfm","vers":"0.1.28","deps":[],"cksum":"b5a041e753da8b807c9255f28de81879c78c876392ff2469cde94799b2896b9d","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-03-01T16:47:48Z"}
 {"name":"pxfm","vers":"0.1.29","deps":[],"cksum":"e0c5ccf5294c6ccd63a74f1565028353830a9c2f5eb0c682c355c471726a6e3f","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-04-16T20:06:39Z"}
 {"name":"pxfm","vers":"0.1.30","deps":[],"cksum":"d55d956fa96f5ec02be2e13af0e20391a5aa83d6a074e3ad368959d0fab299ea","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-07-06T06:43:55Z"}
+{"name":"pxfm","vers":"0.2.0","deps":[],"cksum":"1441c45389f57e0fa330cd08894754fa2223c9b6ea7dafb13a57833a87576118","features":{"bessel":[],"default":[],"erf":[],"gamma":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-10T08:54:56Z"}
