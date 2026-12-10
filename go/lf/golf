@@ -1,1 +1,2 @@
 {"name":"golf","vers":"0.1.0","deps":[],"cksum":"00e0aeb4a3dd4905a0f79ec65019ed701841f8e4e4f7b75c3fabc1ea258b424f","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-10-07T23:07:38Z"}
+{"name":"golf","vers":"0.2.0","deps":[{"name":"golf_internal","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8e8853e50db025759641f048d62a21d9a9d71ee70b91ab49e304e80332d500b0","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-10T05:36:13Z"}
