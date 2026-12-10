@@ -4,3 +4,4 @@
 {"name":"semisafe","vers":"1.1.0","deps":[],"cksum":"b64d07c17e6db579f0bbc30dd3f6c83f1c89b9727516f8e73284e8c6f26651b3","features":{},"yanked":false,"pubtime":"2026-06-18T01:34:22Z"}
 {"name":"semisafe","vers":"1.2.0","deps":[],"cksum":"acbd946a24ad67c88e0488bbf4d2d292425cda023b26c15dc21be1c89e13daf1","features":{},"yanked":false,"pubtime":"2026-06-18T15:44:32Z"}
 {"name":"semisafe","vers":"1.3.0","deps":[],"cksum":"997f563140fdd1db2ca453e4cae6097b5f777e5b51f1aa2c1bbaf724cdca1b3f","features":{},"yanked":true,"pubtime":"2026-12-10T11:17:25Z"}
+{"name":"semisafe","vers":"1.3.1","deps":[],"cksum":"031aeea00fbe72dbf5d68be43d07025e3e4a987e881fbc44410508e5da6dfd5a","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-10T11:23:49Z"}
