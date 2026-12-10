@@ -1,1 +1,2 @@
 {"name":"dbmcp-miniglob","vers":"0.0.0","deps":[],"cksum":"280324ea7015e863819697293fa2847a02a6a59b747fc50bd91a637a5fb688a9","features":{},"yanked":true,"pubtime":"2026-12-05T10:06:40Z"}
+{"name":"dbmcp-miniglob","vers":"0.24.0","deps":[{"name":"thiserror","req":"^2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2c0e4f65a77e0b6545c955fcfcda30f0c73fb40afeb78c2464992a204010b714","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-10T08:16:48Z"}
