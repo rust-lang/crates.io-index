@@ -15,3 +15,4 @@
 {"name":"minisign-verify","vers":"0.2.5","deps":[],"cksum":"22f9645cb765ea72b8111f36c522475d2daa0d22c957a9826437e97534bc4e9e","features":{},"yanked":false,"pubtime":"2026-03-03T11:54:47Z"}
 {"name":"minisign-verify","vers":"0.3.0","deps":[],"cksum":"871285dc19d8d0ebe0eef3d0e99a205f2a71363b122632cbbfa4a6c370a960ce","features":{},"yanked":false,"pubtime":"2026-09-25T08:40:55Z"}
 {"name":"minisign-verify","vers":"0.3.1","deps":[],"cksum":"34459fb1d7aa331b83fbf264269d5e59f77744162d13f2b265c6035edc8d5a25","features":{},"yanked":false,"pubtime":"2026-12-10T09:28:01Z"}
+{"name":"minisign-verify","vers":"0.3.2","deps":[],"cksum":"beec7eed7f5c4e28fcd0d431e33deda1cc005573e05cf652d00039e7a8877075","features":{},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-10T15:10:20Z"}
