@@ -35,3 +35,4 @@
 {"name":"ic-json","vers":"0.6.0","deps":[],"cksum":"036f441f13c3158ebded4130c6b2c8762b62eff8c40ea860eb64f4c0fa6fcadb","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-05T02:09:35Z"}
 {"name":"ic-json","vers":"0.7.0","deps":[],"cksum":"52d2f81ddeb0c1f69d26d7bfd309c3434d12e9e01c96ba65ff819c77c178e083","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-06T00:21:25Z"}
 {"name":"ic-json","vers":"0.8.0","deps":[],"cksum":"293ef9c6f2f213757fb67c7919b2ba77ed8af5e421e3fecf891b0e8d6a099ccc","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-08T20:44:08Z"}
+{"name":"ic-json","vers":"0.9.0","deps":[{"name":"ic-core","req":"^0.9.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"f35d2d73c73fe6883bc3eb1b02bd4e49298811edf05fcf230e0ac8c9468939bf","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-10T07:31:12Z"}
