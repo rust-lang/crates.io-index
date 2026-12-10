@@ -1,1 +1,2 @@
 {"name":"fathomdb-vector-simd","vers":"0.0.0-reserve","deps":[],"cksum":"f6de3f101d7afc346675cd6b0530c4c41cf6341e0bbee21a1029111e5b380f0b","features":{},"yanked":true,"pubtime":"2026-12-10T12:41:54Z"}
+{"name":"fathomdb-vector-simd","vers":"0.8.36","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"657f71a5467096fd659ffa77252928ef401515a760398416d23a1d92dbf07a48","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-10T16:37:29Z"}
