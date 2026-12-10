@@ -1,3 +1,4 @@
 {"name":"ecc-hypercube","vers":"0.5.0","deps":[],"cksum":"f9d05d284835585248aec0240bb30320bdf76efe0b9b48cd54082e50047bb4ea","features":{},"yanked":false,"pubtime":"2026-11-23T05:53:45Z"}
 {"name":"ecc-hypercube","vers":"0.5.1","deps":[],"cksum":"e875322f6f28847a48b207fefa003a8771e6061992015a66e5778d54b026b040","features":{},"yanked":false,"pubtime":"2026-11-23T06:00:08Z"}
 {"name":"ecc-hypercube","vers":"0.6.0","deps":[],"cksum":"a117c6253a80d0f13b407dfbd529ed9f74e95d5b2ed0359646655dafeae9589c","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.84","pubtime":"2026-12-07T04:52:48Z"}
+{"name":"ecc-hypercube","vers":"0.8.0","deps":[],"cksum":"5b866d4796abc22445a576befc6771bd8ec66b95eb182e6cac51c02de00e6f45","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.84","pubtime":"2026-12-10T05:04:02Z"}
