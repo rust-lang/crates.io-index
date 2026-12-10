@@ -1,1 +1,2 @@
 {"name":"ripplet-reactive","vers":"0.2.0","deps":[],"cksum":"fc9f5187e0d9d3be6377204c4e131d793b8a737a5f8c630d695504350f73f575","features":{},"yanked":false,"pubtime":"2026-12-10T13:02:13Z"}
+{"name":"ripplet-reactive","vers":"0.3.0","deps":[{"name":"criterion","req":"^0.5","features":[],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"3931e72d2d2c8135339cc0fc0dc40b4c12f47af42c5bf2055430fa58f5348574","features":{},"yanked":false,"pubtime":"2026-12-10T14:32:29Z"}
