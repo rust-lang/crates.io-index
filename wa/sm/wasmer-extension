@@ -1,0 +1,1 @@
+{"name":"wasmer-extension","vers":"8.0.0-alpha.1","deps":[{"name":"wasmer","req":"=8.0.0-alpha.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal","package":"wasmer-engine"}],"cksum":"64a76e065f9f0013299de2ebe3bcc2aff6789c132c0f0b1fd1a7bb702c276418","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-11T08:16:27Z"}
