@@ -1,0 +1,1 @@
+{"name":"jsonrpc-proto","vers":"0.0.0","deps":[{"name":"serde","req":"^1","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"32987161f1acd640bc04732f09ae800b5eddc043b4263b7759320fadb8b8e3e2","features":{"alloc":["serde/alloc"],"default":["std"],"std":["serde/std"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-11T08:43:08Z"}
