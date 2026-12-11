@@ -1,0 +1,1 @@
+{"name":"vogls-world","vers":"0.1.0-alpha.1","deps":[{"name":"libc","req":"^0.2","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"22809a40b6c8a64693334221ace6a30fb1e90a26b87975b4ce4c592803b7eb12","features":{},"features2":{"default":["std"],"std":["dep:libc"]},"yanked":false,"pubtime":"2026-12-11T12:24:27Z","v":2}
