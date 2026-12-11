@@ -1,1 +1,2 @@
 {"name":"zayat","vers":"0.0.1","deps":[],"cksum":"3a3b11f993171ccbe1082cef256f6bcb86f9cafde06226092186d851cf175bae","features":{},"yanked":false,"pubtime":"2026-12-10T16:56:46Z"}
+{"name":"zayat","vers":"0.1.0","deps":[{"name":"serde_json","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"548397738a75825bcaafa0e033d98fb6cb8e3c1e1009cf17ca7244a2b0734412","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-11T00:47:41Z"}
