@@ -1,1 +1,2 @@
 {"name":"soulshale-plugin","vers":"0.0.0","deps":[],"cksum":"ca829061c3ba5739a77c85865c2eed2c9f212881fec67717b5e1c06dfaac576f","features":{},"yanked":false,"pubtime":"2026-12-05T10:58:00Z"}
+{"name":"soulshale-plugin","vers":"1.0.1","deps":[{"name":"soulshale-abi","req":"^0.1.0-beta.26","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c82b44090a0516e9749bb05e0f23ca84618e145b075c3fac2f9bd8c0460101e0","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-11T18:30:38Z"}
