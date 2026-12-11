@@ -1,1 +1,2 @@
 {"name":"as-guard","vers":"0.1.0","deps":[{"name":"cfg-if","req":"^1.0.4","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"91d30d33fdcc8439f8a8b5b70c52718d0e494df4f75fa6ae77c5d4d967bcc9b8","features":{"debug":[],"default":["debug"],"release":[]},"yanked":false,"pubtime":"2026-04-08T02:37:49Z"}
+{"name":"as-guard","vers":"0.2.0","deps":[],"cksum":"aeeb369a949bb83df3c66fb2b944c735fdab77ba81073978062a8d76762f53d7","features":{"debug":[],"default":["debug"],"release":[]},"yanked":false,"pubtime":"2026-12-11T19:57:52Z"}
