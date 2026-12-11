@@ -1,1 +1,2 @@
 {"name":"geodesia-epsg","vers":"0.0.1","deps":[],"cksum":"4a3ce3f3ed9ea99fa972974ee3ac6441e864cfdf7af2f5c6e9249eaed7b3988b","features":{},"yanked":false,"pubtime":"2026-11-10T00:15:21Z"}
+{"name":"geodesia-epsg","vers":"0.1.0","deps":[{"name":"geodesia","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0768b2abb67ec4d3c31037ded6478ba3e196dd2eb1e81f87456ef9d7bb02af53","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-11T01:25:12Z"}
