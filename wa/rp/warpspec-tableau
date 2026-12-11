@@ -1,2 +1,3 @@
 {"name":"warpspec-tableau","vers":"0.3.1","deps":[],"cksum":"ffcbb167c6662170effa65ac51e5de2ee833486c0be0a54a3b3a057a9637ca77","features":{},"yanked":false,"pubtime":"2026-12-09T01:42:09Z"}
 {"name":"warpspec-tableau","vers":"0.3.2","deps":[],"cksum":"825ae53ed21cbbe4bfb292a103d7252d4e7f6b9a73cb5ddf9dd612497268a399","features":{},"yanked":false,"pubtime":"2026-12-09T12:48:16Z"}
+{"name":"warpspec-tableau","vers":"0.4.0","deps":[{"name":"warpspec-sema","req":"=0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6f5abd2189006a9d6fc93ee21f4e2fda39faa8dbdccac8a61df52e19d9a44d0d","features":{},"yanked":false,"pubtime":"2026-12-11T21:54:17Z"}
