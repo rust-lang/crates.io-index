@@ -1,0 +1,1 @@
+{"name":"fulmar-jsonrpc","vers":"0.0.0","deps":[{"name":"jsonrpc-proto","req":"^0.0.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8dc149a8fa6274c529c06a8033534b50af34a40d0f67b53d9469191ef4c1a2c9","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-11T08:43:27Z"}
