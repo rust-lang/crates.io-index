@@ -1,0 +1,1 @@
+{"name":"aimer_simd","vers":"26.0.0-alpha","deps":[{"name":"aimer_time","req":"^26.0.0-alpha","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"888e503da96d3e84e8ce044934138eb2ef913a48a42a7760de357c0d97f371d0","features":{"force-scalar":[]},"yanked":false,"pubtime":"2026-12-11T01:49:23Z"}
