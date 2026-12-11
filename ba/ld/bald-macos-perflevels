@@ -1,0 +1,1 @@
+{"name":"bald-macos-perflevels","vers":"1.0.0","deps":[{"name":"libc","req":"^0.2.186","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"macos\")","kind":"normal"}],"cksum":"16ceaa0b4f059d6cdc5b483cbe6df9265d72f163735f4ff18643e13f1c93a153","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-11T19:11:50Z"}
