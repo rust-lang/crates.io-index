@@ -1,2 +1,3 @@
 {"name":"rsemu-float","vers":"0.1.0","deps":[],"cksum":"05742335623bd5aca279a489aacbd600300ea23621195ff2e8e56c4f84846a97","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-09T03:05:31Z"}
 {"name":"rsemu-float","vers":"0.1.1","deps":[],"cksum":"51ba2b8a945b2ea9d5f8882096aa6fcfb30db47984fb26464ec9b023fee6b992","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-09T12:03:49Z"}
+{"name":"rsemu-float","vers":"0.2.0","deps":[],"cksum":"df463a1f9a2ed952d88f2896f822fc171c6abd15d2a1db2a311fe7d595bf8845","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-11T10:35:51Z"}
