@@ -1,1 +1,2 @@
 {"name":"waterui-resources","vers":"0.0.0","deps":[],"cksum":"989cf4e587306de9314572f458cecf576652d99e946959508d2342e44fb8cdcc","features":{},"yanked":false,"pubtime":"2026-12-05T02:26:49Z"}
+{"name":"waterui-resources","vers":"0.6.0","deps":[{"name":"waterui-core","req":"^0.6.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"66853afe571d75d8c43b463042888c61ff19fc4404c48d40eb65611e8c95bb3c","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T07:06:21Z"}
