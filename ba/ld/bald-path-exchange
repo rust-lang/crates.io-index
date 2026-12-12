@@ -1,0 +1,1 @@
+{"name":"bald-path-exchange","vers":"1.0.0","deps":[{"name":"libc","req":"^0.2.186","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"0fc5f2040ab4bc05a9f7c5920d4c479170dcd3c93a9548c02aa55239477b1c72","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-12T14:49:59Z"}
