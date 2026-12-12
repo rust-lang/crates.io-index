@@ -1,0 +1,1 @@
+{"name":"anydb_kv_proto","vers":"0.1.0","deps":[{"name":"prost","req":"^0.14.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"7b2184c4d51d536c3d230d73759d2be13434993b046c4711a8d4a82e91491b4e","features":{},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-12T18:45:47Z"}
