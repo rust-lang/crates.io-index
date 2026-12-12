@@ -1,0 +1,1 @@
+{"name":"tanukijson","vers":"0.3.0","deps":[],"cksum":"078989c15e5f6b9d087aad673d5f8082a8987f726c1e8547845973fea23df5bb","features":{"default":["dom","query","tesla","venturi"],"dom":[],"query":[],"tesla":[],"venturi":["tesla"]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-12T14:54:10Z"}
