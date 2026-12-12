@@ -1,1 +1,2 @@
 {"name":"msgpack-timestamp","vers":"0.1.0","deps":[],"cksum":"3a9ea8fbef4f915c68912629fe53429dadd8c4d9150eeb5b4affb21fc337a995","features":{},"yanked":false,"pubtime":"2026-01-13T21:03:04Z"}
+{"name":"msgpack-timestamp","vers":"0.1.1","deps":[{"name":"serde","req":"^1.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"010e9a6dc8e2708d7f4c2a69b85755bfb21d6f2bf4fe4bf14346781a629b9218","features":{},"yanked":false,"pubtime":"2026-12-12T14:36:54Z"}
