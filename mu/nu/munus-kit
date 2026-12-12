@@ -1,0 +1,1 @@
+{"name":"munus-kit","vers":"0.0.1","deps":[{"name":"serde_json","req":"^1.0.154","features":["std","preserve_order"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"c7783348c90e818a86343186c625a6658d285ec0370ac9b838f42c2eaa3a9426","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-12T14:30:32Z"}
