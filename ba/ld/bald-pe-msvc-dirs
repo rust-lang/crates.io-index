@@ -1,1 +1,2 @@
 {"name":"bald-pe-msvc-dirs","vers":"1.0.0","deps":[],"cksum":"ed2a07ae6f00872b8e3b7174d1ebbfd960bd710e1b93c58b9bda5870fb5998be","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-11T20:44:08Z"}
+{"name":"bald-pe-msvc-dirs","vers":"1.1.0","deps":[{"name":"bald-env","req":"^2.10.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"be8246b1c69e0cdf8425adf93ba4ba0148de38452a9a0da85dcb7180657c38fe","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-12T03:19:35Z"}
