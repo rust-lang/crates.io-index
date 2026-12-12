@@ -1,0 +1,1 @@
+{"name":"irsync-man","vers":"0.1.0-beta.9","deps":[{"name":"clap","req":"^4","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"18cac4b2065476cadf7f1c99e2777ae602fd98a3ca9bbd91fd1ca380ebbb4946","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-12T07:40:31Z"}
