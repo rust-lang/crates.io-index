@@ -1,0 +1,1 @@
+{"name":"cauchy-x86","vers":"0.1.0","deps":[{"name":"iced-x86","req":"^1.22","features":["std","decoder","intel","instr_info"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"d90e452112580ae321d6c6576d9a6a569d222919bc122f9f3324c135d574d4f4","features":{},"yanked":false,"pubtime":"2026-12-12T10:18:21Z"}
