@@ -1,2 +1,3 @@
 {"name":"irui-core","vers":"0.1.0","deps":[],"cksum":"e61a802a18525523d616e08d5f957a9fb320377e2c5431d1a958dc7e5d33d649","features":{"default":["std"],"persistent-arena":[],"std":[]},"yanked":false,"pubtime":"2026-12-08T22:26:29Z"}
 {"name":"irui-core","vers":"0.1.1","deps":[],"cksum":"1bc3509c2e2cc5d5f844cba7d0200b55d953b8e4c783976a6ae3662aa8134793","features":{"default":["std"],"persistent-arena":[],"std":[]},"yanked":false,"pubtime":"2026-12-09T00:35:29Z"}
+{"name":"irui-core","vers":"0.2.0","deps":[],"cksum":"03ed0a16e4b55cfbca744c07be017636e8557966d6a86bd02b41d9697b893bf7","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-12T09:04:01Z"}
