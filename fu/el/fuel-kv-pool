@@ -50,3 +50,4 @@
 {"name":"fuel-kv-pool","vers":"0.89.4","deps":[],"cksum":"0e96fc16b898eb87a0318244ec3ff35b3c07c716ead5f4155090a697aed63918","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-10T20:29:36Z"}
 {"name":"fuel-kv-pool","vers":"0.89.5","deps":[],"cksum":"60f23ffae1a2cc13b6bf35f3a2d8665d5d8c99531533f7334bc93cc19651c958","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-11T01:06:11Z"}
 {"name":"fuel-kv-pool","vers":"0.89.6","deps":[],"cksum":"8b6bbd6f65e43ecfef24427d56802e255c282d6e9627e3a831c393290da7868c","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-11T04:05:18Z"}
+{"name":"fuel-kv-pool","vers":"0.90.0","deps":[],"cksum":"d1cd85bcfd4793ad689df7f653505027b6c4d2ed595ef0300218bb13bfa3de24","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-12T02:22:05Z"}
