@@ -1,1 +1,2 @@
 {"name":"bald-code-rewrite","vers":"1.0.0","deps":[],"cksum":"8f31e9a8824988a00472469bd2bc199e979285fb44c4540e7cdb0f464a0c5c74","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T13:09:58Z"}
+{"name":"bald-code-rewrite","vers":"2.0.0","deps":[{"name":"bald-par","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"85714362cf03c16290c5ae2ef4cbb44c76deac12db256f6d659c92ac07b7806c","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-12T14:30:52Z"}
