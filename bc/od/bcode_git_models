@@ -1,0 +1,1 @@
+{"name":"bcode_git_models","vers":"0.0.1-alpha.1","deps":[{"name":"serde","req":"^1.0.219","features":["derive","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ab77dd3734e54010a863d541fbf3a07508ecba3ae8196bd1b0664b7513dc5f6c","features":{"default":[],"fail-on-warnings":[]},"yanked":false,"pubtime":"2026-12-14T17:37:32Z"}
