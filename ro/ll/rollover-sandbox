@@ -1,0 +1,1 @@
+{"name":"rollover-sandbox","vers":"1.0.0","deps":[{"name":"rustix","req":"^1","features":["std","fs","process"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ab708c91f3d637b769bd2e9cb204e204ffaee82749fc557d239394c3bbfdeb03","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T13:28:01Z"}
