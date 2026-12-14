@@ -1,0 +1,1 @@
+{"name":"nomd-migration","vers":"0.1.0-alpha.5","deps":[{"name":"sea-orm-migration","req":"^2","features":["sqlx-sqlite","runtime-tokio-rustls"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"603264003c0d137e504158ba676039cae1146b638cd69b815b967eaa9f84726e","features":{},"yanked":false,"pubtime":"2026-12-14T14:41:33Z"}
