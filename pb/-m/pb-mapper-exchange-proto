@@ -1,0 +1,1 @@
+{"name":"pb-mapper-exchange-proto","vers":"0.21.0","deps":[{"name":"serde","req":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"036468ec4a82be107787b8381541e01fa9239d9be675bba3b1294fa042e4103b","features":{},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-14T21:16:51Z"}
