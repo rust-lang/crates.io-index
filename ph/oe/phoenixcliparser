@@ -1,0 +1,1 @@
+{"name":"phoenixcliparser","vers":"1.0.0","deps":[{"name":"clap","req":"^4.6.10","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"941d0312b727d9ba60f2c1f7d50b6f8fe54506361a94dc1c341f8e7b203dcfa4","features":{},"yanked":false,"pubtime":"2026-12-14T14:19:59Z"}
