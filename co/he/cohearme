@@ -1,0 +1,1 @@
+{"name":"cohearme","vers":"0.1.0","deps":[{"name":"ureq","req":"^3","features":["rustls"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"924a89562d63d8cdce1aa3a82cf0b4d39a4b28cbfb8b3bdcf617b662f8fafeb7","features":{},"features2":{"default":["download"],"download":["dep:ureq"]},"yanked":false,"pubtime":"2026-12-14T18:06:07Z","v":2}
