@@ -96,3 +96,4 @@
 {"name":"bin-encode-decode","vers":"11.4.0","deps":[],"cksum":"1565d30af25271bdca82c9117872d6f112bab585cae17da815b03aba4102859c","features":{},"yanked":false,"pubtime":"2026-12-08T13:09:23Z"}
 {"name":"bin-encode-decode","vers":"11.4.1","deps":[],"cksum":"e74e108bf72c993e25ad076a03aea68a9145f3a58d8b13ac9ba59b52e0f3f35a","features":{},"yanked":false,"pubtime":"2026-12-12T23:43:17Z"}
 {"name":"bin-encode-decode","vers":"11.4.2","deps":[],"cksum":"da847eb286f3d5ddfc1ac2b969bf08115dcc6d0a663f484f04c0a2b62bdaf1bf","features":{},"yanked":false,"pubtime":"2026-12-14T04:06:55Z"}
+{"name":"bin-encode-decode","vers":"11.5.0","deps":[],"cksum":"4adf9554c3dd12553d66d8135c03cc6d311331977bc17c7fd9e3511fd97359c9","features":{},"yanked":false,"pubtime":"2026-12-14T17:09:58Z"}
