@@ -1,0 +1,1 @@
+{"name":"nltk-resf-cli","vers":"1.0.0","deps":[{"name":"nltk-resf","req":"^1.0.0","features":["http"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"82039d1fe525b9ef2f04c39fa220f46b2910f89cb40ff479f2aaa732cb21509a","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-14T15:46:43Z"}
