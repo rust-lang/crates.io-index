@@ -1,0 +1,1 @@
+{"name":"crdt-core","vers":"0.1.0","deps":[{"name":"stateright","req":"^0.31","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"f5599464bc22758819c947d79ee5834326be6bc009fbc2b1a1fabe040703aad6","features":{},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-14T16:38:25Z"}
