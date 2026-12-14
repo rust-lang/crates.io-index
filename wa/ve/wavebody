@@ -1,0 +1,1 @@
+{"name":"wavebody","vers":"0.1.0","deps":[{"name":"nalgebra","req":"^0.35.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"674013868ff111b89a7bcab52a2d1944bb20b884be6d3a87a83ef40803bb7aec","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-07T02:32:39Z"}

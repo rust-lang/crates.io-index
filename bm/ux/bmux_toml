@@ -1,0 +1,1 @@
+{"name":"bmux_toml","vers":"0.0.1-alpha.5","deps":[{"name":"serde","req":"^1.0.229","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"c210563ca80def572658611bc8de2c761ccf0f2f4874d7b731cbeb54aa3fae59","features":{"default":[],"fail-on-warnings":[]},"yanked":false,"pubtime":"2026-12-13T21:30:02Z"}

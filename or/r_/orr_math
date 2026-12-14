@@ -1,0 +1,1 @@
+{"name":"orr_math","vers":"0.0.1","deps":[{"name":"glam","req":"^0.34","features":["std","f64","i32","i64","u32"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"85661f412443b78424769d2bb2b58229452f4ab0a93614ccca8a84d7956cf338","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T05:05:49Z"}

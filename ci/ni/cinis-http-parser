@@ -1,0 +1,1 @@
+{"name":"cinis-http-parser","vers":"0.1.0","deps":[{"name":"cinis-http-core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ded58662dd457bc41e9cee20adc9147b6ff07fbdeefe378f4790b398f7cefecc","features":{"response-error":[]},"yanked":false,"pubtime":"2026-12-14T00:37:36Z"}

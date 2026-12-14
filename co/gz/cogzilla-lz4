@@ -1,0 +1,1 @@
+{"name":"cogzilla-lz4","vers":"0.15.0","deps":[{"name":"lz4_flex","req":"^0.14","features":["std","safe-encode"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"1bebb3bc3cd19d6c767306df796d87666d355f468ebe2e8b140b7eb2950aacab","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T17:07:26Z"}

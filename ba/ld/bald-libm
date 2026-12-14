@@ -1,0 +1,1 @@
+{"name":"bald-libm","vers":"1.0.0","deps":[{"name":"libc","req":"^0.2.186","features":[],"optional":false,"default_features":true,"target":"cfg(all(target_os = \"linux\", target_env = \"gnu\"))","kind":"normal"}],"cksum":"b26478a8b39fcd2398207f98ef96684055661c3c0922d2473bb911489b1ef473","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-11T07:09:53Z"}

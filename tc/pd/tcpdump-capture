@@ -1,0 +1,1 @@
+{"name":"tcpdump-capture","vers":"0.1.0","deps":[{"name":"tcpdump-sys","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"normal"}],"cksum":"4b4f6becb24334353c509c1872789a301dddf1ec88f77bbcbf17968245027914","features":{},"yanked":false,"pubtime":"2026-12-08T22:54:28Z"}

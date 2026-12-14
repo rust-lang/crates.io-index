@@ -1,0 +1,1 @@
+{"name":"jflib-x509","vers":"0.2.2","deps":[{"name":"crypto","req":"=0.2.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"jflib-crypto"}],"cksum":"ab1040a237b4d684d03b90aeea04800294b759968fa0e1b9b9eaa27a9ba3e271","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-03T10:02:44Z"}

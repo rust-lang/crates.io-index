@@ -1,0 +1,1 @@
+{"name":"exert","vers":"0.4.0","deps":[],"cksum":"e933bb925f57dc0a197965a3c244fcbde5b2184e25eef6bb4b03748d2d0b1d96","features":{"cli":["std","csv"],"csv":[],"default":["std","csv","cli"],"std":[],"wasm-abi":["std","csv"],"wasm-host":["wasm-abi"]},"yanked":false,"pubtime":"2026-12-09T04:57:07Z"}

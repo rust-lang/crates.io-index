@@ -1,0 +1,2 @@
+{"name":"brz-collections","vers":"0.0.1","deps":[],"cksum":"4fb6d369598eac4cc2397e2266858bbd7413ac112f0b523d858278bcc311bdae","features":{"cpython-set":[]},"yanked":false,"pubtime":"2026-11-13T06:28:51Z"}
+{"name":"brz-collections","vers":"0.0.2","deps":[{"name":"siphasher","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4e87db05a02e6fc13045c9e9ee1be6d4c4bef57bf9f9ace35a5b4a795bc8b08a","features":{"cpython-set":[]},"yanked":false,"pubtime":"2026-11-29T15:15:31Z"}

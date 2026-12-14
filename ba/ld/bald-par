@@ -1,0 +1,1 @@
+{"name":"bald-par","vers":"1.0.0","deps":[{"name":"rayon","req":"^1.15.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"bald-rayon"}],"cksum":"61869762ec58843363f0794eb54bdefb7e863cd21a73cd321f8a1ea66f339ffc","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-12T14:29:59Z"}

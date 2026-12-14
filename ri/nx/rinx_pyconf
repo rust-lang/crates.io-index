@@ -1,0 +1,1 @@
+{"name":"rinx_pyconf","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"eec003ffb16be33e24dc5e92de9fd5983098e4a18ae1eeaa3b21bcfd6db40c6b","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-14T08:27:11Z"}

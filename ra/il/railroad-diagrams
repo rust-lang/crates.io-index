@@ -1,0 +1,1 @@
+{"name":"railroad-diagrams","vers":"4.0.0","deps":[{"name":"kdl","req":"^6.7","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"7116f4f8da266c9ddad042ef9ca845abea97be4cc0d0dfa4adc0ab90b7f8fe1d","features":{},"features2":{"default":["kdl"],"kdl":["dep:kdl"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-10T00:42:42Z","v":2}

@@ -1,0 +1,1 @@
+{"name":"geoidx","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"55fc2f5b288fc1beea01e469f725df5f3d0739e02d94d51f4418652c29cb54e1","features":{"default":[]},"features2":{"serde":["dep:serde"]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-02T07:16:31Z","v":2}

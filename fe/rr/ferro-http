@@ -1,0 +1,1 @@
+{"name":"ferro-http","vers":"0.1.0","deps":[],"cksum":"4f676fbfc02ece1ed7c2b4907e1249a922f984b187b570d9b0c3785a0b6d730d","features":{"acme":[],"cache":[],"default":[],"experimental":["acme","otlp","cache"],"otlp":[]},"yanked":false,"rust_version":"1.82","pubtime":"2026-12-06T20:35:46Z"}

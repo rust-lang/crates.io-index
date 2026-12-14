@@ -1,0 +1,1 @@
+{"name":"anydb_pg_err","vers":"0.1.0","deps":[{"name":"anydb_base","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"88c1ea15cc8428fc179676b58fc073404c652169ed8bae0fe6a102092bcd1bbd","features":{"default":[],"errmsg-lookup":[]},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-12T19:15:53Z"}

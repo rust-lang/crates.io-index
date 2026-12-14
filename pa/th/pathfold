@@ -1,0 +1,1 @@
+{"name":"pathfold","vers":"0.1.0","deps":[{"name":"reqwest","req":"^0.12","features":["blocking"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"82757f01236f0896360ae636f1d0fe0f33b5b5c3d27383808ee27491e2fc5557","features":{},"yanked":false,"pubtime":"2026-12-07T13:27:50Z"}

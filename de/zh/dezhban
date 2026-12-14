@@ -1,0 +1,1 @@
+{"name":"dezhban","vers":"0.1.0","deps":[],"cksum":"66f6e28ee73e84b1a76c46ff572b33f924d178e6cbf372d6e3f4c8cdbff79806","features":{"alloc":[],"default":["std"],"std":["alloc"],"threaded":["std"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T09:02:03Z"}

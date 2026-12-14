@@ -1,0 +1,5 @@
+{"name":"sanscript","vers":"0.1.0","deps":[],"cksum":"1f3712236c6566a10bc0f654712ca40cad6d5fcf32094aaa3c3bda8c5389edd9","features":{},"yanked":false,"pubtime":"2026-12-13T03:51:53Z"}
+{"name":"sanscript","vers":"0.2.0","deps":[],"cksum":"ef0df2c6a9d6c35e55a7134c57e51c8b1642b607142c1364df7d0e32f585e5fd","features":{},"yanked":false,"pubtime":"2026-12-13T04:49:05Z"}
+{"name":"sanscript","vers":"0.2.1","deps":[],"cksum":"e626bf5a62838e9712c75909da114c7a50f148db606bfc79909cd4facb1d9d4e","features":{},"yanked":false,"pubtime":"2026-12-13T04:53:00Z"}
+{"name":"sanscript","vers":"0.3.0","deps":[{"name":"toml","req":"^0.8","features":["preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"bfb0a66b44016f0fea3fd8582d2d393469c29c4cd02f10767a0faad5e228ea6e","features":{},"yanked":false,"pubtime":"2026-12-14T04:55:33Z"}
+{"name":"sanscript","vers":"0.3.1","deps":[{"name":"toml","req":"^0.8","features":["preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"1334f6fbc67f47c5b903e19f9246e41da1f369a800e9c106600d8e7149c792a0","features":{},"yanked":false,"pubtime":"2026-12-14T05:49:41Z"}

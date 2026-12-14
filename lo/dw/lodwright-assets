@@ -1,0 +1,1 @@
+{"name":"lodwright-assets","vers":"0.23.0","deps":[{"name":"miniz_oxide","req":"^0.9.0","features":["with-alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"7c2b1a5d13dff09ffe342eb4915435fc4bd6d6c25654f7ef4aeba8c5f70be5b7","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T13:54:06Z"}

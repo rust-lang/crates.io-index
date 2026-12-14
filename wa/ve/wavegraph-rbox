@@ -1,0 +1,1 @@
+{"name":"wavegraph-rbox","vers":"0.2.0","deps":[{"name":"fm1-rticx","req":"^0.2.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"none\")","kind":"dev"}],"cksum":"76c29ae9abdd77d1f8578b389fc007fe822a2fc87b23b4c008ef8fa5331ed88c","features":{"default":[],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T17:34:45Z"}

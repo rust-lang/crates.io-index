@@ -1,0 +1,1 @@
+{"name":"xbrlkit-report-types","vers":"0.1.0-alpha.3","deps":[{"name":"serde","req":"^1.0.219","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"08dc6213991aea03ed2944a87c9f23a6c3dd292afd3f9d980aaca179ff711a00","features":{},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-14T06:02:36Z"}

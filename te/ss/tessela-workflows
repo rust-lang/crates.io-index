@@ -1,0 +1,1 @@
+{"name":"tessela-workflows","vers":"1.0.0","deps":[{"name":"tokio-util","req":"=0.7.20","features":["rt"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b82c7921583a22157cb4d9c9804538ac6fcb1ba84b90f576b6a26343c6a9cea8","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-11T11:58:50Z"}

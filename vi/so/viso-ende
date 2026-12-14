@@ -1,0 +1,1 @@
+{"name":"viso-ende","vers":"0.1.0","deps":[{"name":"criterion","req":"^0.7","features":[],"optional":false,"default_features":true,"target":"cfg(not(target_arch = \"wasm32\"))","kind":"dev"}],"cksum":"4cd08632c8d9e898ed7702c08e9df8e8895e1d1ea8eed15199ec76cb259494a6","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-09T03:17:46Z"}

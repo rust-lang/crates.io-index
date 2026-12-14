@@ -1,0 +1,1 @@
+{"name":"loup","vers":"0.1.0","deps":[{"name":"proptest","req":"^1","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"f019cfd80de4f6ae5755f5c8b50b18f3e535ecbe9e1d61667f66a957c032513a","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-10T13:52:43Z"}

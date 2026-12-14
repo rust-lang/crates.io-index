@@ -1,0 +1,1 @@
+{"name":"bald-elf-abi","vers":"1.0.0","deps":[{"name":"bytemuck","req":"^1.25.1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"48df7cc76e71e6f1a36515d994dde24c1d6d59ff10718ddce6c624f65b87ef8d","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T13:59:58Z"}

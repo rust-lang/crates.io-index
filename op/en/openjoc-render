@@ -1,0 +1,1 @@
+{"name":"openjoc-render","vers":"0.21.1","deps":[{"name":"rustfft","req":"^6.4.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c4ddaf8770b21a69704d96beb434681ca1a3a7d4312bd0838f952c2426b35a3c","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-06T12:14:40Z"}

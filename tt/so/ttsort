@@ -1,0 +1,1 @@
+{"name":"ttsort","vers":"0.1.0","deps":[{"name":"cc","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"d78deb538b71930ec7a2fa4b7253c9272f32db3d260fbabc85724a7704b0aa20","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-13T00:02:48Z"}

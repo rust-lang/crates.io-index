@@ -1,0 +1,1 @@
+{"name":"ffier-bridge","vers":"0.4.0","deps":[{"name":"ffier-rt","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"638f510deaf6ad42a49030d473342007fa574cb5e357d63cb3c0ad0de4967608","features":{"default":["std"],"std":["ffier-rt/std"]},"yanked":false,"pubtime":"2026-12-08T17:57:14Z"}

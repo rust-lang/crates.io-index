@@ -1,0 +1,1 @@
+{"name":"cx-poly1305","vers":"1.0.0-rc.1","deps":[{"name":"poly1305","req":"^0.8","features":[],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"2b0126f100e34d0c990fd9481e8a262b4f8e7b91a0a3b9c6da19f0ac0c371129","features":{"default":[],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-02T13:01:59Z"}
