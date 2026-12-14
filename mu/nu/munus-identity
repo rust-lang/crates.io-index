@@ -1,0 +1,1 @@
+{"name":"munus-identity","vers":"0.0.3","deps":[{"name":"subtle","req":"^2.6.1","features":["core_hint_black_box"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"d54739492962a600e5a00f5fcf871112e14682faa064d2c39cefa60b36513613","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-14T13:01:20Z"}
