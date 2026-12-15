@@ -10,3 +10,4 @@
 {"name":"si-scale","vers":"0.2.3","deps":[],"cksum":"b72e7cd0744e007e382ba320435f1ed1ecd709409b4ebd5cfbc843d77b25a8aa","features":{},"yanked":false,"pubtime":"2024-08-16T00:12:29Z"}
 {"name":"si-scale","vers":"0.3.0","deps":[],"cksum":"fa6635fb52805fa49a5798346e553cda9fd7990da8fbb2b3b2b9cf26589b4571","features":{"default":[],"lossy-conversions":[]},"yanked":false,"pubtime":"2025-12-16T12:37:34Z"}
 {"name":"si-scale","vers":"0.3.1","deps":[],"cksum":"308de7cbaf6decd2cf55e9a153bf01567ff766cc8506d4940c779d24734c04b4","features":{"default":[],"lossy-conversions":[]},"yanked":false,"pubtime":"2026-10-04T06:37:31Z"}
+{"name":"si-scale","vers":"0.3.2","deps":[],"cksum":"2f13f9dfe087c8fc72a5962ff6f4d63e7895def4ad21220037af6690b1eec229","features":{"default":[],"lossy-conversions":[]},"yanked":false,"pubtime":"2026-12-15T22:19:08Z"}
