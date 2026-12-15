@@ -23,3 +23,4 @@
 {"name":"demesne-gocompat","vers":"10.1.0","deps":[],"cksum":"4a81be9b185290f10e16a8ef6c150120bd91881301294cb8695fdc45a36c4eb6","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-11T17:02:05Z"}
 {"name":"demesne-gocompat","vers":"11.0.0","deps":[],"cksum":"57791951b1f4f71b5c59d812a9aaec54c3975d2411279f705102339e9f35e78e","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-14T14:54:03Z"}
 {"name":"demesne-gocompat","vers":"12.0.0","deps":[],"cksum":"2f12cb06481c348f2dea24271f46aa6f96db7fd0aa70635c4609657ed12f9eae","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-14T17:43:07Z"}
+{"name":"demesne-gocompat","vers":"12.0.1","deps":[],"cksum":"36aa262e0518868edd526ab4eed67bbd34aaa4cc386504131579c775276a6e51","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-15T07:06:08Z"}
