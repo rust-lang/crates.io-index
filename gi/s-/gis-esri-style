@@ -1,0 +1,1 @@
+{"name":"gis-esri-style","vers":"0.1.0","deps":[{"name":"serde_json","req":"^1","features":["preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d00263e81e81262dbb23ef4712503d6443a3c856660ad1e727b8eb5e1ed01263","features":{},"yanked":false,"pubtime":"2026-12-15T08:43:49Z"}
