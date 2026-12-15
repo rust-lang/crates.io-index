@@ -1,0 +1,1 @@
+{"name":"openapp-geo","vers":"0.2.5","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"24f3702dc50966e54d210a503adb7f3b3cf0a7d868d876bb0b275c9562556992","features":{"__test-support":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-15T11:45:09Z"}
