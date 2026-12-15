@@ -1,1 +1,2 @@
 {"name":"ucum-rust","vers":"0.1.1","deps":[],"cksum":"88ee29676fb5c4c7cc959346b827dbc808c8922eae5416244aa0db7c796ecba6","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-10T10:04:21Z"}
+{"name":"ucum-rust","vers":"0.1.2","deps":[{"name":"criterion","req":"^0.8","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"53b9be2745d79fe5c1ac4c67bb06916995f1a1d8492ebf92573c4134bf6dd54c","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-15T11:26:09Z"}
