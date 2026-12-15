@@ -9,3 +9,4 @@
 {"name":"elura-cli","vers":"0.2.10","deps":[{"name":"elura-core","req":"^0.2.10","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9632e4712f2b287ab465bbf81e2e3009b36cf4cb705b3cfa080474cb32b2b19b","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-07-23T12:36:03Z"}
 {"name":"elura-cli","vers":"0.3.0","deps":[],"cksum":"2cb46ad58a3ad4a4b5891397deef6dd4417ceafe68bb4c71f23e6cb33b36ef9a","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-07-24T08:54:43Z"}
 {"name":"elura-cli","vers":"0.3.1","deps":[],"cksum":"1c0a1ed41373fae4b31af35fd548dc653e9eadffe9947593f899553ff5782d41","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-07-24T12:10:29Z"}
+{"name":"elura-cli","vers":"0.3.2","deps":[],"cksum":"2b60b5f4a75b5cb38962ab15d91d297db75a3518adf5576761ed5cbc26f00672","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-15T08:23:23Z"}
