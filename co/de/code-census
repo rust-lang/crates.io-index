@@ -1,0 +1,1 @@
+{"name":"code-census","vers":"0.1.2","deps":[{"name":"arborium","req":"^2","features":["lang-rust","lang-tsx","lang-typescript"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"c2a98ae7d453d9355b997450a79763d1fde506c5045d0e4c654594c4adec65bb","features":{},"yanked":false,"pubtime":"2026-12-15T12:05:34Z"}
