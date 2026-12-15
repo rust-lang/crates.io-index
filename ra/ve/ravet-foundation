@@ -1,0 +1,1 @@
+{"name":"ravet-foundation","vers":"0.2.0","deps":[{"name":"libm","req":"=0.2.16","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"533b1a3f5707c80f122d692c834cea00132edd873cf80208a337c3a2abf293f4","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-15T00:58:11Z"}
