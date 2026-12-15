@@ -7,3 +7,4 @@
 {"name":"token-bucket","vers":"11.4.1","deps":[],"cksum":"e2f64c40308a8ce568f4eb34f3c345dadfb55b58fb96e6aa7959aaf6179f7fe7","features":{},"yanked":false,"pubtime":"2026-12-12T23:44:13Z"}
 {"name":"token-bucket","vers":"11.4.2","deps":[],"cksum":"a3643cab9ee9619d5103f62d1b036fa4e71275fd577342f333d0477c11a3270e","features":{},"yanked":false,"pubtime":"2026-12-14T04:07:53Z"}
 {"name":"token-bucket","vers":"11.5.0","deps":[],"cksum":"bc42d1f572ae2f24b2c3641f48cfbf6241f06bac523101528b5dfc1025ed4389","features":{},"yanked":false,"pubtime":"2026-12-14T17:11:00Z"}
+{"name":"token-bucket","vers":"11.6.0","deps":[],"cksum":"fcc38924791ffb563ad45d411cfacdaea6e99286f1b5a9d2b57e016f39288c2a","features":{},"yanked":false,"pubtime":"2026-12-15T01:39:52Z"}
