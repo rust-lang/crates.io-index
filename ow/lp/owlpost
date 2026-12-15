@@ -1,0 +1,1 @@
+{"name":"owlpost","vers":"0.3.1","deps":[{"name":"serde_json","req":"^1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"57b3407ce206e16e406970e967d5370d1f908c7d00d228018b0068bfe08a96ae","features":{},"features2":{"default":["lane"],"lane":["dep:serde_json"]},"yanked":false,"pubtime":"2026-12-15T12:31:56Z","v":2}
