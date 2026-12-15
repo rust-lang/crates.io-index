@@ -1,0 +1,1 @@
+{"name":"soundkit-tiff-palette","vers":"0.14.0","deps":[{"name":"tiff","req":"^0.11","features":["deflate","fax","lzw"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ac04eceaa4d4d13e7395c2a347a7cf6d34269db217996e41d4dfce7c8797dbb8","features":{},"yanked":false,"pubtime":"2026-12-15T07:46:33Z"}
