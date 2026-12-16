@@ -1,1 +1,2 @@
 {"name":"heap_master","vers":"0.1.0","deps":[],"cksum":"d510701d3bdcfbb5d95aa549358401c24aff358f4c3d9f24e467705231adad2c","features":{},"yanked":false,"pubtime":"2026-12-11T22:32:50Z"}
+{"name":"heap_master","vers":"0.2.0","deps":[{"name":"heap_master_macro","req":"^0.1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"868956c5e93e71bb84895510af58a80c68f76a361ae517c6b19a4d795232f69f","features":{},"features2":{"macros":["dep:heap_master_macro"]},"yanked":false,"pubtime":"2026-12-16T21:44:40Z","v":2}
