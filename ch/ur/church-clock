@@ -4,3 +4,4 @@
 {"name":"church-clock","vers":"0.11.0","deps":[],"cksum":"14ebab977a225096ee74bae2013468ad3be15d9057c0a73d9ceadcc36ff6d10e","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-13T15:54:42Z"}
 {"name":"church-clock","vers":"0.11.1","deps":[],"cksum":"c49e53f6926ebb3a7196a9ecce5b244207557677bc949f7efd88401a3e09eab5","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-13T18:38:05Z"}
 {"name":"church-clock","vers":"0.11.2","deps":[],"cksum":"d24c8843cad648906cccbbb79e694b28373d318dfdecb927ad7ebf907d70184f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-15T19:36:58Z"}
+{"name":"church-clock","vers":"0.12.0","deps":[],"cksum":"bed219294b8fcb64624d6a628e54bc6e62178d52975de5bbbe574e1b3fa12536","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-16T19:58:30Z"}
