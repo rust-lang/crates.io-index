@@ -8,3 +8,4 @@
 {"name":"relate-splitter","vers":"1.4.0","deps":[],"cksum":"d20fe2ea08d2450a566b3707ab94be4d31a77781b9bfa46b4a87f9e83d79e3bb","features":{},"yanked":false,"pubtime":"2026-11-27T14:47:52Z"}
 {"name":"relate-splitter","vers":"1.5.0","deps":[],"cksum":"a9fa1344b5d5f92cd88b26e5f18a9eb926500b4bafe43667d109e857ca6c3cbf","features":{},"yanked":false,"pubtime":"2026-12-01T08:56:40Z"}
 {"name":"relate-splitter","vers":"1.6.0","deps":[],"cksum":"aa60abc196762046cc54687a184a3dbe2657c1d43fa80e852ae6ccfb0781093f","features":{},"yanked":false,"pubtime":"2026-12-08T13:46:30Z"}
+{"name":"relate-splitter","vers":"1.7.0","deps":[{"name":"relate-core","req":"^1.7.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"27166642be7a07e1c3431039f070731ed7af76502949d3b43033461a00d0f8ff","features":{},"yanked":false,"pubtime":"2026-12-16T07:12:28Z"}
