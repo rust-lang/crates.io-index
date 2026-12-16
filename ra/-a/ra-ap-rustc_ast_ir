@@ -86,3 +86,4 @@
 {"name":"ra-ap-rustc_ast_ir","vers":"0.190.0","deps":[],"cksum":"c7efe0061b7329cdf1e6e82e7a92a4c9995777494267172ac0dd0bfe30898c6b","features":{"nightly":[]},"yanked":false,"pubtime":"2026-12-13T08:17:04Z"}
 {"name":"ra-ap-rustc_ast_ir","vers":"0.191.0","deps":[],"cksum":"5fcf411bcffe61a9a66069657a02f7fde1372892558ec1fccaae545ff6fc8249","features":{"nightly":[]},"yanked":false,"pubtime":"2026-12-16T16:14:27Z"}
 {"name":"ra-ap-rustc_ast_ir","vers":"0.171.1","deps":[],"cksum":"bc288bf6426a5732f37ae5352130d23ddd85ce17da8fd497795a9f2158cc2eaa","features":{"nightly":[]},"yanked":false,"pubtime":"2026-12-16T16:16:22Z"}
+{"name":"ra-ap-rustc_ast_ir","vers":"0.172.1","deps":[],"cksum":"b951e5bbc7d6df904c7b2bc0aacb2c815bb1061e49433c32707cf47f70869616","features":{"nightly":[]},"yanked":false,"pubtime":"2026-12-16T16:22:22Z"}
