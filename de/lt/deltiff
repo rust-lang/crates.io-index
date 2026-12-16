@@ -1,2 +1,3 @@
 {"name":"deltiff","vers":"0.1.0","deps":[],"cksum":"468b48e178f1b3a2cc7e91191c34a7a4e54c61a3d1fa4d647ae583d17047be15","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-14T10:51:03Z"}
 {"name":"deltiff","vers":"0.2.0","deps":[],"cksum":"531ecea1315e7a6f62f28033c167f272adeb17d143453066d34b9026fa858a3c","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-14T22:39:59Z"}
+{"name":"deltiff","vers":"0.3.0","deps":[],"cksum":"9fcc62c058b2b660ee95cc3aee48a6e6cd1fbadcbc144d53424beba69b2c764e","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-16T15:30:38Z"}
