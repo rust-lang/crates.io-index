@@ -1,0 +1,1 @@
+{"name":"simbiguity-core","vers":"0.4.0","deps":[{"name":"simbiguity-math","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9c18ac7fe18a508a0f6f9083e93dd9a6827f222c5e02400552dd15aca4088b17","features":{"default":[],"std":["simbiguity-math/std"]},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-16T23:48:15Z"}
