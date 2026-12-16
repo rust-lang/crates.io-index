@@ -1,0 +1,1 @@
+{"name":"lipan-pty","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2.182","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"dbf08a9390a38e51530eb151c944cf87879d6130f6697645535c7fda1a83d172","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-16T00:49:35Z"}
