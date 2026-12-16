@@ -4,3 +4,4 @@
 {"name":"lhash","vers":"1.0.0","deps":[],"cksum":"1ce05e416732631bcf201fd0a8930fbd6e55b61c87b1b091ce2a3be5b7017d8b","features":{"md5":[],"sha1":[],"sha256":[],"sha512":[]},"yanked":false,"pubtime":"2021-04-24T11:30:36Z"}
 {"name":"lhash","vers":"1.0.1","deps":[],"cksum":"6df04c84bd3f83849dd23c51be4cbb22a02d80ebdea22741558fe30127d837ae","features":{"md5":[],"sha1":[],"sha256":[],"sha512":[]},"yanked":false,"pubtime":"2021-04-24T11:37:17Z"}
 {"name":"lhash","vers":"1.1.0","deps":[],"cksum":"744a4c881f502e98c2241d2e5f50040ac73b30194d64452bb6260393b53f0dc9","features":{"md5":[],"sha1":[],"sha256":[],"sha512":[]},"yanked":false,"pubtime":"2023-12-20T14:41:04Z"}
+{"name":"lhash","vers":"1.2.0","deps":[],"cksum":"ab873da07ef84ecfcd1b180c080ed2481bcc4c1c8a6c006e4829ec080e38b1fc","features":{"md5":[],"opt-code-size":[],"sha1":[],"sha256":[],"sha512":[]},"yanked":false,"pubtime":"2026-12-16T15:27:54Z"}
