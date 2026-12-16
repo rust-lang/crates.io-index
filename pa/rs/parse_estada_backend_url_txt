@@ -1,0 +1,1 @@
+{"name":"parse_estada_backend_url_txt","vers":"1.0.0","deps":[{"name":"url","req":"^2.5.9","features":[],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"28a652127a6c572f5bd1206ec6a646498cf1bc5a536a6f913dd1b132dd8014b3","features":{},"features2":{"url":["dep:url"]},"yanked":false,"pubtime":"2026-12-16T23:04:57Z","v":2}
