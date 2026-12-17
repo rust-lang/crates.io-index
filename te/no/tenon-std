@@ -1,0 +1,1 @@
+{"name":"tenon-std","vers":"0.1.0","deps":[{"name":"tenon-lang","req":"^0.1.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"e8e8840cdff5a8c700e8bb2fa10291dce53332b411beeeebd16acff82eaff109","features":{"default":["repl"],"repl":["tenon-lang/repl"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-17T11:05:18Z"}
