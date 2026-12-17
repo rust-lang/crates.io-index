@@ -16,3 +16,4 @@
 {"name":"crisp-ast","vers":"1.13.0","deps":[],"cksum":"2db9b705704f062b2f64dbc2d2dcba01e54b89bfc21f8a21a3ee6e9c8b91bfdd","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-13T00:49:52Z"}
 {"name":"crisp-ast","vers":"1.14.0","deps":[],"cksum":"935722a6bf6f205a418ef7ca6489b5fd2a163dc3c913a3830fdde7ed18295c9a","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T12:17:02Z"}
 {"name":"crisp-ast","vers":"1.15.0","deps":[],"cksum":"061db2e0029a9592a05c865aa340f11e107be08f2485a568d3131ff228189044","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-15T00:39:35Z"}
+{"name":"crisp-ast","vers":"1.15.1","deps":[],"cksum":"05e093117245c162d3d5a75c3fcd8dd4b3f9b616bfac6ad28dd08dd437482eb8","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-17T18:32:15Z"}
