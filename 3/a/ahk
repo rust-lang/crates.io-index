@@ -31,3 +31,4 @@
 {"name":"ahk","vers":"0.9.8","deps":[],"cksum":"7dcfe219af53b3edc6baa2971ffb6093c8c7815b78aedda044a8e85f8cf6c7c3","features":{"default":["std"],"mini":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-14T12:18:32Z"}
 {"name":"ahk","vers":"0.9.9","deps":[],"cksum":"3736c9f9c422ac716f0d2512ecdb50476abed7090ffcaf809c8e2f9ce2c5eac0","features":{"default":["std"],"mini":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-14T22:04:33Z"}
 {"name":"ahk","vers":"0.9.10","deps":[],"cksum":"a74692f16cce0828a1310fbf4b66e97a17d251cf0d915d370b2c9d051abcef80","features":{"default":["std"],"mini":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-16T21:52:26Z"}
+{"name":"ahk","vers":"0.9.11","deps":[],"cksum":"9c087f0f5c35557a51d88ea2d6226a79ca5d3e81e22d1baac12d037338f76e76","features":{"default":["std"],"mini":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-17T14:25:31Z"}
