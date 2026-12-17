@@ -5,3 +5,4 @@
 {"name":"rusty_vp9","vers":"0.2.0","deps":[],"cksum":"65d7b0e252e85390305dcb1b9a455abfd5fa5ec8d587dc3a60456cf8da2046fd","features":{"prometheus-telemetry":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-13T07:44:44Z"}
 {"name":"rusty_vp9","vers":"0.2.1","deps":[],"cksum":"d5c0fb525d16b81e73da6a384541f06a5ecfcdb661fb13fbcf453aff6ff9c465","features":{"prometheus-telemetry":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-14T01:25:03Z"}
 {"name":"rusty_vp9","vers":"0.3.0","deps":[],"cksum":"46033a42db101a0d141e42e0ce93aa526dbd3ac1648acc787f07b52365a16d8d","features":{"env-tuning":[],"prometheus-telemetry":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-18T17:50:38Z"}
+{"name":"rusty_vp9","vers":"0.4.0","deps":[],"cksum":"52f64f82e090a420b06896bfaa6f7539c3477668d05eb13c7d2e86f1e49cff6d","features":{"env-tuning":[],"prometheus-telemetry":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-17T06:22:38Z"}
