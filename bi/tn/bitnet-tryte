@@ -38,8 +38,8 @@
 {"name":"bitnet-tryte","vers":"0.50.0","deps":[],"cksum":"3dd20f065a9ca04d6c71e53ad61fb73bd39ef04712ee59f3ecb616a5e1522fb5","features":{},"yanked":false,"pubtime":"2026-12-16T05:04:49Z"}
 {"name":"bitnet-tryte","vers":"0.51.0","deps":[],"cksum":"81dac5b6147958ae1c02cd4a84b58bbea88cd13112bcf9504412b7d32cab0b05","features":{},"yanked":false,"pubtime":"2026-12-16T08:37:51Z"}
 {"name":"bitnet-tryte","vers":"0.52.0","deps":[],"cksum":"f396f51aebb3234f168461f3f15ee489b7ec4ebfbeb0ec232df87df20d361a06","features":{},"yanked":false,"pubtime":"2026-12-16T09:37:48Z"}
-{"name":"bitnet-tryte","vers":"0.53.0","deps":[],"cksum":"82c21c8ea0bcfd1722b55b97d46a2c3617a55ada4732e599fc439372949a9239","features":{},"yanked":false,"pubtime":"2026-12-16T10:35:09Z"}
-{"name":"bitnet-tryte","vers":"0.54.0","deps":[],"cksum":"8384efb7561b49d44a498666b7918bd68462bfac807571ac607f0af8997784ee","features":{},"yanked":false,"pubtime":"2026-12-16T21:59:41Z"}
-{"name":"bitnet-tryte","vers":"0.55.0","deps":[],"cksum":"ea56df0a59c2937b69905355704a5b1465d0e0ec96a3923f120be5f715f33ab1","features":{},"yanked":false,"pubtime":"2026-12-16T23:20:49Z"}
-{"name":"bitnet-tryte","vers":"0.56.0","deps":[],"cksum":"9e45edc7ff72f14b9afd8c4897800c60a84faf15377b9e0f88053e1076e85d99","features":{},"yanked":false,"pubtime":"2026-12-17T00:20:05Z"}
+{"name":"bitnet-tryte","vers":"0.53.0","deps":[],"cksum":"82c21c8ea0bcfd1722b55b97d46a2c3617a55ada4732e599fc439372949a9239","features":{},"yanked":true,"pubtime":"2026-12-16T10:35:09Z"}
+{"name":"bitnet-tryte","vers":"0.54.0","deps":[],"cksum":"8384efb7561b49d44a498666b7918bd68462bfac807571ac607f0af8997784ee","features":{},"yanked":true,"pubtime":"2026-12-16T21:59:41Z"}
+{"name":"bitnet-tryte","vers":"0.55.0","deps":[],"cksum":"ea56df0a59c2937b69905355704a5b1465d0e0ec96a3923f120be5f715f33ab1","features":{},"yanked":true,"pubtime":"2026-12-16T23:20:49Z"}
+{"name":"bitnet-tryte","vers":"0.56.0","deps":[],"cksum":"9e45edc7ff72f14b9afd8c4897800c60a84faf15377b9e0f88053e1076e85d99","features":{},"yanked":true,"pubtime":"2026-12-17T00:20:05Z"}
 {"name":"bitnet-tryte","vers":"0.57.0","deps":[],"cksum":"421467b63da8ec447ca6aab18dce4daba61b8043ec20c93a57b06d60077f47ae","features":{},"yanked":true,"pubtime":"2026-12-17T01:52:17Z"}
