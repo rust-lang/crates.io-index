@@ -1,1 +1,2 @@
 {"name":"payday","vers":"0.1.0","deps":[],"cksum":"411c98ae031d33e8259f146823290005c06fb08b040103e44e65d6c9391c9e06","features":{"alloc":[],"default":["std","alloc"],"std":[]},"yanked":false,"pubtime":"2026-12-15T09:16:26Z"}
+{"name":"payday","vers":"0.1.1","deps":[],"cksum":"5f33986c7c43bbb6dfae87cfb8a523e4767fb1e5ea603c394d4ba17393286d41","features":{"alloc":[],"default":["std","alloc"],"std":[]},"yanked":false,"pubtime":"2026-12-17T00:37:07Z"}
