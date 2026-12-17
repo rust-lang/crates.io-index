@@ -109,3 +109,4 @@
 {"name":"cranelift-srcgen","vers":"0.135.11","deps":[],"cksum":"f3bf17ca9970796968718fdfc1285ac5ac21e2973e69a494ffb3ddac92263016","features":{},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-04T20:55:41Z"}
 {"name":"cranelift-srcgen","vers":"0.139.0-rc.1","deps":[],"cksum":"8b97b0a94ccfc2a5a1dc2b09dc4799c5ab6d1d7404408d3a45f4be979866cecf","features":{},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-12-05T01:19:04Z"}
 {"name":"cranelift-srcgen","vers":"0.137.5","deps":[],"cksum":"c5653ff7634b55963190c93f9cf5580810fdae3f59d483e9fcbdcb74dafe9ead","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-17T20:26:09Z"}
+{"name":"cranelift-srcgen","vers":"0.123.25","deps":[],"cksum":"5bafd582ee2897dd8455395fe2454912659fc61dccde0c8f54420fc1323ed7ee","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-17T20:27:21Z"}
