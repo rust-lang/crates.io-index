@@ -1,0 +1,1 @@
+{"name":"emend-calc","vers":"0.3.0","deps":[{"name":"emend","req":"^0.3.0","features":["refs","dates","numfmt","metadata","tables","cache"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"555da6e106c4a296b024ce505273d204cdc490ab794fec1c5a5407584c302cbd","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-17T01:51:41Z"}
