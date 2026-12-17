@@ -5,3 +5,4 @@
 {"name":"ala-data","vers":"0.1.4","deps":[],"cksum":"6df6e743cd79ece477165a500eea272837e6b60fc7302447488378dccfb986a0","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-12T11:57:08Z"}
 {"name":"ala-data","vers":"0.2.0","deps":[],"cksum":"d13dcac31b88474856b0e48366c427d526cb81893cf93b96afebb509151c7554","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T02:51:18Z"}
 {"name":"ala-data","vers":"0.3.0","deps":[],"cksum":"32b967d7328a9f66618bdcd7e2de4628c0730eb76d4a373a035695b1c718024c","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-17T00:51:47Z"}
+{"name":"ala-data","vers":"0.3.1","deps":[{"name":"ala-shared","req":"=0.3.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8717860b86be69470642c5ef406f455b326d902e9cbeeefb332a3f52a102bd03","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-17T10:30:29Z"}
