@@ -8,3 +8,4 @@
 {"name":"ino_color","vers":"3.1.2","deps":[],"cksum":"b0e094c3a4de7412a1c8c19ec9cb1013d4be8151a35399636e70373c43212707","features":{},"yanked":false,"rust_version":"1.90.0","pubtime":"2025-10-08T15:02:11Z"}
 {"name":"ino_color","vers":"4.0.0","deps":[],"cksum":"0109a1802ebdbcd33ff192430a042c3bad90c657fea47ea8077b4e08c63ef369","features":{},"yanked":false,"rust_version":"1.90.0","pubtime":"2025-10-13T07:44:46Z"}
 {"name":"ino_color","vers":"5.0.0","deps":[],"cksum":"daa8905ff180e272e3f71ab78fbd98a7f03a62e898d92f395d67aec4e36866d0","features":{},"yanked":false,"rust_version":"1.90.0","pubtime":"2026-05-14T06:59:48Z"}
+{"name":"ino_color","vers":"5.0.1","deps":[],"cksum":"27952db880f154002e08fea0573991e007a270be35c5e2e90565d76b0f177f8a","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-17T19:53:02Z"}
