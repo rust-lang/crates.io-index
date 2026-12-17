@@ -10,3 +10,4 @@
 {"name":"moa_barrier","vers":"0.8.0","deps":[{"name":"moatarget","req":"^0.8","features":[],"optional":false,"default_features":false,"target":null,"kind":"build"}],"cksum":"6e07c0e3a6ddc2237384938bb791f4153cc3e628571fdbd91397466615e56a30","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-07-23T08:41:07Z"}
 {"name":"moa_barrier","vers":"0.10.0","deps":[],"cksum":"17e8b4153f4e2192cf52dab5cb80031aa41c9c4c048351a8ce2cfe85120fd741","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-14T07:20:30Z"}
 {"name":"moa_barrier","vers":"0.11.0","deps":[],"cksum":"e39b2f86df9ca56c0c83dd53e6057d3f90fe8b76e0903402982671b3347265a6","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-15T04:50:44Z"}
+{"name":"moa_barrier","vers":"1.0.0","deps":[],"cksum":"b27edcbef1e7f10bf18ec79891f7dd4d7e0bde1ec8a01924aab521d9127a66b4","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-17T08:23:41Z"}
