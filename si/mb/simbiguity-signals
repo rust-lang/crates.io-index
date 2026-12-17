@@ -1,0 +1,1 @@
+{"name":"simbiguity-signals","vers":"0.4.0","deps":[{"name":"simbiguity-math","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a6bbc92fd660a146816daf0dd73d177aad9c97a39e932d7dd9a46e814d9b6713","features":{"default":[],"std":["simbiguity-math/std"]},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-17T06:08:47Z"}
