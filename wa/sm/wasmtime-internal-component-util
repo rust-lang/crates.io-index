@@ -103,3 +103,4 @@
 {"name":"wasmtime-internal-component-util","vers":"50.0.5","deps":[],"cksum":"168affa360bbe6684aae8949c3073d4a1ee52f4704833deb91a4b1c857f8f197","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-17T20:26:52Z"}
 {"name":"wasmtime-internal-component-util","vers":"36.0.25","deps":[],"cksum":"877198447cfd4fdb60e28be1fefe012ef52432118217a16ddda341930d7dfde7","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-17T20:28:21Z"}
 {"name":"wasmtime-internal-component-util","vers":"48.0.12","deps":[],"cksum":"287afba6e43c1140bad83f1099105828b803c5a92582ffffe6729c1b38f6dd5b","features":{},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-17T20:38:33Z"}
+{"name":"wasmtime-internal-component-util","vers":"51.0.2","deps":[],"cksum":"c5b4b88e8c53744298cd8f3f1a527fe0126442aa6ee433ecf35a6aab401d273a","features":{},"yanked":false,"rust_version":"1.97.0","pubtime":"2026-12-17T20:51:43Z"}
