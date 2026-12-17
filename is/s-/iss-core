@@ -1,2 +1,3 @@
 {"name":"iss-core","vers":"0.1.0","deps":[],"cksum":"a98dd1590d26ffa5d6509a769bf8f0a70d965c851c7ac2f58f063b878c43887e","features":{},"yanked":false,"pubtime":"2026-12-02T13:13:35Z"}
 {"name":"iss-core","vers":"0.2.0","deps":[],"cksum":"bd27ab321bae9ac6d83b2455d139012bea1c361fa99df0719f2b6ba8060f42bd","features":{},"yanked":false,"pubtime":"2026-12-02T18:28:55Z"}
+{"name":"iss-core","vers":"0.3.0","deps":[],"cksum":"4eea2204d60e42cf20779cd00a3a13d2b8c25c824d11e2e3485ddadaabca99f8","features":{"default":[],"macro-emit":[]},"yanked":false,"pubtime":"2026-12-17T07:41:41Z"}
