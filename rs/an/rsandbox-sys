@@ -1,0 +1,1 @@
+{"name":"rsandbox-sys","vers":"0.1.1","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"c80830fe5ec2a8393147f4c428000f4ae41fe3a9205bcf69b0dca6d03d7ec12d","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-17T11:09:29Z"}
