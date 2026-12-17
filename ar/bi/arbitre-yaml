@@ -1,1 +1,2 @@
 {"name":"arbitre-yaml","vers":"0.0.0","deps":[],"cksum":"e91e725300e709a175490f4b8d0f5e4e9eb19cbb9a5ca3ae3e2b466538c6c275","features":{},"yanked":false,"pubtime":"2026-12-15T20:37:12Z"}
+{"name":"arbitre-yaml","vers":"0.0.1","deps":[{"name":"arbitre-core","req":"^0.0.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fdc5a78dc2fbfa98861cbf8f871261780590eb95af2f33d33106191752132977","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-17T14:27:16Z"}
