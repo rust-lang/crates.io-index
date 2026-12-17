@@ -1,2 +1,3 @@
 {"name":"async-lattice-platform","vers":"0.2.0","deps":[],"cksum":"0f49f9d545b03c2899d98daa65f1c2566b519bc6d8afe5de0cbd016bc7b99856","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-15T16:18:27Z"}
 {"name":"async-lattice-platform","vers":"0.3.0","deps":[],"cksum":"5c1962f0aff2399e8f6bd097352da4438f21cde67e710e5fd65138a07a943c15","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-17T08:53:54Z"}
+{"name":"async-lattice-platform","vers":"0.4.0","deps":[{"name":"cap-potentia","req":"^0.1.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"77889415ca03a0c72fe7166ca2507fbb463d158e6639dbfb3e8f942b98fce2fb","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-17T13:12:08Z"}
