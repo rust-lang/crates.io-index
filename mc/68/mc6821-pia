@@ -1,0 +1,1 @@
+{"name":"mc6821-pia","vers":"0.1.0","deps":[{"name":"mc68xx-bus","req":"^0.1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"564b99cc5bd5e7ae146b5147e4066e8bc492e28c707be28f79df7ee21e7fab5e","features":{"default":[]},"features2":{"mc68xx-bus":["dep:mc68xx-bus"]},"yanked":false,"pubtime":"2026-12-17T22:13:39Z","v":2}
