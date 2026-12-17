@@ -57,3 +57,4 @@
 {"name":"djvu-bitmap","vers":"0.46.0","deps":[],"cksum":"bcd3cc8d2db41983ba20a6751ff912eff70bbc60ef8eba193e54c82236d736ce","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-17T22:47:13Z"}
 {"name":"djvu-bitmap","vers":"1.0.0-rc.1","deps":[],"cksum":"41b7e00be1e3a3e9ff030c8abf2ce937e502c10c3f649a5283a59b87c19236dd","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-11-19T18:14:42Z"}
 {"name":"djvu-bitmap","vers":"1.0.0-rc.2","deps":[],"cksum":"a7032d7ab63b1715d009dad9e65b38bdab9104be5fca55de7899a5affb9db2bc","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-06T14:43:15Z"}
+{"name":"djvu-bitmap","vers":"1.0.0-rc.3","deps":[],"cksum":"43ea149f8b73da215d53657bcfe10a9df00c194f61b0bb5ab888e57c3719b20f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-17T14:35:46Z"}
