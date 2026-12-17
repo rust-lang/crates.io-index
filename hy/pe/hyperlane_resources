@@ -193,3 +193,4 @@
 {"name":"hyperlane_resources","vers":"24.3.0","deps":[],"cksum":"6fca0813843ec66c016a1f88bb1ad07c02b3cf4ab16979be09651b8debaec00a","features":{},"yanked":false,"pubtime":"2026-12-15T08:29:29Z"}
 {"name":"hyperlane_resources","vers":"24.4.0","deps":[],"cksum":"dcf0f22233f1d31d45db99b922adb4b6f72b9a5e8235353a74416aa242b723a3","features":{},"yanked":false,"pubtime":"2026-12-15T13:21:34Z"}
 {"name":"hyperlane_resources","vers":"25.0.0","deps":[],"cksum":"aadce586ccae7d83277c0b16fbf89b4bc5b8ab420b84ced38937ba43291effe5","features":{},"yanked":false,"pubtime":"2026-12-16T10:07:30Z"}
+{"name":"hyperlane_resources","vers":"25.0.1","deps":[],"cksum":"d176ea8a2910aa7bda6821149bcf74af6755368357be92b35e1c5d257766f37c","features":{},"yanked":false,"pubtime":"2026-12-17T00:59:33Z"}
