@@ -1,1 +1,2 @@
 {"name":"bald-pe-incr-load-order","vers":"0.0.1","deps":[],"cksum":"74c4cbf39678eaa43a42b2fe399e554e4901a73351a7cfb3022c8d2fb31fab70","features":{},"yanked":false,"pubtime":"2026-12-17T02:09:59Z"}
+{"name":"bald-pe-incr-load-order","vers":"1.0.0","deps":[{"name":"bald-pe-incr-state","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"be7f3cd9a0ddd75637bfb35c992d1cf07dc221e6b4ae518953d7dff66742e6c0","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-17T02:45:27Z"}
