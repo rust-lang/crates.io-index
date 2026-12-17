@@ -11,3 +11,4 @@
 {"name":"backtape","vers":"1.7.0","deps":[],"cksum":"d690f1388b9e2ba706d738192de7d18c168dc9e721ebcb7a938b3850b7341df8","features":{},"yanked":false,"pubtime":"2026-12-16T08:04:33Z"}
 {"name":"backtape","vers":"1.8.0","deps":[],"cksum":"2547cdadaeca707cad38c254d94c3b8392b0ba7111f88bb1042ac6dcd28c852a","features":{},"yanked":false,"pubtime":"2026-12-16T13:06:05Z"}
 {"name":"backtape","vers":"1.8.1","deps":[],"cksum":"f1d47dd0f62f764cefb796d92299c276dc891cf383af7f84cbcfeb9eb769028e","features":{},"yanked":false,"pubtime":"2026-12-17T06:19:09Z"}
+{"name":"backtape","vers":"2.0.1","deps":[],"cksum":"345a1f183098d4d6d99b73e64069d2a19a151f02ea8316b4366e5666bfb30984","features":{"windows-arm64":[]},"yanked":false,"pubtime":"2026-12-17T20:38:48Z"}
