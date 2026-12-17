@@ -1,0 +1,1 @@
+{"name":"rusty_wires_tun","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"fed02686933ef55129c95bd5ba5b02771f3248b91c40c59be43e82cf42f17720","features":{},"yanked":false,"pubtime":"2026-12-17T06:28:38Z"}
