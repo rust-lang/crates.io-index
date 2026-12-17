@@ -1,2 +1,3 @@
 {"name":"unanime-kernel","vers":"0.1.1","deps":[],"cksum":"ba8987aafd1114bd11433438116808e01f33d1bc9d4acb5a3cb9557ce610535e","features":{"default":[],"fault-injection":[],"trace":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-15T03:04:44Z"}
 {"name":"unanime-kernel","vers":"0.1.2","deps":[],"cksum":"28576bacb89ab135c4124642ba692cf59116da9ec153c3d4ff128551b31d62b1","features":{"default":[],"fault-injection":[],"trace":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-15T19:34:04Z"}
+{"name":"unanime-kernel","vers":"0.1.3","deps":[],"cksum":"2fd720e38cf8a991a85ba90ed12b6b01a1742a898db5987ae9a69d7fac9a6796","features":{"default":[],"fault-injection":[],"trace":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-17T05:07:52Z"}
