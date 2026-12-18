@@ -1,0 +1,1 @@
+{"name":"mpcgain","vers":"0.1.0","deps":[{"name":"musepack-sys","req":"^0.1.0","features":["mpcgain"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0915994be6e5be3109734e580221788d92ea5c21958758ae2b6222186b8bd76e","features":{},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-18T18:17:39Z"}
