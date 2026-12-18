@@ -10,3 +10,4 @@
 {"name":"arqlet-query","vers":"0.16.0","deps":[],"cksum":"1d39a172ba72d9b0daefe3b2bb93b3b9ef6c8be8c9bde7eb2175341d7a0a4b8f","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-12T22:06:10Z"}
 {"name":"arqlet-query","vers":"0.17.0","deps":[],"cksum":"576f3650754f29b4ec591be18c3230168857d4edbc15b83518fe05fd4b90bc24","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-14T02:15:21Z"}
 {"name":"arqlet-query","vers":"0.18.0","deps":[],"cksum":"d4a3288bc40cd3bb8bf56128f1fed094b529bddbb04e46c92b5d54b8691af90c","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-16T00:15:54Z"}
+{"name":"arqlet-query","vers":"0.19.0","deps":[],"cksum":"6751694a61804c4f1fa41fb802c81248d1c30e48f89e69ebc7af6b10d9e4099f","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-18T18:29:25Z"}
