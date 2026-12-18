@@ -1,0 +1,1 @@
+{"name":"hmmpack","vers":"0.1.0","deps":[{"name":"liblzma","req":"^0.4","features":["static"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"745cad7cd2fb9b2dec9b16045ccf63feefa93276be12af117e612a242f5723f9","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-18T00:43:03Z"}
