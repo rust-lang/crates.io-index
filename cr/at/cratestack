@@ -112,3 +112,4 @@
 {"name":"cratestack","vers":"0.21.2","deps":[],"cksum":"1595469b71ce4062880102c4713f517bcafa58939147607a2e3c83d4faab921c","features":{},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-12-04T16:19:15Z"}
 {"name":"cratestack","vers":"0.23.0","deps":[],"cksum":"3e6b505f30b2f525e45c89357f4bab86ed5251377253e1ea88939774ac6aee7c","features":{},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-12-05T05:22:49Z"}
 {"name":"cratestack","vers":"0.23.1","deps":[],"cksum":"a790488964fe0fc0a3e6db7591c5ca9ad8fa06178fb8a3b535e256c5327bbe4c","features":{},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-12-05T09:21:37Z"}
+{"name":"cratestack","vers":"0.25.0","deps":[],"cksum":"bdb11e7dbc405fb7b498203a6ccf853d2cd0a034084a3667343de474900ac634","features":{},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-12-18T11:50:20Z"}
