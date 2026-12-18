@@ -125,3 +125,4 @@
 {"name":"tpm2-protocol","vers":"1.5.0","deps":[],"cksum":"faf3b3411793e1a6750c6195ae71a686ba96650a574b46e3d1ec75e7d16d87cd","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-17T18:36:09Z"}
 {"name":"tpm2-protocol","vers":"1.5.1","deps":[],"cksum":"86442cd209ea85829333947879b9354dd46b973551bfb1fa09a9c6f894b9a67e","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-17T19:48:26Z"}
 {"name":"tpm2-protocol","vers":"1.5.2","deps":[],"cksum":"80f7536a364e023faf6b8d3c4a1d2d68353129d484ef234d1ad9d7e02c5d81f9","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-18T05:00:33Z"}
+{"name":"tpm2-protocol","vers":"1.6.0","deps":[],"cksum":"1ec7fcb18e72dc30164d81e494bd406fa6b0d79f0e5c4d6a50b6aa18c1d3d724","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-18T08:25:26Z"}
