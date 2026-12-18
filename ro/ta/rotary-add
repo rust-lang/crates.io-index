@@ -8,3 +8,4 @@
 {"name":"rotary-add","vers":"0.2.1","deps":[],"cksum":"fbd2813c70a48293cb667ca3c2afc61bd08fcd7bd71821f9ee727abe722323b7","features":{},"yanked":false,"pubtime":"2025-04-29T18:27:32Z"}
 {"name":"rotary-add","vers":"0.2.2","deps":[],"cksum":"5ebd69188e17f58f52813fc7b823fbef0111872cf464f83ac26b9f83189fc214","features":{},"yanked":false,"pubtime":"2026-11-25T01:22:00Z"}
 {"name":"rotary-add","vers":"0.3.0","deps":[],"cksum":"0696f35172f9dc0a41ee2e4904494f8c9e14006293281fcd5d59bb17272a1c33","features":{"default":["num"],"num":[]},"yanked":false,"pubtime":"2026-12-18T15:04:18Z"}
+{"name":"rotary-add","vers":"0.3.1","deps":[],"cksum":"d9a723577b69289061feab135cf7f603ed008ea8a65c60ef0eeac247079838f3","features":{"default":["num"],"num":[]},"yanked":false,"pubtime":"2026-12-18T20:07:08Z"}
