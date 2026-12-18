@@ -1,0 +1,1 @@
+{"name":"dartel-tty","vers":"1.0.0","deps":[{"name":"rustix","req":"=1.1.6","features":["process","pty","stdio","system","termios"],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"89be225d27ce88c6132e00d864cf661fc5ae380c23796c3082f3ef10ca9b61fc","features":{},"yanked":false,"pubtime":"2026-12-18T08:50:00Z"}
