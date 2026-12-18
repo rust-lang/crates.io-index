@@ -1,3 +1,4 @@
 {"name":"paradiso-card-layout","vers":"0.1.0-alpha.2","deps":[],"cksum":"b97c866eb6a6c89ef484343d7aa3ea681628c7234f78257fd7c42e6eac60665a","features":{},"yanked":false,"pubtime":"2026-12-13T15:22:06Z"}
 {"name":"paradiso-card-layout","vers":"0.1.0-alpha.3","deps":[],"cksum":"5bba8fead16fbb075277c91551f7404bfd8dc0c0dc5aac776c70fbd9093ef025","features":{},"yanked":false,"pubtime":"2026-12-13T20:00:46Z"}
 {"name":"paradiso-card-layout","vers":"0.1.0-alpha.4","deps":[],"cksum":"e3eb255010c7fbb2c311916b265d66eb0b30584902f54a06b5e81cb5b5e001fa","features":{},"yanked":false,"pubtime":"2026-12-16T02:01:20Z"}
+{"name":"paradiso-card-layout","vers":"0.1.0-alpha.5","deps":[{"name":"anyway-card-layout","req":"=0.1.0-alpha.5","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"08a9e236f23513d4066f5fcd03d895fa839982ab47dca96d533ab3616a33f51c","features":{},"yanked":false,"pubtime":"2026-12-18T04:16:01Z"}
