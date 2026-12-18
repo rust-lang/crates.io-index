@@ -1,0 +1,1 @@
+{"name":"diag-core","vers":"0.1.0","deps":[{"name":"lmod","req":"^0.1.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c9aedc602e1f32d6e50ea4bc79a7b17a7808ac14dc7586c041567caa9d9073e9","features":{"default":[],"std":["lmod"]},"yanked":false,"pubtime":"2026-12-18T02:21:17Z"}
