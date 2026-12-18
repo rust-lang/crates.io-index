@@ -1,0 +1,1 @@
+{"name":"anyway-control-ocp1","vers":"0.1.0-alpha.7","deps":[{"name":"anyway-control-model","req":"=0.1.0-alpha.7","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b104484718eee0c09b67346caed2f76bcb7e35c235e1352ccbba082d0b559fec","features":{"test-support":[]},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-18T04:31:25Z"}
