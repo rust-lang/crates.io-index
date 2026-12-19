@@ -1,0 +1,1 @@
+{"name":"warren-speller-sql","vers":"0.0.1","deps":[{"name":"sqlparser","req":"^0.63.0","features":["visitor"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3382bd8e0fb595eb78dea65185580d4d8d3b007a2e1f0f5ae6f11948cffc0390","features":{},"yanked":false,"pubtime":"2026-12-19T11:52:07Z"}
