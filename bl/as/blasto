@@ -1,3 +1,4 @@
 {"name":"blasto","vers":"0.1.0","deps":[],"cksum":"41ccc76d0cfd59765c81e2e99a4ef224582e3ac38a62e2e77b57e5796755a540","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-19T02:16:59Z"}
 {"name":"blasto","vers":"0.2.0","deps":[],"cksum":"053780f4c75a95928bcff6b1ca733ae96b30c1eb3bb4ebb7c20e65898872a02d","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-19T02:48:49Z"}
 {"name":"blasto","vers":"0.2.1","deps":[],"cksum":"a8e375a26c630a6a15c954e479381a79f92ae590f499940174e01e3eaff76efa","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-19T03:36:31Z"}
+{"name":"blasto","vers":"0.4.0","deps":[],"cksum":"d125db14db0dccf2f7b2ace6d5a61aaa3d561bd6eab06817d912b1012ae5db33","features":{"bundled-sdk":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-19T07:13:03Z"}
