@@ -10,3 +10,4 @@
 {"name":"hmac-sha256-sign","vers":"11.8.0","deps":[],"cksum":"def9cb3ae274a9a20d78b449015388579f04d0f6e52b1c6ff924010b947e330a","features":{},"yanked":false,"pubtime":"2026-12-16T05:32:14Z"}
 {"name":"hmac-sha256-sign","vers":"12.0.0","deps":[],"cksum":"451f11f43cbdb6043693dc68dbd1679718b3fd7088932c9243fa2a7db5edac60","features":{},"yanked":false,"pubtime":"2026-12-16T07:39:13Z"}
 {"name":"hmac-sha256-sign","vers":"12.1.0","deps":[],"cksum":"f9bbe9ef8c1ad12efdd032aa2892018c10b8973ec0958b290dc5fae38785fec8","features":{},"yanked":false,"pubtime":"2026-12-19T02:22:13Z"}
+{"name":"hmac-sha256-sign","vers":"12.2.0","deps":[],"cksum":"75575f921d8579ad709b9636b4830b9cda3e6445e8af64aeb61a512e04eaccbc","features":{},"yanked":false,"pubtime":"2026-12-19T06:57:13Z"}
