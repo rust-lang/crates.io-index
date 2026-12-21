@@ -1,0 +1,1 @@
+{"name":"ceexp-bigint","vers":"0.1.0","deps":[{"name":"proptest","req":"^1","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"005215cd30f8d5a6d4d1ac8c908baafee51392c524d732093fc3995c898ae15f","features":{"asm":[],"default":["asm"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T19:31:13Z"}
