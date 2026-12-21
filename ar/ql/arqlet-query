@@ -11,3 +11,4 @@
 {"name":"arqlet-query","vers":"0.17.0","deps":[],"cksum":"576f3650754f29b4ec591be18c3230168857d4edbc15b83518fe05fd4b90bc24","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-14T02:15:21Z"}
 {"name":"arqlet-query","vers":"0.18.0","deps":[],"cksum":"d4a3288bc40cd3bb8bf56128f1fed094b529bddbb04e46c92b5d54b8691af90c","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-16T00:15:54Z"}
 {"name":"arqlet-query","vers":"0.19.0","deps":[],"cksum":"6751694a61804c4f1fa41fb802c81248d1c30e48f89e69ebc7af6b10d9e4099f","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-18T18:29:25Z"}
+{"name":"arqlet-query","vers":"0.20.0","deps":[],"cksum":"2420a034c701e92a790ad01522cc8591008429af1c16b1e240fc3b20b39ad83f","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-21T17:47:17Z"}
