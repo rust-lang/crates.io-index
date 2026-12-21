@@ -1,1 +1,2 @@
 {"name":"diskkit","vers":"0.1.0","deps":[],"cksum":"95cb9ad14738271c45210daf32de0d6e151f1f7b4901db34b72de7d25fc167c1","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T16:46:29Z"}
+{"name":"diskkit","vers":"0.2.0","deps":[],"cksum":"3f44ddc9880bbdc4cc70d0c5be5fadc3ad00d254d923280d92b79a51b14a9142","features":{"default":[],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T19:39:55Z"}
