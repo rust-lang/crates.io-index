@@ -1,0 +1,1 @@
+{"name":"acton-consensus","vers":"11.0.0","deps":[{"name":"serde","req":"^1.0","features":["derive","derive","rc"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"eec5c2370b095a662fcf2081251fca1eecb9d8fd196b09ae6ff5cf1cf6ebd6eb","features":{},"yanked":false,"pubtime":"2026-12-21T13:09:18Z"}
