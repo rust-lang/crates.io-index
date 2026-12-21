@@ -1,0 +1,1 @@
+{"name":"fuhenrandom-core","vers":"0.1.1","deps":[{"name":"proptest","req":"^1","features":["alloc","no_std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"a3bcfb22302bef680615e9c3fa5537f6387576d7321e93a1aa840c05bfe1b16f","features":{"default":[],"seeded":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-21T23:56:55Z"}
