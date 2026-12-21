@@ -3,3 +3,4 @@
 {"name":"interleaf-core","vers":"0.2.4","deps":[],"cksum":"85547d9a4cdcba6f635b4b78ec56be32a0f3384638cbcf4732c93c19c91e8224","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T18:05:40Z"}
 {"name":"interleaf-core","vers":"0.3.0","deps":[],"cksum":"679bc7c12906c8ce61ef81f2741069c7f7286b101af52e7af8afee977449fe21","features":{"default":[],"full":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T18:20:08Z"}
 {"name":"interleaf-core","vers":"0.3.2","deps":[],"cksum":"2791d0e6e08bc96337c81c9597d3b0b13e77ac4d8115e5d9b2969820f75e1de5","features":{"default":[],"full":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T18:33:22Z"}
+{"name":"interleaf-core","vers":"0.4.0","deps":[],"cksum":"e228484ca33cac399ac507bf58f3bbf74d9e8335837f1edb34fb08b1fcbd3002","features":{"default":[],"full":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T19:21:33Z"}
