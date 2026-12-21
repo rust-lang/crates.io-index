@@ -16,3 +16,4 @@
 {"name":"cli_contracts_runtime","vers":"0.37.11","deps":[],"cksum":"bbcc3943bb6b6745b72f923518690aaf3ef30da144ee98983d83441db2257f6c","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-20T13:29:50Z"}
 {"name":"cli_contracts_runtime","vers":"0.37.12","deps":[],"cksum":"94090fd6589a355848c784e329b71bf5f011a65ba8b9c669ac965f32afa31ab8","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-21T10:27:05Z"}
 {"name":"cli_contracts_runtime","vers":"0.37.13","deps":[],"cksum":"8259ea9551f350b57014292bc79249db0e4c5edbccf5ad24d952825265c42319","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-21T14:27:07Z"}
+{"name":"cli_contracts_runtime","vers":"0.37.14","deps":[],"cksum":"72d4127f2f7644a1ef6b58920036c0d23bf872b87252d0916e3d80b40b15e9dc","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-21T18:00:20Z"}
