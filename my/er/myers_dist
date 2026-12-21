@@ -1,0 +1,1 @@
+{"name":"myers_dist","vers":"0.1.0","deps":[{"name":"fearless_simd","req":"^1.4.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"2060be56298e22aea46248c0f9027b491916a07b34cb66e9f32c4ff452a5c5d9","features":{"alloc":[],"default":["std","alloc"],"std":["alloc","fearless_simd/std"]},"yanked":false,"pubtime":"2026-12-21T23:25:57Z"}
