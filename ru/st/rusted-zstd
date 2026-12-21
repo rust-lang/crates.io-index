@@ -1,0 +1,1 @@
+{"name":"rusted-zstd","vers":"0.1.0","deps":[{"name":"zstd","req":"^0.14.5","features":["zstdmt"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"19318484b9a84e0f0d6a118c3efd15c2ee796cda283a875bcecf2dc2f9eb0b4f","features":{"compress":[],"prof":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-13T01:07:44Z"}

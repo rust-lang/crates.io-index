@@ -1,0 +1,1 @@
+{"name":"blr_sys","vers":"0.1.0","deps":[{"name":"pyo3","req":"^0.30","features":["abi3-py310"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"23ef408d535bcaca70e519c9eaf9811d4575ee242cf0dfd36cc6a4d6598a1c29","features":{"default":[]},"features2":{"python":["dep:pyo3"]},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-04T00:33:38Z","v":2}

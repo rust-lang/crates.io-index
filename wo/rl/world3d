@@ -1,0 +1,2 @@
+{"name":"world3d","vers":"0.1.0","deps":[],"cksum":"6243a7ccfcbcc5040b06e2d42376d2a7d504227f371080ae3583616badce6bd6","features":{},"yanked":false,"pubtime":"2026-12-19T07:40:25Z"}
+{"name":"world3d","vers":"0.1.1","deps":[{"name":"doublex","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"238bf13201f3568cc53f38e3d385c13fac277e49bfc134f20802c3d32fd79ed2","features":{},"yanked":false,"pubtime":"2026-12-19T08:55:12Z"}

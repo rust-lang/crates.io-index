@@ -1,0 +1,1 @@
+{"name":"crumbkit-signal","vers":"0.6.12","deps":[{"name":"libc","req":"^0.2.190","features":[],"optional":false,"default_features":false,"target":"cfg(unix)","kind":"normal"}],"cksum":"ce3aff99b1d4ff966cd814c248fa339d0897f8403a2698875687faca6dd63ab8","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-19T21:20:52Z"}

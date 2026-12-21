@@ -1,0 +1,2 @@
+{"name":"dynamo-worker-selection-policy-catalog","vers":"0.0.0-prerelease.0","deps":[],"cksum":"b3520471613fe3b730c7907ed8d70f0cae5f02af305b6a8fc3da1d5d6ea8aac1","features":{},"yanked":false,"pubtime":"2026-12-05T02:27:15Z"}
+{"name":"dynamo-worker-selection-policy-catalog","vers":"1.8.0","deps":[{"name":"dynamo-kv-router","req":"^1.8.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d1105fb0f09f8663293342d13a0d5361834f307b5b2a06f6ab03cb4d0226731e","features":{},"yanked":false,"pubtime":"2026-12-18T06:17:08Z"}

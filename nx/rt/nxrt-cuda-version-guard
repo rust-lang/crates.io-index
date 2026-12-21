@@ -1,0 +1,2 @@
+{"name":"nxrt-cuda-version-guard","vers":"0.1.0-dev.7","deps":[],"cksum":"38500cdd73ac1ef77da16c90efe51d0a99c9da321b9d37f44844dc1d441c10a3","features":{"cuda":[],"cuda-12060":[],"cuda-12080":[],"cuda-12090":[],"cuda-13000":[],"default":[]},"yanked":false,"pubtime":"2026-12-17T23:21:22Z"}
+{"name":"nxrt-cuda-version-guard","vers":"0.1.0-dev.8","deps":[],"cksum":"6319acb9556f7bd9b9de27019900e90a23d72c759d0159e94a7747e6e150854f","features":{"cuda":[],"cuda-12060":[],"cuda-12080":[],"cuda-12090":[],"cuda-13000":[],"default":[]},"yanked":false,"pubtime":"2026-12-20T00:12:50Z"}

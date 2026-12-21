@@ -1,0 +1,1 @@
+{"name":"ui_any","vers":"0.1.0","deps":[{"name":"zerocopy","req":"^0.8.66","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d0b4d1da015bed96d7e9feb7dde6f3b941d1ba1fc5d2ddc1a2d069c5cc8f779d","features":{},"yanked":false,"pubtime":"2026-12-20T23:11:09Z"}

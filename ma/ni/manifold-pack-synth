@@ -1,0 +1,1 @@
+{"name":"manifold-pack-synth","vers":"0.2.6","deps":[{"name":"manifold-node","req":"^0.2.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ce27667db61dbb52c197ee5b8463013113c77a0af05b3294382fad566969f2db","features":{"default":["module"],"module":[]},"yanked":false,"pubtime":"2026-12-19T04:55:50Z"}

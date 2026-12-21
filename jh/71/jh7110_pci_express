@@ -1,0 +1,1 @@
+{"name":"jh7110_pci_express","vers":"0.1.0","deps":[{"name":"pci_configuration_space","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"31b799be51d7ec657cb9de461ee1c9b291196af222848aa0cccdef03b7f521e1","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-15T04:58:47Z"}

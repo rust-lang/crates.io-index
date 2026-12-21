@@ -1,0 +1,2 @@
+{"name":"nmax-html","vers":"0.0.0","deps":[],"cksum":"99d1f4fcddc579effbe5b5ca1fc4eda0fd1aaac1e357420199f5a1b32696e417","features":{},"yanked":true,"pubtime":"2026-12-13T15:22:09Z"}
+{"name":"nmax-html","vers":"0.6.0","deps":[{"name":"html5ever","req":"^0.40.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a625081a3596ba6ad18dbbd909500fe37567cd927d78190debf4848209c2c052","features":{},"yanked":false,"pubtime":"2026-12-13T16:03:10Z"}

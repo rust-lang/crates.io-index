@@ -1,0 +1,1 @@
+{"name":"lootrs-tui-ui","vers":"0.2.0","deps":[{"name":"ratatui","req":"^0.30","features":["crossterm"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"68243662b115b62a9344c5e0afe066a71053c2b8034da459b60f77639adc58c2","features":{},"yanked":false,"pubtime":"2026-12-08T13:10:33Z"}

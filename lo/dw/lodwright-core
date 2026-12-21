@@ -1,0 +1,1 @@
+{"name":"lodwright-core","vers":"0.23.0","deps":[{"name":"miniz_oxide","req":"^0.9.0","features":["with-alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8dd4aaa9985300ad62bf2da7aa8b2d19b4064c5523ff5e319e1e3d63c20362fc","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T13:54:21Z"}

@@ -1,0 +1,1 @@
+{"name":"raft-fsm","vers":"0.1.0","deps":[{"name":"stateright","req":"^0.31","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"53d8dd23b4bf5a2f0524a60d6a7ad1523843bb152d5029f6f26a1ad28b8afc32","features":{},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-14T21:18:25Z"}

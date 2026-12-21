@@ -1,0 +1,1 @@
+{"name":"bald-pe-archive-offers","vers":"1.0.0","deps":[{"name":"twox-hash","req":"^2.1.2","features":["xxhash3_128","std","xxhash3_64"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"abb43c2441cd59e666ed00ea879197d1d3d4a03617fc4ed5a5988d7e191498ad","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-15T19:29:59Z"}

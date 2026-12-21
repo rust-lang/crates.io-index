@@ -1,0 +1,2 @@
+{"name":"osml-libjpeg-turbo-sys","vers":"0.0.0","deps":[],"cksum":"fa7e4714565edd3b01a0905508dea5dda58d1822492e561b3cd26dab64b3da13","features":{},"yanked":true,"pubtime":"2026-12-14T21:07:36Z"}
+{"name":"osml-libjpeg-turbo-sys","vers":"0.3.0","deps":[{"name":"tempfile","req":"^3","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"311f775467f3ffe738b0a2f30be6fc8238183f0c9214b1f334d1f8fcc9fb276c","features":{},"yanked":false,"links":"osml_turbojpeg","rust_version":"1.89","pubtime":"2026-12-15T20:52:14Z"}

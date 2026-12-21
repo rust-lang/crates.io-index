@@ -1,0 +1,1 @@
+{"name":"gatel-observe","vers":"0.2.0","deps":[{"name":"time","req":"^0.3","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"d640950605731a0f8fe20e71db85fab81d39eaa43252bef287f62edc6bdfbced","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-14T09:17:27Z"}

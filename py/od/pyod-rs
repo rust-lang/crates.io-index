@@ -1,0 +1,1 @@
+{"name":"pyod-rs","vers":"0.1.0","deps":[{"name":"burn","req":"=0.22.1","features":["std","optim","flex"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"a5668bd047976baa947b42353e65eb447374912e995a4c5a3c4e24d78dc27a12","features":{},"features2":{"deep":["dep:burn"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-15T22:52:29Z","v":2}

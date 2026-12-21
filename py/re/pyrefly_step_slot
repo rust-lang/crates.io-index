@@ -1,0 +1,1 @@
+{"name":"pyrefly_step_slot","vers":"0.0.1006000-dev.5","deps":[{"name":"loom","req":"^0.7.3","features":[],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"normal"}],"cksum":"c4c5d696afffad3f197d6d996646d9d96ecd3ea27fd6a4620f5a7ad84e836528","features":{},"yanked":false,"pubtime":"2026-12-17T23:04:27Z"}

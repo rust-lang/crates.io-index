@@ -1,0 +1,1 @@
+{"name":"simbiguity-sky","vers":"0.4.0","deps":[{"name":"simbiguity-math","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"36ce68b3dcb52b23921904bfca37fd7cc2742bddfe46d68d470e05d9a6940570","features":{"default":[],"std":["simbiguity-math/std"]},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-17T06:29:03Z"}

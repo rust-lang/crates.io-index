@@ -1,0 +1,5 @@
+{"name":"irui-core","vers":"0.1.0","deps":[],"cksum":"e61a802a18525523d616e08d5f957a9fb320377e2c5431d1a958dc7e5d33d649","features":{"default":["std"],"persistent-arena":[],"std":[]},"yanked":false,"pubtime":"2026-12-08T22:26:29Z"}
+{"name":"irui-core","vers":"0.1.1","deps":[],"cksum":"1bc3509c2e2cc5d5f844cba7d0200b55d953b8e4c783976a6ae3662aa8134793","features":{"default":["std"],"persistent-arena":[],"std":[]},"yanked":false,"pubtime":"2026-12-09T00:35:29Z"}
+{"name":"irui-core","vers":"0.2.0","deps":[],"cksum":"03ed0a16e4b55cfbca744c07be017636e8557966d6a86bd02b41d9697b893bf7","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-12T09:04:01Z"}
+{"name":"irui-core","vers":"0.2.1","deps":[],"cksum":"a4f0d17041a43f5179b077e880e01fa478f6f535f6eac0ee8ca4871cabacdf40","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-14T11:18:11Z"}
+{"name":"irui-core","vers":"0.2.2","deps":[],"cksum":"1b592e5cf7aaf02b3211104b2061c00eab504fd331be4787c6ba4e459a5dc11b","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-14T12:43:29Z"}

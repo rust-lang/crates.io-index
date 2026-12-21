@@ -1,0 +1,2 @@
+{"name":"jni-high-build","vers":"0.1.0","deps":[],"cksum":"deba4bca9dc2ef21c3a853bb819fef11edd2714b916ba912b56cd69bd0928ae3","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-07-26T10:42:22Z"}
+{"name":"jni-high-build","vers":"0.2.0","deps":[{"name":"thiserror","req":"^2.0.21","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6a2ac2359112d4e6653bd1b3700626adae992991bc3bbc13052c9319777a2a6a","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-18T17:06:53Z"}

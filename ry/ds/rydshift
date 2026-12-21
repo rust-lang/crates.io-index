@@ -1,0 +1,1 @@
+{"name":"rydshift","vers":"0.2.0","deps":[],"cksum":"aecb3ee1e1da2f1c9e8bb4058500e9f417120011f8f960f3f87019646862f3a4","features":{"appkit":["foundation"],"apple":[],"core_graphics":["apple"],"foundation":["core_graphics"],"swiftui":["foundation"],"uikit":["foundation"],"web":[]},"yanked":false,"pubtime":"2026-11-30T21:19:48Z"}

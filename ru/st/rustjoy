@@ -1,0 +1,1 @@
+{"name":"rustjoy","vers":"0.6.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0d6ceb86f7f8a4dba7a19163c40b87cbab350b2fc335430d9a85185b3d804bc9","features":{"powr-cards":[]},"features2":{"pure-libm":["dep:libm"]},"yanked":false,"pubtime":"2026-12-18T21:07:14Z","v":2}

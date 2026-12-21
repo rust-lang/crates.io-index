@@ -1,0 +1,2 @@
+{"name":"libatrac","vers":"0.1.0","deps":[],"cksum":"96cc6ced4f5a319a5f41cdcfe725088e9a02e8cf5da5aa5de32fa161528c006c","features":{"alloc":[],"default":["std"],"std":["alloc"]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-01T17:00:30Z"}
+{"name":"libatrac","vers":"0.1.1","deps":[],"cksum":"26f692960e9ea6a1dd5967f0fb50f6aeba2037b73ca7bccc14a2f3e557914176","features":{"alloc":[],"default":["std"],"std":["alloc"]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-05T23:50:53Z"}

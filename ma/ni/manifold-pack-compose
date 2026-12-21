@@ -1,0 +1,1 @@
+{"name":"manifold-pack-compose","vers":"0.2.6","deps":[{"name":"manifold-node","req":"^0.2.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ca62c51c006b03cc69e5c5b5dee1639165ff62f0bdde70c7a756f14c647f8b7d","features":{"default":["module"],"module":[]},"yanked":false,"pubtime":"2026-12-19T05:26:30Z"}

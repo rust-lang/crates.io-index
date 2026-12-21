@@ -1,0 +1,2 @@
+{"name":"bald-hash-slots","vers":"1.0.0","deps":[],"cksum":"9ffd37356db2e8eb76d2db3eb6fdabf0b5a43160fa890b28cc173f4a54c66d20","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-12T22:15:09Z"}
+{"name":"bald-hash-slots","vers":"1.1.0","deps":[{"name":"bald-parallel-write","req":"^4.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6c571ecd22ee758fffd224a5da74ee0a77f8bd17e1ca2842070f55e6f42314b6","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-13T00:45:48Z"}

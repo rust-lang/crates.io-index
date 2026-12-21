@@ -1,0 +1,1 @@
+{"name":"simbiguity-anim","vers":"0.4.0","deps":[{"name":"simbiguity-math","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"944cbdad0e67c371d1ba48b6c3a5063a0bb179ab71138255bd22b24a12d1a5e2","features":{"default":[],"std":["simbiguity-math/std"]},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-16T23:48:07Z"}

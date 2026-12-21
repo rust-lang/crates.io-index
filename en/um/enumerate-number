@@ -1,0 +1,4 @@
+{"name":"enumerate-number","vers":"0.1.0","deps":[],"cksum":"0115b2819a79236e880b4efa43c4ae644bbe52745afce387a88f03a89b93912c","features":{},"yanked":false,"pubtime":"2025-06-28T08:58:26Z"}
+{"name":"enumerate-number","vers":"0.1.1","deps":[],"cksum":"f93cc4b29211be00e67d5928c5effe064ee915335bef36ed4ef2dde83bc2b314","features":{},"yanked":false,"pubtime":"2025-06-28T09:11:04Z"}
+{"name":"enumerate-number","vers":"0.1.2","deps":[],"cksum":"f2ccdf10c3c0cfc91b18bffe3b5ff603b5667dabf7abc378e32a786347eb28f0","features":{},"yanked":false,"pubtime":"2026-12-18T21:12:54Z"}
+{"name":"enumerate-number","vers":"0.1.3","deps":[{"name":"enumerate-base","req":"^0.1.3","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5d5f414eb57257ddd5321050f0830942c286b83ad34b4904e42fda23aebb4195","features":{},"yanked":false,"rust_version":"1.64","pubtime":"2026-12-18T21:51:49Z"}

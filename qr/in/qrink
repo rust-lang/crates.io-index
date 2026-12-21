@@ -1,0 +1,1 @@
+{"name":"qrink","vers":"2.3.0","deps":[{"name":"qrcode-rs","req":"^2.3.0","features":["cli"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"a5ab64608a3e81fcfb7e32c20cf6933db26b0aa04ab73eb98419b6c46607942c","features":{},"yanked":false,"pubtime":"2026-12-20T11:32:25Z"}

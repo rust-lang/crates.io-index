@@ -1,0 +1,1 @@
+{"name":"blincs","vers":"0.1.0-alpha.0","deps":[{"name":"blake3-servil-core","req":"=0.17.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"89dc614108ad02bb212f0816588b8dee8344666a4d7aea017f4aa612d418728d","features":{"default":["std"],"glitch-hardening":[],"std":[]},"yanked":true,"pubtime":"2026-12-08T02:35:51Z"}

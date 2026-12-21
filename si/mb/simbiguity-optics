@@ -1,0 +1,1 @@
+{"name":"simbiguity-optics","vers":"0.4.0","deps":[{"name":"simbiguity-math","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"43a27c22013480d65034a9f6155da2e747aeac7d39a27564ba3024d3ca3cd562","features":{"default":[],"std":["simbiguity-math/std"]},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-17T04:28:53Z"}

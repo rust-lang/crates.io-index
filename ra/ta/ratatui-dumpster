@@ -1,0 +1,1 @@
+{"name":"ratatui-dumpster","vers":"0.1.0","deps":[{"name":"ratatui","req":"^0.30.2","features":["crossterm_0_29"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"b4dd14199c79ee72474f2d23c1a0df1bcf522db79feeccb94d71bd9c851eeda3","features":{},"yanked":false,"rust_version":"1.86.0","pubtime":"2026-12-19T13:23:22Z"}

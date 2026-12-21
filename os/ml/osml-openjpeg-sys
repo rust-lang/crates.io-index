@@ -1,0 +1,2 @@
+{"name":"osml-openjpeg-sys","vers":"0.0.0","deps":[],"cksum":"dd30224c672c41e79be287080ad22376f8401ac5d2550da082d644faaaaec3e9","features":{},"yanked":true,"pubtime":"2026-12-14T21:07:35Z"}
+{"name":"osml-openjpeg-sys","vers":"0.3.0","deps":[{"name":"tempfile","req":"^3","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"3d671384dfd5142f8fe6ac541c1d4c21f07fbc86fb6fb2ad41c8be1fcb710712","features":{},"yanked":false,"links":"osml_openjp2","rust_version":"1.89","pubtime":"2026-12-15T20:52:14Z"}

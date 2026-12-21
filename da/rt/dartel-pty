@@ -1,0 +1,1 @@
+{"name":"dartel-pty","vers":"1.0.0","deps":[{"name":"rustix","req":"=1.1.6","features":["process","pty","stdio","system","termios"],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"98155160d09b5e6570eea69318230ca72826c455cb5e4ec6ff853d4a20d26b50","features":{},"yanked":false,"pubtime":"2026-12-18T07:25:04Z"}

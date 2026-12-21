@@ -1,0 +1,1 @@
+{"name":"vela-water","vers":"0.1.0","deps":[{"name":"glam","req":"^0.34.3","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"2b739717f76f5235abdbaef88a6501ced3c921c49a8a807ac8a8f9c5bb88c47f","features":{"default":[],"droplet":[],"ripples":[]},"yanked":false,"pubtime":"2026-12-19T19:23:20Z"}

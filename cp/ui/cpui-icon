@@ -1,0 +1,1 @@
+{"name":"cpui-icon","vers":"0.3.0","deps":[{"name":"cpui","req":"^0.3.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0f57807afad23423b6d373ea1533118231e9248b0e2290f4d972a9276bd5798d","features":{"default":["lucide"],"lucide":[],"lucide-all":["lucide"]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-16T06:23:01Z"}

@@ -1,0 +1,1 @@
+{"name":"cantrips","vers":"0.5.0","deps":[{"name":"libm","req":"=0.2.16","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"47fb8b0717dda5032196c5514a1804dbc65d737881135a418399fa12f470a92b","features":{"portable-math":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-19T15:53:07Z"}

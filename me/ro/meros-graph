@@ -1,0 +1,1 @@
+{"name":"meros-graph","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["alloc","derive"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"03ed1b7b03192a08ab4288239045528ad4f7737a805b6b9bc0b65cb128eee92b","features":{"std":[]},"yanked":false,"pubtime":"2026-12-20T18:15:34Z"}

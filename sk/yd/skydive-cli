@@ -1,0 +1,5 @@
+{"name":"skydive-cli","vers":"0.1.0","deps":[],"cksum":"5b463812af9fe7b74984718f3c163e2b35c82f6d72a081845300cc74c15d0ee7","features":{},"yanked":false,"pubtime":"2026-12-15T03:58:44Z"}
+{"name":"skydive-cli","vers":"0.1.1","deps":[],"cksum":"c7a924831243698fcbc48ca35d6a3ccdf43bf8ba4b754376c9b8a5ed8bdd286a","features":{},"yanked":false,"pubtime":"2026-12-15T04:25:04Z"}
+{"name":"skydive-cli","vers":"0.1.2","deps":[],"cksum":"3d377659ced5494d6cff0b33f62338c76744d3e3a38c9fc7fb331901ea37ba8f","features":{},"yanked":false,"pubtime":"2026-12-19T07:40:49Z"}
+{"name":"skydive-cli","vers":"0.2.1","deps":[],"cksum":"9074c650192e32d2254a7b81ed578e426101db98117f4cc89071cd6ef323136e","features":{},"yanked":false,"pubtime":"2026-12-19T17:24:58Z"}
+{"name":"skydive-cli","vers":"0.3.0","deps":[{"name":"tempfile","req":"^3","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"abc5a79fab6cf74bd35001d950670973bfd10684d7c7df0bdacf1a94ff14911c","features":{},"yanked":false,"pubtime":"2026-12-19T17:52:33Z"}

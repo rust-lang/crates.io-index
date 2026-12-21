@@ -1,0 +1,1 @@
+{"name":"leyline-audio-graph","vers":"0.2.0","deps":[{"name":"loom","req":"^0.7","features":[],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"dev"}],"cksum":"ef17ee4daec208a8c7489cdc45408a8f20c89d8ef4e0adecbb2259206739d904","features":{},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-19T22:46:24Z"}

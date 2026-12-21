@@ -1,0 +1,2 @@
+{"name":"softshell-codec","vers":"0.1.0","deps":[],"cksum":"ca2159b344f0ab3e594283c9e801853ef52a6026c381cc6f4887c3c1c7ef9182","features":{},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-03T17:45:32Z"}
+{"name":"softshell-codec","vers":"0.2.0","deps":[{"name":"softshell-core","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ed497e6a291db670835c486244db9ec3729d29236c8488bd0d02085e6d412a3b","features":{},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-06T21:50:59Z"}

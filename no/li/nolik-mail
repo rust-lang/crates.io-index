@@ -1,0 +1,1 @@
+{"name":"nolik-mail","vers":"0.10.0","deps":[{"name":"nolik-protocol","req":"^0.13.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"67aac1629cc592b5865fe767e401747b4b8d869df99817587bd921b75b593c40","features":{"testing":["nolik-protocol/testing"]},"yanked":false,"pubtime":"2026-12-20T12:17:11Z"}

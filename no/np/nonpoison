@@ -1,0 +1,1 @@
+{"name":"nonpoison","vers":"1.0.0","deps":[{"name":"serde","req":"^1.0.230","features":["std"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"da08406f19bcd8608c9b1d0c620f2c62dcc43e195cf08920afcbff4d856a6d7c","features":{},"yanked":false,"pubtime":"2026-12-14T23:32:05Z"}
