@@ -1,3 +1,4 @@
 {"name":"vmlinuxkit","vers":"0.1.0","deps":[],"cksum":"450d678074713ee20b9d3eca99870125a96af3b181b681164851578e9ccb6e94","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T21:55:43Z"}
 {"name":"vmlinuxkit","vers":"0.2.0","deps":[],"cksum":"c09bb2e4f7bf9baad6277ebd9562f6f24d1636afdb139cc80eda079a1914f841","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T04:00:23Z"}
 {"name":"vmlinuxkit","vers":"0.2.1","deps":[],"cksum":"0f24fb56e816bbaea59ece8938caabc1503e6c0550d0cccd56ce9b4fba378ac4","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T07:08:30Z"}
+{"name":"vmlinuxkit","vers":"0.2.2","deps":[],"cksum":"ad16669661ed073823f6273727665b47eb2552e2d2181dff61ebd7a9ae0fc3d3","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T18:08:07Z"}
