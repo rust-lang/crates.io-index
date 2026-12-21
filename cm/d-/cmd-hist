@@ -1,0 +1,1 @@
+{"name":"cmd-hist","vers":"0.1.0","deps":[{"name":"clap","req":"^4","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4da4eb9b6dbeab5d67a96860e3365a94b6b62bd94a2cfb06f08679ecf0ed34df","features":{},"yanked":false,"pubtime":"2026-12-21T21:22:21Z"}
