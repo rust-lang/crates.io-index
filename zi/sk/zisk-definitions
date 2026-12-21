@@ -4,3 +4,4 @@
 {"name":"zisk-definitions","vers":"1.3.1-alpha","deps":[],"cksum":"22bb9cf0c0d750a368d559df2c94abb6d20db4cbd153c3a12e7f6c60682ec47b","features":{"default":[],"stats":[]},"yanked":false,"pubtime":"2026-09-30T13:47:27Z"}
 {"name":"zisk-definitions","vers":"1.3.2-alpha","deps":[],"cksum":"0ea4b2d4e147c2cc6fcce71db51c9938404b2dde4db0f0412fa554aac77a0c96","features":{"default":[],"stats":[]},"yanked":false,"pubtime":"2026-10-09T18:29:41Z"}
 {"name":"zisk-definitions","vers":"1.4.0-alpha","deps":[],"cksum":"73a297ba24eeea9e746b702b0164494180988ba5c92de388b690b80493477b9a","features":{"default":[],"stats":[]},"yanked":false,"pubtime":"2026-10-28T14:36:22Z"}
+{"name":"zisk-definitions","vers":"1.5.0-alpha","deps":[],"cksum":"c5663f9bd4e56e3ce408aea73fe21a22a59ba9df7a078f69a8241da91f035463","features":{"default":[],"stats":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-21T12:03:11Z"}
