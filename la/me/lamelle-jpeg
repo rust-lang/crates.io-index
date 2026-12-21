@@ -1,2 +1,3 @@
 {"name":"lamelle-jpeg","vers":"0.1.0","deps":[],"cksum":"26463780168efb9a6f97d34f8dd7efc783325cee178676f4352ad825b05a6bf6","features":{"default":["simd"],"fuzzing":[],"simd":[]},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-14T08:52:30Z"}
 {"name":"lamelle-jpeg","vers":"0.2.0","deps":[],"cksum":"a6810ae98da2385101fd97631c057ffb6e48adc222e0f0d424d0269726434ad8","features":{"default":["simd"],"fuzzing":[],"simd":[]},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-15T08:28:37Z"}
+{"name":"lamelle-jpeg","vers":"0.2.1","deps":[],"cksum":"58b763eb1566900574006a30c5012f38880f3d756d3088159a41d2e8d78e591d","features":{"default":["simd"],"fuzzing":[],"simd":[]},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-21T11:54:05Z"}
