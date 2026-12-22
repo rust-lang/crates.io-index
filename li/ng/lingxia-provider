@@ -32,3 +32,4 @@
 {"name":"lingxia-provider","vers":"0.28.0","deps":[],"cksum":"d87941092f209efc978fe52abf647f7f7807286a325441f899749665d1473f95","features":{},"yanked":false,"pubtime":"2026-10-23T22:50:54Z"}
 {"name":"lingxia-provider","vers":"0.29.0","deps":[],"cksum":"c1d2c778be3a37d524988204217eb965f6a9fbb031e7f891247be2140615bc0b","features":{},"yanked":false,"pubtime":"2026-11-09T07:54:17Z"}
 {"name":"lingxia-provider","vers":"0.30.0","deps":[],"cksum":"a9408c82c2d8022fbd14384a19682c71d9abf288e392f25e47a9a094baa2b9ad","features":{},"yanked":false,"pubtime":"2026-11-11T22:17:30Z"}
+{"name":"lingxia-provider","vers":"0.40.0","deps":[{"name":"lingxia-error","req":"^0.40.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a4898c8df2e9c378d25c4baddc55a8e4f30fc0d811c8080f522563671ade94d2","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-22T22:57:17Z"}
