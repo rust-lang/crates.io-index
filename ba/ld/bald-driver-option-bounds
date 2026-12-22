@@ -1,1 +1,2 @@
 {"name":"bald-driver-option-bounds","vers":"1.0.0","deps":[],"cksum":"c87f6af38a2f32b4727cb74734c13cdaa8d3885470d469cdad83dd060d43a6e7","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-11T20:32:01Z"}
+{"name":"bald-driver-option-bounds","vers":"2.0.0","deps":[{"name":"bald-args-spelling","req":"^6.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"535a22e843e92c4015d17b13225a97ed0eafba904cfd98dc7e119b7248928585","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-22T06:04:29Z"}
