@@ -1,0 +1,1 @@
+{"name":"vma-core","vers":"3.4.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":false,"target":"cfg(not(target_arch = \"wasm32\"))","kind":"normal"}],"cksum":"784c5aa1cac8c3e7f6759cd6dd57184b817e429a231bf2d3a65d6a3e22363f9f","features":{},"yanked":false,"pubtime":"2026-12-22T08:06:25Z"}
