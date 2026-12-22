@@ -1,1 +1,0 @@
-{"name":"bistromath-core","vers":"0.4.0-beta.1","deps":[{"name":"rayon","req":"^1.10","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"28a0eb41a9e4b1c150c4c8b67a85bda40c9f92c45e50dfb16243874b7d13c8a0","features":{},"features2":{"default":["parallel"],"parallel":["dep:rayon"]},"yanked":false,"pubtime":"2026-12-22T20:02:59Z","v":2}
