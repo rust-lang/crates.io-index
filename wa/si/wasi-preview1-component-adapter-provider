@@ -129,3 +129,4 @@
 {"name":"wasi-preview1-component-adapter-provider","vers":"48.0.12","deps":[],"cksum":"466e54f45b083ccbd5f90ece2c90086cb537a81d85f1410a543a13d86707921c","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-17T20:40:22Z"}
 {"name":"wasi-preview1-component-adapter-provider","vers":"51.0.2","deps":[],"cksum":"d2bb068d87c3dd26a52c08f02a33313f2a8409357b22cce5b9c907d99414c9ad","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-17T20:53:26Z"}
 {"name":"wasi-preview1-component-adapter-provider","vers":"52.0.0","deps":[],"cksum":"305cff60003862e75eea270147b82742ce80070e23ae826ae881af3828b07332","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-21T01:39:21Z"}
+{"name":"wasi-preview1-component-adapter-provider","vers":"52.0.1","deps":[],"cksum":"143416c0aa4c5dd1cf3b896b9f3858208a7aa24628854959a845a14646a5d786","features":{},"yanked":false,"rust_version":"1.60.0","pubtime":"2026-12-22T22:10:13Z"}
