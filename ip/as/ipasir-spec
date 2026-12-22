@@ -1,1 +1,2 @@
 {"name":"ipasir-spec","vers":"0.0.0","deps":[],"cksum":"0e784d4ee587f2320e7a95bd3ec2ce73659828e8eb85fd342b27a9d0d0e93ebb","features":{},"yanked":false,"pubtime":"2026-12-18T21:23:35Z"}
+{"name":"ipasir-spec","vers":"0.1.0","deps":[{"name":"vstd","req":"=0.0.0-2026-12-13-1030","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ada16124833d48eba4b3ef8580b1a466a6dea7c3f124da2846e82bfe0268ee8b","features":{},"yanked":false,"pubtime":"2026-12-22T21:54:14Z"}
