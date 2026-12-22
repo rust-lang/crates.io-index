@@ -1,0 +1,1 @@
+{"name":"mzd-boot-menu","vers":"0.4.0","deps":[{"name":"mzd-boot-kexec","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"074f1fbd900b4b62d60ebacddbd4cdd57a14eeb838dcb7a32e4b411c97faeea9","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-22T09:04:40Z"}
