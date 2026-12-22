@@ -1,0 +1,1 @@
+{"name":"rt-autodiff","vers":"0.1.0","deps":[{"name":"ad_trait","req":"^0.3.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"89b23deb6b522a8a3bd69fa9f210d0c4f92a3b21bd3b42496d4306f0ad87fff5","features":{"autodiff":[],"default":["std"],"std":[]},"yanked":false,"pubtime":"2026-12-22T10:22:45Z"}
