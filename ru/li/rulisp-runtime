@@ -8,3 +8,4 @@
 {"name":"rulisp-runtime","vers":"0.7.0","deps":[],"cksum":"8e9499915bdc0b8235d05c6ca91c9bdc7bd7bf9a288290a72ecdd5a6674c3785","features":{},"yanked":false,"rust_version":"1.78","pubtime":"2026-09-30T08:31:20Z"}
 {"name":"rulisp-runtime","vers":"0.8.0","deps":[],"cksum":"8d383e7d7db33729e124b2812ee73a434beb1bd70d2ff3fcf45b16e3160d87b0","features":{},"yanked":false,"rust_version":"1.78","pubtime":"2026-10-14T00:33:22Z"}
 {"name":"rulisp-runtime","vers":"0.8.1","deps":[],"cksum":"9a6189a7eb72320be0daafddd92f4079e587a26bd338f2d63f8439cb81f250ee","features":{},"yanked":false,"rust_version":"1.78","pubtime":"2026-11-24T05:50:25Z"}
+{"name":"rulisp-runtime","vers":"0.8.2","deps":[],"cksum":"876f974c77fdcc910dc3fd9e1e7fa833fa7a8f84fefd67db009c65fb26d4c0c7","features":{},"yanked":false,"rust_version":"1.78","pubtime":"2026-12-22T04:52:16Z"}
