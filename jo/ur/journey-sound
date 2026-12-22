@@ -6,3 +6,4 @@
 {"name":"journey-sound","vers":"1.4.1","deps":[],"cksum":"ec2703874e2dccdd4158fe6873831a1d31d97e38f485043a1090d1f1af5362ee","features":{"convert":[],"default":[],"wasm":[]},"yanked":false,"pubtime":"2026-11-19T17:09:24Z"}
 {"name":"journey-sound","vers":"1.5.0","deps":[],"cksum":"ceff05f9cb664733b924e399e434c6fe150c8e72270ae564e5f77bc10df09651","features":{"convert":[],"default":[],"wasm":[]},"yanked":false,"pubtime":"2026-12-15T03:37:47Z"}
 {"name":"journey-sound","vers":"1.5.1","deps":[],"cksum":"199de21a8d020e3af75170b57d5f18a48228cfa23e748ec17e6362b5d10d0210","features":{"convert":[],"default":[],"instruments":[],"wasm":[]},"yanked":false,"pubtime":"2026-12-16T23:07:42Z"}
+{"name":"journey-sound","vers":"1.6.0","deps":[],"cksum":"fccaa87b8244f108e051b0c25b0b90487385d9e805accf0351d310acc9b3f144","features":{"convert":[],"default":[],"instruments":[],"wasm":[]},"yanked":false,"pubtime":"2026-12-22T01:56:39Z"}
