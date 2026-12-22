@@ -2,3 +2,4 @@
 {"name":"grana-warp","vers":"0.2.1","deps":[],"cksum":"c78ddc2591c6582e39392077f4af74fe1dd21c1b03839e532819b3bd0be7e02a","features":{},"yanked":false,"pubtime":"2026-11-19T12:08:35Z"}
 {"name":"grana-warp","vers":"0.2.2","deps":[],"cksum":"6f8e437182d7c5c20febafd57801cf3f513b01da49a26960b9c39003022e8d7c","features":{},"yanked":false,"pubtime":"2026-11-20T02:45:58Z"}
 {"name":"grana-warp","vers":"0.2.3","deps":[],"cksum":"300b541d9f5bc9c414de887e7062b199bca1280f5d59c1e159ea4a421445ba65","features":{},"yanked":false,"pubtime":"2026-11-22T04:26:46Z"}
+{"name":"grana-warp","vers":"0.3.0","deps":[{"name":"grana-volume","req":"^0.3.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"},{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d291e5c723ddf8c2a5dc81fa28a74776efcaad09e52e7afe2c8c673765992b33","features":{},"yanked":false,"pubtime":"2026-12-22T08:53:43Z"}
