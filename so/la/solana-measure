@@ -610,3 +610,4 @@
 {"name":"solana-measure","vers":"5.0.0-alpha.2","deps":[],"cksum":"07f847d77e8ea75fcd210ab941d8866cce84540d730ef53510561813cf0924f5","features":{"agave-unstable-api":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-08T15:02:42Z"}
 {"name":"solana-measure","vers":"4.5.0","deps":[],"cksum":"e70f209895325a521516987a5f3ff8d76f31913b7568e424a9f9132266437fc6","features":{"agave-unstable-api":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-08T22:05:52Z"}
 {"name":"solana-measure","vers":"4.5.1","deps":[],"cksum":"720e09a9cd6691aaf8dbc7007d56ac6e4370108bfbf46d24043a878f745d0264","features":{"agave-unstable-api":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-16T16:18:21Z"}
+{"name":"solana-measure","vers":"4.5.2","deps":[],"cksum":"2805bc01aef7dc7c99431e0cbc4ff5d912e119951fb651d443dc94cf8dc7219a","features":{"agave-unstable-api":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-22T06:44:51Z"}
