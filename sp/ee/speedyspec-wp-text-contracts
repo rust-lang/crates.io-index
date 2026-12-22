@@ -1,1 +1,2 @@
 {"name":"speedyspec-wp-text-contracts","vers":"0.6.0","deps":[],"cksum":"4282f1fe84e452793f052ea8f3b97032d53180a2cbe80e6e14004bdf793e6c20","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-11-26T11:37:58Z"}
+{"name":"speedyspec-wp-text-contracts","vers":"0.7.0","deps":[{"name":"speedyspec-hooks","req":"^0.2.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e744963f1083456ee0d20fb98753f7b8f8a2b15f4060d8093c560e5929917967","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-22T13:37:26Z"}
