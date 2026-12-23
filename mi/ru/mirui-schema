@@ -5,3 +5,4 @@
 {"name":"mirui-schema","vers":"0.61.2","deps":[],"cksum":"e7b4f6392dde5d4f7c613ecd57458373b9a3baa1807dacc34f9f0c6f5b5a9c0d","features":{"alloc":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-11T19:19:08Z"}
 {"name":"mirui-schema","vers":"0.62.0","deps":[],"cksum":"6ce9bc6b7584149babe7f6fe4f5ed324f47e56cd41de7b5a2fe973250232d45a","features":{"alloc":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-17T10:08:39Z"}
 {"name":"mirui-schema","vers":"0.63.0","deps":[],"cksum":"6ee247a9f92d7ad08422641560205dd1cfbe12a199a607a536e2ae2dfaa3e74a","features":{"alloc":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-19T18:18:38Z"}
+{"name":"mirui-schema","vers":"0.64.0","deps":[],"cksum":"8005dff95cf7a85f03f0eb5b2740f9f480fe335f6378e16e888ce9a68abdd5aa","features":{"alloc":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-23T14:12:45Z"}
