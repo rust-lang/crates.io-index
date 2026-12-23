@@ -32,3 +32,4 @@
 {"name":"pxfm","vers":"0.2.0","deps":[],"cksum":"1441c45389f57e0fa330cd08894754fa2223c9b6ea7dafb13a57833a87576118","features":{"bessel":[],"default":[],"erf":[],"gamma":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-10T08:54:56Z"}
 {"name":"pxfm","vers":"0.2.1","deps":[],"cksum":"5688da11ccf90d77535f99e6ea6db13c1c8930cfd0f48a28e00127750724006d","features":{"bessel":[],"default":[],"erf":[],"gamma":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-11T07:30:57Z"}
 {"name":"pxfm","vers":"0.2.2","deps":[],"cksum":"9d5207175643fe365c695fd1305b42d6092df342c55a9e9468fed7f65b6ad54f","features":{"bessel":[],"default":[],"erf":[],"gamma":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T08:49:42Z"}
+{"name":"pxfm","vers":"0.2.3","deps":[],"cksum":"ea015e6c901a4b227b5ac92585b059d1720fe90df351638af4557da4823a5aca","features":{"bessel":[],"default":[],"erf":[],"gamma":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-23T06:32:32Z"}
