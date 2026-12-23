@@ -47,3 +47,4 @@
 {"name":"milo-guards-core","vers":"0.3.38","deps":[],"cksum":"6d18196e53b34fd1498fca928ef0420240caa476f1ac9542dd3b61faeff99fe9","features":{"testing":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-05T22:20:56Z"}
 {"name":"milo-guards-core","vers":"0.4.0","deps":[],"cksum":"653af5fb68e9fbeddafe0c26f6936ff55b9b04d0f7596232d1457edaecc81a5c","features":{"__testing":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-12T05:41:31Z"}
 {"name":"milo-guards-core","vers":"0.4.1","deps":[],"cksum":"21259a5f20c0be94a30d7e936d2e00fdfb388936cc5b2d72b93cc03055e6ea55","features":{"__testing":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-19T12:17:33Z"}
+{"name":"milo-guards-core","vers":"0.4.2","deps":[],"cksum":"f1bc94fb3fad31b436aedc59cf74b1e579549742750af23e5f988a5e8a91f7c3","features":{"__testing":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-23T14:00:10Z"}
