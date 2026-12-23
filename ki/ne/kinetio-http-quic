@@ -1,0 +1,1 @@
+{"name":"kinetio-http-quic","vers":"0.2.0","deps":[{"name":"rustls","req":"^0.23","features":["aws_lc_rs","std","tls12"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"6fef7acd0564fec98a44baee45a55346eb47ca28d693a9df2a73164ddf3f6882","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-23T17:34:11Z"}
