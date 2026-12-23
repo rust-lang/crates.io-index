@@ -1,0 +1,1 @@
+{"name":"sqlite-rs-cli","vers":"0.9.0","deps":[{"name":"sqlite-core","req":"^0.9.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"sqlite-rs-core"}],"cksum":"1291b64c5e11b6a4137b7b6ab1fc14254710fbe2c9bcc23230a94765c3874983","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-23T21:50:49Z"}
