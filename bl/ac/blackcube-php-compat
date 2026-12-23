@@ -1,0 +1,1 @@
+{"name":"blackcube-php-compat","vers":"1.0.0","deps":[{"name":"serde_json","req":"^1","features":["float_roundtrip"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"ec0247ec5dde60334f25036aaceabcbe0d1372c1439dbd8b848fd032da1b6570","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-23T16:57:31Z"}
