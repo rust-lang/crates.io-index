@@ -1,1 +1,2 @@
 {"name":"bald-script-relro-types","vers":"1.0.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4c93d3d45c05c9b19baa9ebf8b594b8cff20745af41d09229e826bb4084f7574","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-05T01:39:59Z"}
+{"name":"bald-script-relro-types","vers":"2.0.0","deps":[],"cksum":"f3f68770cd88df2f9d792eb9ab0cb7ff1bd0a5521ac72518256571a2b4c01e87","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-23T04:10:31Z"}
