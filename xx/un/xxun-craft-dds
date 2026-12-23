@@ -1,0 +1,1 @@
+{"name":"xxun-craft-dds","vers":"0.7.0","deps":[{"name":"rayon","req":"^1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"7866649a0a5faf39128c961b615f269e4a8cafb3170b755672ad9dde8faeb019","features":{"default":[]},"features2":{"parallel":["dep:rayon"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-23T09:27:56Z","v":2}
