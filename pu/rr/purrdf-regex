@@ -1,1 +1,2 @@
 {"name":"purrdf-regex","vers":"0.0.0","deps":[],"cksum":"07558aad405fd800eaaf8a0f920e03f9a390afee6425310b78586731cbd10121","features":{},"yanked":false,"pubtime":"2026-12-23T09:26:27Z"}
+{"name":"purrdf-regex","vers":"5.1.3","deps":[{"name":"purrdf-hash","req":"^5.1.3","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"dbfa3fd581e02ebda02bb29b0123db4da6b683c34167570f1d878719541f40ff","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-23T18:36:32Z"}
