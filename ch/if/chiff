@@ -1,1 +1,2 @@
 {"name":"chiff","vers":"0.0.1","deps":[],"cksum":"61feb8e40936315e0ee3942e27118f1299dcc4e8bf0fc5a06beb424da93ee666","features":{},"yanked":false,"pubtime":"2026-12-20T11:16:26Z"}
+{"name":"chiff","vers":"0.1.0","deps":[{"name":"hound","req":"^3.5.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"ae151c579e8500eccd77fd05c5ce59c1a5c088654c9fe8b25509a1b93515dd49","features":{"testing":[],"tuning":[]},"yanked":false,"pubtime":"2026-12-23T23:42:05Z"}
