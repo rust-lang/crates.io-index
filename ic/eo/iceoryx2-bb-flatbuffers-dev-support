@@ -1,0 +1,1 @@
+{"name":"iceoryx2-bb-flatbuffers-dev-support","vers":"0.11.0","deps":[{"name":"flatbuffers","req":"^25.12.19","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"034d5c737116d8b6da4149850de48ac83d8f239087effccf3826514d8fee0a4f","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-23T15:15:42Z"}
