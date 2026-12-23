@@ -1,2 +1,3 @@
 {"name":"fileconcur","vers":"0.1.0","deps":[],"cksum":"17874001835bb90a7be3f21737b27ee03bfc528210c864bbb23196f4731eb99b","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T16:43:35Z"}
 {"name":"fileconcur","vers":"0.2.0","deps":[],"cksum":"5368ac81c10faeeaacc18d218e8c6b628db29698703379da11c42725acbb68c1","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-13T16:50:09Z"}
+{"name":"fileconcur","vers":"0.5.0","deps":[],"cksum":"46cb81b32778c6ec7b3a6b28e61027c95c1f11312e7bfeeebde98140d6c3cf6f","features":{"async":[],"default":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-23T15:21:09Z"}
