@@ -2,3 +2,4 @@
 {"name":"astrolabel-core","vers":"1.0.1","deps":[{"name":"rustfft","req":"^6","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4529b915f895d74f91ee3f173ba4f2998f3ee2cc4a7487a62d342bd840eb4bce","features":{"private":[]},"yanked":false,"pubtime":"2026-12-19T02:48:48Z"}
 {"name":"astrolabel-core","vers":"1.0.2","deps":[],"cksum":"1277f6dfca1e3c407d0d6cb942bdeb7bc14973006ad9696c85b5357f4c435a87","features":{"private":[]},"yanked":false,"pubtime":"2026-12-20T07:38:33Z"}
 {"name":"astrolabel-core","vers":"1.0.3","deps":[],"cksum":"12b6c7a6404485680d639072e1965326a3528192a188b45ac4b4f2315da230a4","features":{"private":[]},"yanked":false,"pubtime":"2026-12-21T19:54:22Z"}
+{"name":"astrolabel-core","vers":"1.0.4","deps":[],"cksum":"c7d7aab10307fd4e6d877611375f8e8a9dc02a15c6b510967e0deb7abb2ae29e","features":{},"yanked":false,"pubtime":"2026-12-23T04:57:54Z"}
