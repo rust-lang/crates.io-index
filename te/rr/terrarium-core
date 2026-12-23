@@ -1,0 +1,1 @@
+{"name":"terrarium-core","vers":"1.0.0","deps":[{"name":"tempfile","req":"^3.27.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"a0fdcc7b317041c57557430e79b23494af16bbb950f39b99d4f8b52e73745057","features":{"alloc":[],"default":["std","alloc"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-23T15:25:34Z"}
