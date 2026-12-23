@@ -15,3 +15,4 @@
 {"name":"virtio-accel-cleanroom","vers":"0.4.0","deps":[],"cksum":"ab62cff07b6f09279ca69a45ba18ee1fd6c982bab8ad36b6e05c27b22439e2de","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-09-20T01:15:20Z"}
 {"name":"virtio-accel-cleanroom","vers":"0.4.1","deps":[],"cksum":"b8abc00bfe50ae22c51113bd7d41868374386b363e4463e510411aeb939fee1c","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-09-23T22:42:38Z"}
 {"name":"virtio-accel-cleanroom","vers":"0.5.0","deps":[],"cksum":"45059a9dafdf42e927a208e93bf1074c6b51640ac48f3881f97a1b771d460955","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-20T10:18:48Z"}
+{"name":"virtio-accel-cleanroom","vers":"0.6.0","deps":[],"cksum":"4cb94da0e49fe53ef1595b0628cee3fefb9c129ac5c5980a38ec859ba21fd98d","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-23T04:18:36Z"}
