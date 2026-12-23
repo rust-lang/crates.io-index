@@ -7,3 +7,4 @@
 {"name":"sipral-core","vers":"1.3.2","deps":[],"cksum":"c2c7cb57f227edf943b6fea2a8358f5ce07901003df70411f2faa68295110be2","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-16T08:39:12Z"}
 {"name":"sipral-core","vers":"1.4.0","deps":[],"cksum":"50d0cbe5ce199ba4da112f24a8f967dfe0ebadcb49c7a2d200db70e1cfafc287","features":{"video":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-16T22:34:19Z"}
 {"name":"sipral-core","vers":"1.4.1","deps":[],"cksum":"45f0f80c768af9ad77312e67b4275279f00c367f4ed007e0123eb57be24d23dc","features":{"video":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-23T08:39:34Z"}
+{"name":"sipral-core","vers":"1.4.2","deps":[],"cksum":"9070013e0417c280f9e4990ba19b6fb0c53bf6d09d9e319e9c243e13c4375751","features":{"video":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-23T17:16:29Z"}
