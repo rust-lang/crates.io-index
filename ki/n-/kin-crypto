@@ -1,2 +1,3 @@
 {"name":"kin-crypto","vers":"0.1.0","deps":[],"cksum":"b05a05acb9b712ff84529953100d61d23992310f4458b130a670f716da63d834","features":{"std":[],"verify-memo":["std"]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-18T08:42:05Z"}
 {"name":"kin-crypto","vers":"0.2.0","deps":[],"cksum":"0e853bf0247a5232a8543c9031420f749b2d8c2eedc2e60ea87cdd96e45cdfac","features":{"std":[],"verify-memo":["std"]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-19T03:26:56Z"}
+{"name":"kin-crypto","vers":"1.0.0","deps":[],"cksum":"61f0526a6d4c7f07694ddc8c029f6160b19a63e19d5fa2cf052d9ab40f5c505b","features":{"std":[],"unstable":[],"verify-memo":["std"]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-23T07:06:18Z"}
