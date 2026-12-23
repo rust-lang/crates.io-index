@@ -1,0 +1,1 @@
+{"name":"scb","vers":"0.1.0","deps":[{"name":"rand","req":"^0.10.5","features":["chacha"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"d520cfd2c4fda81d2f8557bb0bc6d0a16bf955730f240532d42771ffc6628afc","features":{"default":[]},"yanked":false,"pubtime":"2026-12-23T05:47:00Z"}
