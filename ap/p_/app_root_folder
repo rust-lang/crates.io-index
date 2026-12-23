@@ -1,1 +1,2 @@
 {"name":"app_root_folder","vers":"0.1.0","deps":[],"cksum":"071632aa1081d7f33390f12d1030c364f1e33ea4c001f49c1d58fda6b5930a30","features":{},"yanked":false,"pubtime":"2025-04-21T12:58:50Z"}
+{"name":"app_root_folder","vers":"0.2.0","deps":[{"name":"proptest","req":"^1.11","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"78bb23822644c2388068477d055c7148c4c11108274065621f316123f96ad91a","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-23T17:34:02Z"}
