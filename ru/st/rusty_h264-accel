@@ -26,3 +26,4 @@
 {"name":"rusty_h264-accel","vers":"0.18.0","deps":[],"cksum":"377df30f994c66e12d4574f775fc10f12d908f304a1437141cc1559cb0b0030f","features":{"census":[],"knobs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-20T15:48:04Z"}
 {"name":"rusty_h264-accel","vers":"0.18.1","deps":[],"cksum":"1bbb00ffbfbb8afd378a38298dde57243bcdbf801298d4419c2bd0e26ec7dded","features":{"census":[],"knobs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-20T16:46:33Z"}
 {"name":"rusty_h264-accel","vers":"0.19.0","deps":[],"cksum":"0857dd1050b3b4509c9aaadfe5bb2c3d90c70a1a3b33a26af430d3754703d605","features":{"census":[],"knobs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-20T17:55:04Z"}
+{"name":"rusty_h264-accel","vers":"1.0.0","deps":[],"cksum":"bf34ffd76db7b1e89d1544b5722e9d0bd060efc9aad48e25e3014a7e0b26c23a","features":{"census":[],"knobs":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-23T21:38:41Z"}
