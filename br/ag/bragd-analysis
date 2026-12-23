@@ -1,0 +1,1 @@
+{"name":"bragd-analysis","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"f415f3337bef67e3997f02fd8eeed1c2122efd59a15ae8143d744ae1039cfefb","features":{},"features2":{"serde":["dep:serde"]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-23T19:03:33Z","v":2}
