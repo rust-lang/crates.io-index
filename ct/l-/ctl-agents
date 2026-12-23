@@ -1,0 +1,1 @@
+{"name":"ctl-agents","vers":"0.9.0-rc.9","deps":[{"name":"rstest","req":"^0.29.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"bbf5ff583c2b4bb1c6db467778f204d46bbaed3872fa81106171324d64b54dff","features":{},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-23T03:22:53Z"}
