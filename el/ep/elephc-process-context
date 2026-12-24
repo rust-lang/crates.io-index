@@ -1,1 +1,2 @@
 {"name":"elephc-process-context","vers":"0.0.0","deps":[],"cksum":"153aa72bcbe7d6606f8f5400f05f796619ceaa1da8d873db2eccb57816855c7c","features":{},"yanked":false,"pubtime":"2026-12-10T17:19:40Z"}
+{"name":"elephc-process-context","vers":"0.27.13","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0769711838b0dde3a62328265ef74a18dadd2ab005a08e1ff1f430384fb5b513","features":{},"yanked":false,"pubtime":"2026-12-24T21:14:10Z"}
