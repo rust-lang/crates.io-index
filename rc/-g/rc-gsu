@@ -1,1 +1,2 @@
 {"name":"rc-gsu","vers":"0.1.0","deps":[],"cksum":"43392a6de4b78ceecc490a6d78db7e1b6bc7064b55ad4eae2d92a345862c6a32","features":{},"yanked":false,"pubtime":"2026-11-24T01:45:39Z"}
+{"name":"rc-gsu","vers":"0.2.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4431c65d558cd97819d3eb5bb46631320f4efe3ac61ad59fdc4ee48baa1f24d6","features":{},"yanked":false,"pubtime":"2026-12-24T18:06:13Z"}
