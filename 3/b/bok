@@ -1,0 +1,1 @@
+{"name":"bok","vers":"0.0.0","deps":[],"cksum":"2675768f9990aef26c5ab8555d11e9c47b4d28de3ea916007f43b9714a52ac18","features":{"alloc":[],"builder":[],"default":["builder","with","getters","enum-str","std"],"enum-str":[],"getters":[],"std":["alloc"],"with":[]},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-24T03:13:42Z"}
