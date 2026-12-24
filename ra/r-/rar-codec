@@ -23,5 +23,5 @@
 {"name":"rar-codec","vers":"0.3.3","deps":[],"cksum":"63aac8c665142d5bc7048aef4391ef506ef36f731f2475fed4e6477cc1c7a554","features":{"default":[]},"yanked":false,"pubtime":"2026-12-14T08:50:35Z"}
 {"name":"rar-codec","vers":"0.4.0","deps":[],"cksum":"f85641af2eae483a19e6f76c5c913fc6ac233bda38a9489e92289a5d700a2543","features":{"default":[]},"yanked":false,"pubtime":"2026-12-14T21:44:20Z"}
 {"name":"rar-codec","vers":"0.5.0","deps":[],"cksum":"92fda47ff95f0b7f3669a67b860d6a0ccc89c8ece7bc4b74e0dcdbfafd9749ad","features":{"default":[]},"yanked":false,"pubtime":"2026-12-18T02:35:17Z"}
-{"name":"rar-codec","vers":"0.6.0","deps":[],"cksum":"259353fd962e0916a60d20002b2ffd66a72ef91504b56f37f85921070a954267","features":{"default":[]},"yanked":false,"pubtime":"2026-12-18T18:21:29Z"}
+{"name":"rar-codec","vers":"0.6.0","deps":[],"cksum":"259353fd962e0916a60d20002b2ffd66a72ef91504b56f37f85921070a954267","features":{"default":[]},"yanked":true,"pubtime":"2026-12-18T18:21:29Z"}
 {"name":"rar-codec","vers":"0.7.0","deps":[],"cksum":"59dff77679bbbad626588d9dec2ced274a6ea0897b382c97e9db444bbd01baf6","features":{"default":[]},"yanked":false,"pubtime":"2026-12-20T00:38:25Z"}
