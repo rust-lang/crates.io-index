@@ -1,0 +1,1 @@
+{"name":"mold-elf-arm64","vers":"3.1.0","deps":[{"name":"mold-elf","req":"=3.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"929b11cbb4388e1277756b3135c52798f9cde0a5c5ecf9932e641fc99fc6e41c","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T05:15:49Z"}
