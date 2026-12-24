@@ -2,3 +2,4 @@
 {"name":"iron-thread-store","vers":"0.4.0","deps":[],"cksum":"a5dde191e4aa42d2fd2bd58745df89e63143306b714ecb72ce903f4b14e7de18","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-19T16:36:55Z"}
 {"name":"iron-thread-store","vers":"0.5.0","deps":[],"cksum":"08fe926a9fe12f745ef50af1dc6495631a3bbdfffc1dcdaa04883abd5da3c825","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-20T17:59:10Z"}
 {"name":"iron-thread-store","vers":"0.6.0","deps":[],"cksum":"e4fe44237d22c325d5df6ffe2133ec974d30ad3bfc681579af3124846273f00d","features":{"single-key":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-22T22:58:35Z"}
+{"name":"iron-thread-store","vers":"0.6.1","deps":[],"cksum":"9d6e85b2e0a5e77aeb31f15ed070fb49cfa6662121fd39cdd6634eb26019cf36","features":{"single-key":[]},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-24T12:49:05Z"}
