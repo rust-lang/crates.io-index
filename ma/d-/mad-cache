@@ -1,0 +1,1 @@
+{"name":"mad-cache","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2.192","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"3c9090553133d92333b97cb78ebb4303bfa134546c2ddf1d8b3f87d2a494cdc7","features":{"default":[],"macos-mach":[],"windows-offer":[]},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-24T16:28:24Z"}
