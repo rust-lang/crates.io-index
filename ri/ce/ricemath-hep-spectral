@@ -1,0 +1,1 @@
+{"name":"ricemath-hep-spectral","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a831fd544ed1d6405616728f0c4560663a52d1bd9a97dc58bf7e5536c897cad9","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-24T17:05:43Z"}
