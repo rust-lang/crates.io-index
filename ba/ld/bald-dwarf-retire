@@ -1,1 +1,2 @@
 {"name":"bald-dwarf-retire","vers":"0.0.1","deps":[],"cksum":"72ce293a450c59377fba8f79442dff5f0940822a06c05ffdf85210733213d841","features":{},"yanked":false,"pubtime":"2026-12-24T21:39:58Z"}
+{"name":"bald-dwarf-retire","vers":"1.0.0","deps":[{"name":"bald-binary-read","req":"^1.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b2c22ad70f5a1255ca9c8e278f92566aae46cf48fd80b8d790cd36b54151faa0","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-24T21:49:37Z"}
