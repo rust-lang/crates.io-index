@@ -1,0 +1,1 @@
+{"name":"citeprocx-ffi","vers":"0.2.0","deps":[{"name":"citeprocx","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"04e9be3b1396e7052972adb13b22ca09b0715b366f53e32f7e144c6d7a3da264","features":{"capi":[]},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-24T01:38:01Z"}
