@@ -1,1 +1,2 @@
 {"name":"elephc-probe","vers":"0.0.0","deps":[],"cksum":"7dd6dbe0dfc7210be9c58b44ae09fcb4f5b0f998d68719a8ff8887cb8e06c815","features":{},"yanked":false,"pubtime":"2026-12-10T16:48:56Z"}
+{"name":"elephc-probe","vers":"0.27.13","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d7e4f70463e9f3e2af11fd24aec63aee62f1c6e459481715eba2326445522110","features":{},"yanked":false,"pubtime":"2026-12-24T21:14:10Z"}
