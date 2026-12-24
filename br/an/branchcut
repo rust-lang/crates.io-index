@@ -1,0 +1,1 @@
+{"name":"branchcut","vers":"0.4.0","deps":[{"name":"regex","req":"^1.13.2","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1bfe4a90389b5e24dc4d2614d6a099cdfa4bee436d7500fb89340b36df248aa6","features":{},"features2":{"default":["full"],"full":["regex"],"regex":["dep:regex"]},"yanked":false,"pubtime":"2026-12-24T16:00:54Z","v":2}
