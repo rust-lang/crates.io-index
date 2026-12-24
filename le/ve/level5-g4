@@ -1,1 +1,2 @@
 {"name":"level5-g4","vers":"0.0.0","deps":[],"cksum":"d425cb87be16b8f3e37b2d502bf4731702a518b376ae7343606b7320169edc0f","features":{},"yanked":false,"pubtime":"2026-08-31T20:04:35Z"}
+{"name":"level5-g4","vers":"0.4.5","deps":[{"name":"wirecore","req":"^0.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"42dd9345b97ad9f9dc4a131744a356862b07160f5c08975b9cd144aaa76d829c","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T10:14:00Z"}
