@@ -1,2 +1,3 @@
 {"name":"rabs-protocol","vers":"2.1.0","deps":[],"cksum":"288cfebd7f142ff560e893dea74c71e8f3dec311a479223f82cdaed79fa0af8b","features":{},"yanked":false,"pubtime":"2026-09-27T00:27:00Z"}
 {"name":"rabs-protocol","vers":"2.1.7","deps":[],"cksum":"bc969c798e1a0fc136abcf812090c77391dd6f8cedd487a258fe625231251c1e","features":{},"yanked":false,"pubtime":"2026-09-28T07:21:04Z"}
+{"name":"rabs-protocol","vers":"2.1.51","deps":[{"name":"toml","req":"^1.1.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"885956ba7a2f3b9d990b3faa8f12f6765dc77b33cbb80ca587501140275f7760","features":{"default":[],"experimental-m12-test-cache":[],"experimental-unwired-models":[]},"yanked":false,"pubtime":"2026-12-24T21:49:15Z"}
