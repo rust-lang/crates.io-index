@@ -1,0 +1,1 @@
+{"name":"mold-macho-arm64","vers":"3.1.0","deps":[{"name":"mold-macho","req":"=3.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"443105068e2c300339cd5a632b183abaa8f275d5f4fadad460ebb0e610e4fd8f","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T08:04:33Z"}
