@@ -70,3 +70,4 @@
 {"name":"snomed-core","vers":"0.64.0","deps":[],"cksum":"91a5560b3c093bb4fe671c3ebb5e7e319fa6147c0e53ab077773e41e26d037ce","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-22T07:41:35Z"}
 {"name":"snomed-core","vers":"0.64.1","deps":[],"cksum":"4bda0332c3652d2a47002e7e6947dce6d43923296c63f6084dcf1a477207a04c","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-23T09:16:33Z"}
 {"name":"snomed-core","vers":"0.65.0","deps":[],"cksum":"e7fd8c099a12a07a1ecb9ebe491518a0fb48223ae99c4329aa8869aedb19bf2a","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-23T12:05:54Z"}
+{"name":"snomed-core","vers":"0.65.1","deps":[],"cksum":"ce4291328c7e4efffd8e3438f738f7908711a92121943a83f2600e66ec1e22e6","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-24T04:59:14Z"}
