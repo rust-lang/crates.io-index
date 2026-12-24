@@ -1,0 +1,1 @@
+{"name":"header-budget","vers":"0.1.0","deps":[{"name":"http","req":"^1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c01c9ccafbca52cf061e86cbd110b5e534a2d29d9d6797e3f2016e47d7236850","features":{},"features2":{"default":["http"],"http":["dep:http"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-24T17:34:24Z","v":2}
