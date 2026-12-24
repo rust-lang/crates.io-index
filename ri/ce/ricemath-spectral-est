@@ -1,0 +1,1 @@
+{"name":"ricemath-spectral-est","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a5c9c6a2aa1bca98eea59c46edc3b5ae73fa62e50b254fa1170c0bfeed400580","features":{"default":["std"],"python-replay":[],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-24T18:00:46Z"}
