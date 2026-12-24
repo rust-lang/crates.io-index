@@ -1,0 +1,1 @@
+{"name":"mold-elf-loongarch32","vers":"3.1.0","deps":[{"name":"mold-elf","req":"=3.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"951b54aa868ab1811d8742a522ab6bea9f49114b13389ef1cd2a72e3ae452656","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T05:34:24Z"}
