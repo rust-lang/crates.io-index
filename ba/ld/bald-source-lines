@@ -1,0 +1,1 @@
+{"name":"bald-source-lines","vers":"1.0.0","deps":[{"name":"gimli","req":"^0.34.0","features":["read","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"9be9c361943745f42179af87bd835208ac22e5bba269904fca6700de5a4ee2a5","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-24T00:08:36Z"}
