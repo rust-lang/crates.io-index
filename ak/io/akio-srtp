@@ -1,0 +1,1 @@
+{"name":"akio-srtp","vers":"1.0.0","deps":[{"name":"akio-crypto","req":"=1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a7038ddbc11be1db41020eb52531276436a4cc3c414f7e9ca74b37ff6bf15ad8","features":{"fuzzing":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T08:44:14Z"}
