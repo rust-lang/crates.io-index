@@ -1,1 +1,2 @@
 {"name":"vazi-core","vers":"0.1.0","deps":[],"cksum":"b8435d5967859f86cb5a53ec6674718fd7279736cfecf5bbd327b608aff1ac6e","features":{},"yanked":false,"pubtime":"2026-12-20T18:46:05Z"}
+{"name":"vazi-core","vers":"3.0.0","deps":[],"cksum":"0ff88da1e80ed60395911c9ee1d55f3690840a953f7231535a53a313f2c44a56","features":{"default":[],"fault-injection":[]},"yanked":false,"pubtime":"2026-12-24T12:15:51Z"}
