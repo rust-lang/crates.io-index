@@ -1,0 +1,1 @@
+{"name":"traitport-pages","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"ee0f79f0b38ac17acaffa472d0c186c5b141edb54fd7e67b00833f15a8aa6723","features":{},"yanked":false,"pubtime":"2026-12-24T03:32:40Z"}
