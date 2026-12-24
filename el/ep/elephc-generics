@@ -1,1 +1,2 @@
 {"name":"elephc-generics","vers":"0.0.0","deps":[],"cksum":"72b130a982295706eea60975f4cc7a984099336312b13ee9ba687118c78ae3bd","features":{},"yanked":false,"pubtime":"2026-12-10T16:38:39Z"}
+{"name":"elephc-generics","vers":"0.27.13","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5e07c2b5e7f9b5f18f065ad9691971f37f6b2f99ff37adc9599cb5ca13242f61","features":{},"yanked":false,"pubtime":"2026-12-24T21:14:09Z"}
