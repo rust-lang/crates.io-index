@@ -1,0 +1,1 @@
+{"name":"quantlinks-net-mesh","vers":"1.2.2","deps":[{"name":"net-crypto","req":"^1.2.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"quantlinks-net-crypto"}],"cksum":"997bce66eb157c8d093b99a1fbc1306bd2a9c6b457f62f23ddb222f81a5e770a","features":{},"yanked":false,"rust_version":"1.100.0","pubtime":"2026-12-24T23:07:54Z"}
