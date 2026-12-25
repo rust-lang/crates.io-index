@@ -1,0 +1,1 @@
+{"name":"bomalloc-core","vers":"0.4.0","deps":[{"name":"loom","req":"^0.7.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"e26d1ec09688f8958c3bd9493a3d13bd754d3b9d494ded1aea95102f9293c3a5","features":{"bench-counters":["bench-internals"],"bench-internals":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-25T16:11:34Z"}
