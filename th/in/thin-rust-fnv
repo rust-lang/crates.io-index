@@ -1,1 +1,2 @@
 {"name":"thin-rust-fnv","vers":"0.0.0","deps":[],"cksum":"f92a1088db67209f275be3a6b88430c88c1c1246018d0ac3e15254dd1262b9ce","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-25T20:01:38Z"}
+{"name":"thin-rust-fnv","vers":"0.1.0","deps":[{"name":"thin-rust-alloc-probe","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"417c48de5befd7441d21a03659076ca7fa0ca021bf1f93483d34f66404d46f98","features":{},"yanked":false,"rust_version":"1.101.0","pubtime":"2026-12-25T20:47:06Z"}
