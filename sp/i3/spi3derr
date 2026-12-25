@@ -28,3 +28,4 @@
 {"name":"spi3derr","vers":"26.12.23001","deps":[],"cksum":"d103f81df4e573c5080ba80391407d33ac82a8feca270d8756b5e56747463009","features":{},"yanked":false,"pubtime":"2026-12-23T18:23:35Z"}
 {"name":"spi3derr","vers":"26.12.25001","deps":[],"cksum":"1ec6082c2d7a0b5bf7660de1645ed5e988b56ca81f23f0051650ea8fe06e5733","features":{"default":["desk"],"desk":[],"mac-check":["desk"]},"yanked":false,"pubtime":"2026-12-25T09:06:00Z"}
 {"name":"spi3derr","vers":"26.12.25002","deps":[],"cksum":"7f9a2bce3d97c6d3862aa3c6c9169159f1fb6a707eb8801687ed6f3507299437","features":{"default":["desk"],"desk":[],"mac-check":["desk"]},"yanked":false,"pubtime":"2026-12-25T09:28:14Z"}
+{"name":"spi3derr","vers":"26.12.25003","deps":[],"cksum":"70abbb2188a135b2340cc5ae70eb703e22a520aa4744393e592bc4146ad6f683","features":{"default":["desk"],"desk":[],"mac-check":["desk"]},"yanked":false,"pubtime":"2026-12-25T14:43:04Z"}
