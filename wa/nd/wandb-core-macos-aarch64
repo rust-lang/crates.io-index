@@ -1,0 +1,1 @@
+{"name":"wandb-core-macos-aarch64","vers":"0.32.1-dev.2","deps":[{"name":"lzma-rust2","req":"^0.27","features":["std","xz"],"optional":false,"default_features":false,"target":null,"kind":"build"}],"cksum":"8a0f728eac2d4860d645593725e36b51e35f7236cffff6a423d96c31e4714386","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T21:29:16Z"}
