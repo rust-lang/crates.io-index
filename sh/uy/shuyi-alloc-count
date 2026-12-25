@@ -1,1 +1,2 @@
 {"name":"shuyi-alloc-count","vers":"0.0.0","deps":[],"cksum":"243be39143bb1e7c706e9a98223b02105546ecb65806af9b43fc3877c0196937","features":{},"yanked":false,"pubtime":"2026-11-01T06:21:12Z"}
+{"name":"shuyi-alloc-count","vers":"0.1.0","deps":[{"name":"proptest","req":"^1","features":["std","bit-set"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"380d8774cbedd13b8379b9b358b0346fdf3eb394ffb8bd10c729a2530e8c69e3","features":{"default":["std"],"global":["std"],"std":[]},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-25T07:14:40Z"}
