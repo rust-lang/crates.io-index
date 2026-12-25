@@ -59,3 +59,4 @@
 {"name":"proc-macro-tool","vers":"0.8.39","deps":[],"cksum":"5cae1e3d858a5fbc92fcf9ba2f404f2729d0924dcdc5bd89aa0e4d0435b15f3d","features":{},"yanked":false,"pubtime":"2025-09-15T04:37:00Z"}
 {"name":"proc-macro-tool","vers":"0.8.40","deps":[],"cksum":"e5cb472402640ea51c2a9e3cfc3306da2afd5ab9811497f2b0e2bb6933c2c50e","features":{},"yanked":false,"pubtime":"2025-09-21T03:55:53Z"}
 {"name":"proc-macro-tool","vers":"0.8.41","deps":[],"cksum":"79f0d66bfbaec9ef0e15b42d14fd55ccf97911c27b7c3806c5790aebc29b0263","features":{},"yanked":false,"pubtime":"2025-09-21T04:21:30Z"}
+{"name":"proc-macro-tool","vers":"0.8.42","deps":[],"cksum":"6b45c0b7ec5583355b9c2634d24e07d6d44de7ac13b896182f30e4b1d59c17de","features":{},"yanked":false,"rust_version":"1.80","pubtime":"2026-12-25T15:19:40Z"}
