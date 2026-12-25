@@ -17,3 +17,4 @@
 {"name":"token-bucket","vers":"13.0.0","deps":[],"cksum":"9d60cbb2849893d0233a24825af455d9fa885a6d238b515abcd07bbd8ab963e0","features":{},"yanked":false,"pubtime":"2026-12-19T19:00:22Z"}
 {"name":"token-bucket","vers":"14.0.0","deps":[],"cksum":"40892dfa339378f9918773674a0c61792ec17f8f1994f7c94dca2003443b00f9","features":{},"yanked":false,"pubtime":"2026-12-20T02:00:54Z"}
 {"name":"token-bucket","vers":"15.0.0","deps":[],"cksum":"ca402e8dab97f21ebaa8864678dc832360aa38db91d63daaf7060efefd389fd0","features":{},"yanked":false,"pubtime":"2026-12-25T05:04:08Z"}
+{"name":"token-bucket","vers":"16.0.0","deps":[],"cksum":"8f03517843a66bc57bc3fc331b98160279eb3b008ae9bc71b3108fa2b142a626","features":{},"yanked":false,"pubtime":"2026-12-25T07:06:40Z"}
