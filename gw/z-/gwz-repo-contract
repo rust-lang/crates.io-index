@@ -7,3 +7,4 @@
 {"name":"gwz-repo-contract","vers":"0.0.9","deps":[],"cksum":"7220a571f87be6a022da6ea0265e2d5a589c244df373c8a74362b6677ca4f2e9","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-10-27T01:04:44Z"}
 {"name":"gwz-repo-contract","vers":"0.0.10","deps":[],"cksum":"85ef4f60c7f49747d1a48f8fc99645e746d4c2832219fdbdbd482834cd5ccb22","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-04T13:12:09Z"}
 {"name":"gwz-repo-contract","vers":"0.0.11","deps":[],"cksum":"3d3d3b7265a08f01a5369ffbee768dae6c964220fc25156921b184a8166482e9","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-28T12:26:35Z"}
+{"name":"gwz-repo-contract","vers":"0.0.12","deps":[],"cksum":"24f2512975a6ed749fa50d346adc97065b7f91110555e0fe5c3d7d2d3525913d","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T05:06:12Z"}
