@@ -9,3 +9,4 @@
 {"name":"framealign","vers":"0.7.0","deps":[],"cksum":"50ecb4eaaff85c38d14a0a4fa97437a2f49272bf591ea17e88d98cec90023fa4","features":{"default":[],"opencv-phash":[]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-25T06:00:35Z"}
 {"name":"framealign","vers":"0.8.0","deps":[],"cksum":"8056c330303f844a74d23eb1fca99917336330c571933b96634fbd0c87e683f0","features":{"default":[],"opencv-phash":[]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-25T20:35:56Z"}
 {"name":"framealign","vers":"0.9.0","deps":[],"cksum":"8936c3c35b3075031fd232209874481988023c325d454eed63e8fccfb5ddc0e3","features":{"default":[],"opencv-phash":[]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-25T21:38:36Z"}
+{"name":"framealign","vers":"1.0.0","deps":[],"cksum":"60646f2337c52e5d9572bfb4cb6bb9977518e40d81261e4fe11306d1e38f1679","features":{"default":[],"opencv-phash":[]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-25T23:15:16Z"}
