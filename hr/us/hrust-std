@@ -1,0 +1,1 @@
+{"name":"hrust-std","vers":"1.0.0","deps":[{"name":"hrust_rt","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"hrust-std-rt"}],"cksum":"ce2c13969a77944c76dfc0f99eb1e3ff47d134d219f3067f06fd8c117a7457b2","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-25T21:00:27Z"}
