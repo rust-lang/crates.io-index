@@ -1,0 +1,1 @@
+{"name":"hopdesk-core","vers":"0.3.0","deps":[{"name":"serde_json","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"136b2d714255e033c96faef6af23a1c5aa0d1d69d9fd060cddcd1a2ae8e7c13b","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-25T14:57:55Z"}
