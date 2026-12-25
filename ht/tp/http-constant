@@ -236,3 +236,4 @@
 {"name":"http-constant","vers":"24.0.0","deps":[],"cksum":"97e89e1f0abecf02b0e612bd23f6cb0a265cdfeabb665baab47232ea3ff4e3fa","features":{},"yanked":false,"pubtime":"2026-12-16T09:25:09Z"}
 {"name":"http-constant","vers":"24.0.1","deps":[],"cksum":"b9ad6ebabbfdfdb6fd458b879ed18b31ad585d663b62ceacb51ed2f9798b7823","features":{},"yanked":false,"pubtime":"2026-12-19T04:47:24Z"}
 {"name":"http-constant","vers":"24.0.2","deps":[],"cksum":"5133600508b1389b7d6a3c9a643f1f2313beb16345d62ce75a03988249a6f10f","features":{},"yanked":false,"pubtime":"2026-12-22T11:14:33Z"}
+{"name":"http-constant","vers":"24.1.0","deps":[],"cksum":"bba6cadb6b2a37fc1b6a6e46bba0d92cdb10f15fd22bdd0036f3e7d169348cff","features":{},"yanked":false,"pubtime":"2026-12-25T06:12:55Z"}
