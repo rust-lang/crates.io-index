@@ -1,1 +1,2 @@
 {"name":"ludishtein","vers":"1.0.1","deps":[],"cksum":"ce55a1cee7962c9968dc1b833fb60319f516bdd71aa2d3a3a2780e8dcafe9bb2","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.77","pubtime":"2026-12-25T09:40:32Z"}
+{"name":"ludishtein","vers":"1.1.0","deps":[],"cksum":"7dabf6899b6fc043c48e6c6ea3662f13f95b66b5571d62716fe7ec7f1d42cfff","features":{"default":["std"],"std":[],"threads":["std"]},"yanked":false,"rust_version":"1.77","pubtime":"2026-12-25T12:23:54Z"}
