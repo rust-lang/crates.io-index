@@ -1,0 +1,1 @@
+{"name":"lipos-compiler","vers":"0.5.0","deps":[{"name":"syn","req":"^2","features":["full"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"9150e33aceaa769bdd36c3ada94505292a7ca96caae5b906d6ab1afc11bbdf3f","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-25T08:16:13Z"}
