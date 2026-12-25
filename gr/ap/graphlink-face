@@ -1,0 +1,1 @@
+{"name":"graphlink-face","vers":"0.3.6","deps":[{"name":"serde_json","req":"^1","features":["float_roundtrip"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"65834c323683ebaf51c2b21da122a497d03ee28c3c25a488e2c5f21e010e3828","features":{},"yanked":false,"pubtime":"2026-12-25T20:52:22Z"}
