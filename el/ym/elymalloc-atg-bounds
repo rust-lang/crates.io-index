@@ -2,3 +2,4 @@
 {"name":"elymalloc-atg-bounds","vers":"3.8.0","deps":[],"cksum":"b9e5ec85e60a7a90721a5476a3982447704cc002ca79feb39ae6567263ece95b","features":{},"yanked":false,"pubtime":"2026-12-25T10:56:20Z"}
 {"name":"elymalloc-atg-bounds","vers":"3.8.1","deps":[],"cksum":"de439578dfdaa3ca438394fb10fadc7b5abdb752ec1b594033485eefbca6f130","features":{},"yanked":false,"pubtime":"2026-12-25T11:39:11Z"}
 {"name":"elymalloc-atg-bounds","vers":"3.8.2","deps":[],"cksum":"9367be23955ab55fb8263fd4a9133f6794105952a1075b3571250b4226772294","features":{},"yanked":false,"pubtime":"2026-12-25T12:38:13Z"}
+{"name":"elymalloc-atg-bounds","vers":"3.8.3","deps":[{"name":"loom","req":"^0.7","features":[],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"dev"}],"cksum":"e45a5d7583449c3c54bf8d5d04c0f87c9f02d26e1e6ef09f4219b35a9493b1c6","features":{},"yanked":false,"pubtime":"2026-12-25T23:07:25Z"}
