@@ -1,0 +1,1 @@
+{"name":"wandb-core-windows-aarch64","vers":"0.32.1-dev.2","deps":[{"name":"lzma-rust2","req":"^0.27","features":["std","xz"],"optional":false,"default_features":false,"target":null,"kind":"build"}],"cksum":"cabb78f96d6d3a9108b105939ae9a65e0b73a9d48a49559f58aca872fae88de9","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T21:39:25Z"}
