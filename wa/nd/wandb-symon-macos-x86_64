@@ -1,0 +1,1 @@
+{"name":"wandb-symon-macos-x86_64","vers":"0.32.1-dev.3","deps":[{"name":"lzma-rust2","req":"^0.27","features":["std","xz"],"optional":false,"default_features":false,"target":null,"kind":"build"}],"cksum":"2536eb86b09f6a7e6f7184b6b845f3cc26769f802eb1beccd12f4142e1ee7ec8","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T23:08:31Z"}
