@@ -1,2 +1,2 @@
-{"name":"thin-rust-args","vers":"0.0.0","deps":[],"cksum":"b7c59cd83b3434b94ef0aa590e29bbbe0bfff0286d1ac143eefbf513151d0e18","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-25T00:01:01Z"}
+{"name":"thin-rust-args","vers":"0.0.0","deps":[],"cksum":"b7c59cd83b3434b94ef0aa590e29bbbe0bfff0286d1ac143eefbf513151d0e18","features":{},"yanked":true,"rust_version":"1.98","pubtime":"2026-12-25T00:01:01Z"}
 {"name":"thin-rust-args","vers":"0.1.0","deps":[{"name":"thin-rust-error","req":"^0.1.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"00390f02c2876253581d2320646bc397f1315f441194ed2385131c80b905dcc1","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-25T06:40:16Z"}
