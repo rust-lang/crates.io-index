@@ -158,3 +158,4 @@
 {"name":"tpm2-protocol","vers":"1.9.8","deps":[],"cksum":"37bd57631dbdecc2afa199df9a124b3bca69314be021b046e9e6481f1aa2822b","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T03:50:55Z"}
 {"name":"tpm2-protocol","vers":"1.9.9","deps":[],"cksum":"d0ded496498cb7c605e150293dbed12853d051e9d2c532256896510888dcb8e9","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T06:31:07Z"}
 {"name":"tpm2-protocol","vers":"1.9.10","deps":[],"cksum":"3e958ca59ce08fa95ed550a55440d5d56aecbd97a3c5d8cce08c0e2d8ddee3a2","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T14:28:14Z"}
+{"name":"tpm2-protocol","vers":"1.9.11","deps":[{"name":"zeroize","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9b017e5de3d7b9d97ecd6188f3aae7c76003f2586029bd937fdec1d65d3ff985","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T18:13:44Z"}
