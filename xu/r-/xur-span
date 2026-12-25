@@ -14,3 +14,4 @@
 {"name":"xur-span","vers":"0.1.14","deps":[],"cksum":"9e2989c35c7641f68a811af0a8410ab83436b476fa473e0936fd54500608bd3b","features":{},"yanked":false,"pubtime":"2026-12-10T09:50:39Z"}
 {"name":"xur-span","vers":"0.1.15","deps":[],"cksum":"4120e6ddd96a5c34903eb62bb8c3733d7772e9c5556c108a1b7177ea49b02cca","features":{},"yanked":false,"pubtime":"2026-12-17T03:36:20Z"}
 {"name":"xur-span","vers":"0.1.16","deps":[],"cksum":"1aab647ec5840809115378c98369a27e4d248ae3d8070b0fcff12fe603467e22","features":{},"yanked":false,"pubtime":"2026-12-17T10:35:01Z"}
+{"name":"xur-span","vers":"0.2.0","deps":[{"name":"strum","req":"^0.27","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"17355e75b0f4ef6399f68a2a5dfaab982ebbda90b8586cfeec81da29e62bff25","features":{},"yanked":false,"pubtime":"2026-12-25T08:02:15Z"}
