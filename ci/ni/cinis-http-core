@@ -5,3 +5,4 @@
 {"name":"cinis-http-core","vers":"0.5.0","deps":[],"cksum":"cc796a757369591a6339f847646845ad9a8045013003f48d409e92178a9b5528","features":{"header-utilities":[]},"yanked":false,"pubtime":"2026-12-15T20:36:51Z"}
 {"name":"cinis-http-core","vers":"0.6.0","deps":[],"cksum":"2c8565a0ac0941693cc3e1ff6c937b3286b346b40ae2fc5b6e25f2f765f71601","features":{"header-utilities":[]},"yanked":false,"pubtime":"2026-12-23T13:27:10Z"}
 {"name":"cinis-http-core","vers":"0.7.0","deps":[],"cksum":"fa2d60fc520c4127167181857176b6cd73d223d70420a188eaae9cee0183d6b6","features":{"header-utilities":[]},"yanked":false,"pubtime":"2026-12-25T13:19:33Z"}
+{"name":"cinis-http-core","vers":"0.7.1","deps":[],"cksum":"f036cf86e157576704cdb200b35cf68f40bf16eb1e36d4d9aaa5f8a1de3e1642","features":{"header-utilities":[]},"yanked":false,"pubtime":"2026-12-25T13:39:24Z"}
