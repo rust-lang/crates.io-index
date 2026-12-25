@@ -17,3 +17,4 @@
 {"name":"electra-board","vers":"0.9.19","deps":[],"cksum":"aa2d2a1e57b91178b193c2849858ac479f554fd5864e6fc835b92b22f9cea3c1","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-07T22:04:24Z"}
 {"name":"electra-board","vers":"0.9.20","deps":[],"cksum":"4dedf2e306cac699e8966c6f5aefed80aaa265b172ceb8b96edd5f8dc58d910f","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-07T22:45:22Z"}
 {"name":"electra-board","vers":"0.9.21","deps":[],"cksum":"2028f6db5d208048f242b65fec906f80fbbfdb49def93a1caad7ba77cc61322d","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T11:09:28Z"}
+{"name":"electra-board","vers":"0.10.0","deps":[{"name":"aequitas","req":"^0.14.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"6df28423722ac3d88c7a2c296a5f10697899ddb70ff70b486dc58f0af6c2e90e","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T11:12:48Z"}
