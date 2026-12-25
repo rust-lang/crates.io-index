@@ -9,3 +9,4 @@
 {"name":"store-io-format","vers":"0.6.2","deps":[],"cksum":"577a2832e505ede3ede7d6764d1467ad3ac6d22e5e0045ae82e0a105e46fd9b9","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-12T16:37:15Z"}
 {"name":"store-io-format","vers":"0.6.3","deps":[],"cksum":"6148a6c897a01ec1396a9f8374adcb626eb46916cb7c9186f0a3bcd3272cc93a","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-25T09:18:36Z"}
 {"name":"store-io-format","vers":"0.6.4","deps":[],"cksum":"888c97e7a97b7166a62d7f0654b1175fd4035e61ab94344c6c5b3805401ac21d","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-25T14:46:24Z"}
+{"name":"store-io-format","vers":"0.6.5","deps":[],"cksum":"0b2f75bcdbcda00d06029ad62a36410fc371a9f7ca58a34426cabcd3cac4201f","features":{"__test-oracle":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-25T17:37:34Z"}
