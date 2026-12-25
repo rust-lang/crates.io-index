@@ -1,1 +1,2 @@
 {"name":"shuyi-embed-macros","vers":"0.0.0","deps":[],"cksum":"687ccfb52d29e496d37b03d5a9d65904680fddbb6501159f26d8895978d9e805","features":{},"yanked":false,"pubtime":"2026-11-24T18:30:41Z"}
+{"name":"shuyi-embed-macros","vers":"0.1.0","deps":[{"name":"shuyi-embed","req":"=0.1.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"07f846c6d90a516777ccefc0cb206d4c5585c6b0b6faa12ba20b761be9503526","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-25T07:14:43Z"}
