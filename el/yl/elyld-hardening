@@ -2,3 +2,4 @@
 {"name":"elyld-hardening","vers":"1.1.0","deps":[],"cksum":"da1cb23d6d8a4e4314d8d8d3b1ac53533c08e7d2b6cb4abdc8272079b2bf05d7","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-25T11:22:19Z"}
 {"name":"elyld-hardening","vers":"1.1.1","deps":[],"cksum":"7aba82dbc435fb08f1e84cc986f5f49c921d9cb88f523f1f02d739d89b954bd7","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-25T12:14:41Z"}
 {"name":"elyld-hardening","vers":"1.1.2","deps":[],"cksum":"0cb3140fe7ae6c198609e064c44dfe2678ad7ca2eb1985741e8143396471efaf","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-25T13:24:09Z"}
+{"name":"elyld-hardening","vers":"1.1.3","deps":[{"name":"loom","req":"^0.7.3","features":[],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"dev"}],"cksum":"cebda353c74f68d7a5e885ca230b6e22fbaf250e0330626116aff65ef8ca4c9e","features":{},"yanked":false,"rust_version":"1.93.0","pubtime":"2026-12-25T23:04:59Z"}
