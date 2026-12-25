@@ -1,0 +1,1 @@
+{"name":"fincalc","vers":"0.1.0","deps":[{"name":"rust_decimal","req":"^1.43.0","features":["maths","macros"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8410ce094f5bfabefa6357b0dbce507940537ea6dd4decbab907c10226bfbb6a","features":{},"yanked":false,"pubtime":"2026-12-25T20:14:00Z"}
