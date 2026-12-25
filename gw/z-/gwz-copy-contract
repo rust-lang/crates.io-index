@@ -8,3 +8,4 @@
 {"name":"gwz-copy-contract","vers":"0.0.10","deps":[],"cksum":"6aebd0b9e4b2d1900ad4eb5bc8417c6af9e4bf516f992cfce1924d89f4135dbd","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-04T13:11:59Z"}
 {"name":"gwz-copy-contract","vers":"0.0.11","deps":[],"cksum":"492655a2dd002c53d8d4ac019df94ca1f8d506c24a97f31cdaa69065816c44c4","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-28T12:26:26Z"}
 {"name":"gwz-copy-contract","vers":"0.0.12","deps":[],"cksum":"8caae6328aa3d1ebf4af589ec0e7a21bcf734858d8b02a4d89b7802eb670fd21","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T05:06:00Z"}
+{"name":"gwz-copy-contract","vers":"0.0.13","deps":[],"cksum":"f433d9d396b21f82cd3ba00d4273858b47b7af272c4cd58f0c48163867f0aaa3","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T15:33:02Z"}
