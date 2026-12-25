@@ -1,0 +1,1 @@
+{"name":"nxrs","vers":"1.0.0","deps":[{"name":"nxrs-sys","req":"^1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b341ffe943a121ca3a3a816ec2ee5ebf0ccc5d951ace124535b38a23939b6cc6","features":{"alloc":[],"default":["alloc","panic-handler"],"panic-handler":[]},"yanked":false,"pubtime":"2026-12-25T20:25:48Z"}
