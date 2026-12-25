@@ -1,0 +1,1 @@
+{"name":"hexcomb-tables","vers":"0.8.0","deps":[{"name":"serde","req":"^1.0.230","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3c9d40139e1e1d33f36f00548f58187288c6a31e622d869e93ecc1e8fa8ae4d8","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-25T19:26:55Z"}
