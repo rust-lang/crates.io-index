@@ -7,3 +7,4 @@
 {"name":"framealign","vers":"0.4.0","deps":[],"cksum":"f9cf0db3583754333e764951ef48df4b39532c18f8c25969a94c278736166676","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-24T11:25:00Z"}
 {"name":"framealign","vers":"0.6.0","deps":[],"cksum":"bc0b8a2eeeae9d39fb64dd277434c816acbd938e9f71869c8faf5d258b031e20","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-24T20:19:44Z"}
 {"name":"framealign","vers":"0.7.0","deps":[],"cksum":"50ecb4eaaff85c38d14a0a4fa97437a2f49272bf591ea17e88d98cec90023fa4","features":{"default":[],"opencv-phash":[]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-25T06:00:35Z"}
+{"name":"framealign","vers":"0.8.0","deps":[],"cksum":"8056c330303f844a74d23eb1fca99917336330c571933b96634fbd0c87e683f0","features":{"default":[],"opencv-phash":[]},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-25T20:35:56Z"}
