@@ -1,0 +1,1 @@
+{"name":"ctype","vers":"0.1.0","deps":[{"name":"briny-proc","req":"^0.1.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"34d7cd0fd0372280b1303f2270ef37fd964139ba4289faafe4285127658af5cb","features":{"c_atomic":[],"dynamic-loading":[],"stclc":[]},"yanked":false,"pubtime":"2026-12-25T02:50:08Z"}
