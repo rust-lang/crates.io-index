@@ -1,2 +1,3 @@
 {"name":"niceasm","vers":"0.0.0","deps":[],"cksum":"292cc635e1077d81ea95c494187862c42a389ea12e92c43abd3e39d8c2b6b19c","features":{},"yanked":false,"pubtime":"2026-12-25T16:29:38Z"}
 {"name":"niceasm","vers":"0.1.0","deps":[],"cksum":"6411ca88bea2a4e8e1065b38f42dbd8d01ef096f5caa4fbf8274d8f17cfb027e","features":{"aarch32":[],"aarch64":[],"alloc":[],"default":["x86","aarch32","aarch64","alloc"],"x86":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-25T21:49:32Z"}
+{"name":"niceasm","vers":"0.2.0","deps":[],"cksum":"75553e3a4e629f1a9fdfe21f862cef7e3ce4c36cbfb9e4e97868f8fa58d38c11","features":{"aarch32":[],"aarch64":[],"alloc":[],"default":["x86","aarch32","aarch64","alloc"],"x86":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-26T02:01:09Z"}
