@@ -5,3 +5,4 @@
 {"name":"rsemu-float","vers":"0.2.2","deps":[],"cksum":"b08104cea4adac63670b9ac4956c94b58e3f70988598291d8bb98e65e17ec9b0","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T04:27:09Z"}
 {"name":"rsemu-float","vers":"0.2.3","deps":[],"cksum":"9ca8ae292bca329184aee624efa407696e97934f4227f77a25f87782533a80d5","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-13T08:58:57Z"}
 {"name":"rsemu-float","vers":"0.2.4","deps":[],"cksum":"a0d43d037910ae9e8d6a5beeef50ea6dc5745cd80e9dd87ba44abd3c129ac5d8","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-14T08:23:04Z"}
+{"name":"rsemu-float","vers":"0.2.5","deps":[],"cksum":"a383e5c632370c1d69206a0c59e419b036a69d547b2a9a78b0bbef0c42dd55a3","features":{"default":["std"],"float":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-26T04:19:51Z"}
