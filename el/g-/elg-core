@@ -1,0 +1,1 @@
+{"name":"elg-core","vers":"0.1.0","deps":[{"name":"puffin","req":"^0.20.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ff1f8f576938c488ee9fd3a48d7ba3d604332456c80a1a781f26ef2154e24e02","features":{},"features2":{"puffin":["dep:puffin"]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-26T13:45:29Z","v":2}
