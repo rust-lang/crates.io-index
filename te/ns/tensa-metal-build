@@ -3,3 +3,4 @@
 {"name":"tensa-metal-build","vers":"0.10.0","deps":[],"cksum":"b655116f174288968003a54e2fc673a55b0bf551c68fdf5fbbe69523d26cb2be","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-26T00:19:03Z"}
 {"name":"tensa-metal-build","vers":"0.11.0","deps":[],"cksum":"b46fc69461d23255cd416e9c3ce3d0785dc74e3eb5396a2ce72efc085aa822df","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-26T02:05:00Z"}
 {"name":"tensa-metal-build","vers":"0.11.1","deps":[],"cksum":"b772ab90158dd0e32eda094c052fdb99db0287d9f4f2e32bbe1f34e23cf26943","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-26T06:42:19Z"}
+{"name":"tensa-metal-build","vers":"0.12.0","deps":[{"name":"tempfile","req":"^3","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"a25bce4b85e745cecaecdbf9b23f405b028aa63b8076661498faead9541eed52","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-26T07:46:04Z"}
