@@ -1,0 +1,1 @@
+{"name":"karyo","vers":"0.1.0","deps":[{"name":"serde_json","req":"^1","features":["preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"b629665df5a85d69bf0e7668131590dddab3fa87b2264e5122344d788755d9be","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-26T12:46:56Z"}
