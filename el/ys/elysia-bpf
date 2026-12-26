@@ -1,0 +1,1 @@
+{"name":"elysia-bpf","vers":"0.1.0","deps":[{"name":"loom","req":"^0.7","features":["futures"],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"normal"}],"cksum":"b42cfaf60af0909d41ef970f4ea5c635902b4cdaaaf49ddbbb2bf8be8f904fca","features":{},"yanked":false,"pubtime":"2026-12-26T10:01:13Z"}
