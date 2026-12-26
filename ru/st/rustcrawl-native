@@ -1,1 +1,2 @@
 {"name":"rustcrawl-native","vers":"2026.12.24","deps":[],"cksum":"832cf071cef5238640016fb7bd16dd0efbd7a1525199740ea332dbbf7c934706","features":{"default":["native-kernels"],"native-kernels":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-24T13:44:44Z"}
+{"name":"rustcrawl-native","vers":"2026.12.26","deps":[],"cksum":"6736e435068e8d5c3e9bcd03767338ef742550f00c6cceeace62840df310d9ce","features":{"default":["native-kernels"],"native-kernels":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-26T12:49:23Z"}
