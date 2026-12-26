@@ -1,0 +1,1 @@
+{"name":"reyin-paths","vers":"0.1.0-alpha.4","deps":[{"name":"dirs","req":"^6","features":[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"normal"}],"cksum":"e29050bd7a12250ef53bd9b989154fc62f89ac0caf5e873377ab8a6f26a7154c","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-26T13:16:50Z"}
