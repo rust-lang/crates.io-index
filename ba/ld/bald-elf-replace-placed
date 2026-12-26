@@ -1,1 +1,2 @@
 {"name":"bald-elf-replace-placed","vers":"0.0.1","deps":[],"cksum":"02bd8923af6cf616cf102afcb7f9f58d5df98169acbff587670402561ac78743","features":{},"yanked":false,"pubtime":"2026-12-26T04:19:08Z"}
+{"name":"bald-elf-replace-placed","vers":"1.0.0","deps":[{"name":"bald-elf-replace-elf","req":"^31.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"969a01de9033f795bb5b4ca83af0334c9fb73744f226e3c7cb97199b55469eb2","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-26T04:21:23Z"}
