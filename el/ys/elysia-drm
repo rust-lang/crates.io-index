@@ -1,0 +1,1 @@
+{"name":"elysia-drm","vers":"0.1.0","deps":[{"name":"loom","req":"^0.7","features":["futures"],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"normal"}],"cksum":"f3732296a4638702f36148fe7d20bb92ed2820b786394980df8c74913a6203c9","features":{},"yanked":false,"pubtime":"2026-12-26T12:00:25Z"}
