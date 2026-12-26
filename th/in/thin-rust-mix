@@ -1,1 +1,2 @@
 {"name":"thin-rust-mix","vers":"0.0.0","deps":[],"cksum":"b9578184050644c39b8824c64ca6d9b51dd4e34c76636924b08f18349e0c9ea7","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-25T20:01:45Z"}
+{"name":"thin-rust-mix","vers":"0.1.0","deps":[{"name":"thin-rust-alloc-probe","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"ab0ccf203da1bc6f032f8c8b8d5831f32f07b6657a91cfc5c81308ecc035664c","features":{},"yanked":false,"rust_version":"1.101.0","pubtime":"2026-12-26T02:18:32Z"}
