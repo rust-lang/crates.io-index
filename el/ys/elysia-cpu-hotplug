@@ -1,0 +1,1 @@
+{"name":"elysia-cpu-hotplug","vers":"0.1.0","deps":[{"name":"loom","req":"^0.7","features":["futures"],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"dev"}],"cksum":"0845b047b872368f0814505abe5bde2cf5cf2add9f213b803c6ab2006ef11555","features":{},"yanked":false,"pubtime":"2026-12-26T10:22:49Z"}
