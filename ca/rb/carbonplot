@@ -1,0 +1,1 @@
+{"name":"carbonplot","vers":"0.3.1","deps":[{"name":"carbonplot-core","req":"^0.3.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3dfe8f5b92937e89fab3c3fb0165d9503d39b2e2672719ee6984cd38d1730ac5","features":{"unit-catalog":["carbonplot-core/unit-catalog"]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-28T23:37:25Z"}
