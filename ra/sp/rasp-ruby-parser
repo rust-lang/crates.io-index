@@ -1,0 +1,1 @@
+{"name":"rasp-ruby-parser","vers":"0.1.7","deps":[{"name":"lib-ruby-parser-ast","req":"^0.55.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"db426acb12853c8633b87cb5589253cae3fe36fa270ac4caa14fd249d34b15f0","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-28T21:42:24Z"}
