@@ -1,0 +1,1 @@
+{"name":"symbiome","vers":"0.1.0-alpha.1","deps":[{"name":"wit-bindgen","req":"^0.64","features":["macros","realloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ef4f297930776481820ffc98143e6b038385ed0f1e143033f7d92bdec6367ba0","features":{},"yanked":false,"rust_version":"1.101","pubtime":"2026-12-28T14:55:44Z"}
