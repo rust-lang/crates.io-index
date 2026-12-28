@@ -3,3 +3,4 @@
 {"name":"servo-agent-plugin-memory","vers":"0.20.0-rc.2","deps":[],"cksum":"5b36420e91ce9e78418bbaff319d1fdff655bcbb173f3ee91e14d67cf3abae34","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-27T20:01:16Z"}
 {"name":"servo-agent-plugin-memory","vers":"0.20.0","deps":[],"cksum":"67bad2b64fe14b309f4009a54c52ae5e4dd7efb3f979042ea48a8c0801aa74fd","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-27T22:42:15Z"}
 {"name":"servo-agent-plugin-memory","vers":"0.21.0","deps":[],"cksum":"0d3bd5ac7516c7968049faa7e0a30082735ebe191d5cc886fbef6f64f5b7e97b","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-28T04:44:38Z"}
+{"name":"servo-agent-plugin-memory","vers":"0.22.0","deps":[],"cksum":"a8b263568e40b8264173c41030e768e288f692b741d9db5d7093f2791fbd62e8","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-28T09:06:29Z"}
