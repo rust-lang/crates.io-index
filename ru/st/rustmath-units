@@ -1,0 +1,1 @@
+{"name":"rustmath-units","vers":"0.3.1","deps":[{"name":"serde","req":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8b20f310c3cd382159c5068109922d87a04e1f78508ae9c092c2269c763819dc","features":{},"yanked":false,"pubtime":"2026-12-28T23:27:01Z"}
