@@ -1,0 +1,1 @@
+{"name":"entropy-production","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9560e5327ab6be8d95c1605c626680e1b78995eadbc9b16993c8ff659103eed2","features":{},"yanked":false,"pubtime":"2026-12-28T22:26:30Z"}
