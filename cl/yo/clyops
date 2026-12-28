@@ -1,0 +1,1 @@
+{"name":"clyops","vers":"0.15.0","deps":[{"name":"regex","req":"^1","features":["std","unicode-perl"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"2465221399113d58833b889e503053463e2a4772e4dc868687f96b1bd28a6fcd","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-28T19:15:24Z"}
