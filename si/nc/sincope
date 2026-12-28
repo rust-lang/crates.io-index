@@ -1,0 +1,1 @@
+{"name":"sincope","vers":"0.1.0","deps":[{"name":"criterion","req":"^0.8.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"0124655771d6447059f90462e3282d11e4716dc248e6d2ca444d1edcd345e24c","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-27T16:14:45Z"}

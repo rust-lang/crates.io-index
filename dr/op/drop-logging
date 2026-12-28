@@ -1,0 +1,1 @@
+{"name":"drop-logging","vers":"0.19.8","deps":[{"name":"tracing","req":"^0.1.44","features":["log"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fe0f966b2f6553b7f651c9554e3214096e5e8d343b4fb38a12c4e7042e9c3939","features":{"panic-on-drop":[]},"yanked":false,"rust_version":"1.95.0","pubtime":"2026-12-14T16:11:48Z"}

@@ -1,0 +1,2 @@
+{"name":"libdd-trace-model","vers":"1.0.0","deps":[],"cksum":"b5f9e207fa4eb1f2b8dbedf2b687706968341addd7092b57d8ad5b6d6c51d15a","features":{},"yanked":false,"rust_version":"1.87.0","pubtime":"2026-10-26T16:03:06Z"}
+{"name":"libdd-trace-model","vers":"1.1.0","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"82f88d3aee54e9e3069116c4f52178b3bd9126cedcd57c28600ce33964431e6a","features":{},"yanked":false,"rust_version":"1.91.1","pubtime":"2026-12-15T17:13:24Z"}

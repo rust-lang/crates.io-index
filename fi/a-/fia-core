@@ -1,0 +1,1 @@
+{"name":"fia-core","vers":"0.8.0","deps":[{"name":"serde","req":"^1","features":["derive","alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"fd1760d8323ebab7bc9659e6681d9c43b740bd42edb12b1e37cf93a04f665453","features":{},"yanked":false,"pubtime":"2026-12-09T22:25:35Z"}

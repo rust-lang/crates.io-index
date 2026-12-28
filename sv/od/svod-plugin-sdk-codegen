@@ -1,0 +1,1 @@
+{"name":"svod-plugin-sdk-codegen","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fbabdffcab8b11164dafd0ed884a6bb1fdada1745a273360d5167949b3eb4589","features":{},"yanked":false,"pubtime":"2026-12-27T13:21:06Z"}

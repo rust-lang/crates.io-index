@@ -1,0 +1,1 @@
+{"name":"avenue-mod-api","vers":"0.0.1","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"cf5de6ff6872325394d286f1622dfa4b008944270fde962f61e964ce6218fafd","features":{},"features2":{"serde":["dep:serde"]},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-11T23:01:23Z","v":2}

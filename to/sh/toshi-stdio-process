@@ -1,0 +1,1 @@
+{"name":"toshi-stdio-process","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"84b35de8dd93be02c8d634a8043d2583cd1c632e69f42b330ee200acc2168c50","features":{},"yanked":false,"rust_version":"1.93","pubtime":"2026-12-27T22:34:16Z"}

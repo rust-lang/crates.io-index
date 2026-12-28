@@ -1,0 +1,1 @@
+{"name":"rusty_nvdec","vers":"0.1.0","deps":[{"name":"rusty_alloc-api","req":"^2.7.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"af916ea68a4f37017bf949487ac27e076c2515ecd2ee093e437e7bf663b1caf1","features":{"fault-injection":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-25T13:52:48Z"}

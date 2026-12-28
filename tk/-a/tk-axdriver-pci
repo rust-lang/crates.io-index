@@ -1,0 +1,1 @@
+{"name":"tk-axdriver-pci","vers":"0.2.0","deps":[{"name":"virtio-drivers","req":"^0.2.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal","package":"tk-virtio-drivers"}],"cksum":"47103e905f333d626970f9d2a7ef79149358f8b2ff3055335c8faea2ef3a1cdf","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-27T23:42:12Z"}

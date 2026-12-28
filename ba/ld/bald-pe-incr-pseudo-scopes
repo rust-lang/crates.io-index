@@ -1,0 +1,1 @@
+{"name":"bald-pe-incr-pseudo-scopes","vers":"1.0.0","deps":[{"name":"twox-hash","req":"^2.1.2","features":["xxhash3_128","xxhash3_128","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"daa9cda1a386841e6f47aeb067033cada7114d91a9ba8f1b3a6b85de522dc475","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-04T22:59:58Z"}

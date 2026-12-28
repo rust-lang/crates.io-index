@@ -1,0 +1,1 @@
+{"name":"osc-5377","vers":"0.1.0","deps":[{"name":"serde_json","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"1df61a6e25b33719d08fae1f59e1e88d766c1b9a772e17fd899c6d302c9f160e","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-22T09:55:47Z"}

@@ -1,0 +1,1 @@
+{"name":"cantrips-synth","vers":"0.1.0","deps":[{"name":"cantrips","req":"^0.6.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"28abfb3495f71fa5c0fc9661ae5397320164cb7daa02c98e2641bf4533431a67","features":{"portable-math":["cantrips/portable-math"]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-25T14:59:11Z"}

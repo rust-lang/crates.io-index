@@ -1,0 +1,3 @@
+{"name":"astrie","vers":"0.1.0","deps":[],"cksum":"961788007da5b66d37205bb6154cd79d5d03e355130194b693cf183bbf7f4e29","features":{},"yanked":false,"pubtime":"2025-02-09T08:02:19Z"}
+{"name":"astrie","vers":"0.2.0","deps":[],"cksum":"478c60e2d3b08b0f0646e68363555443a0899153184d2ec081b11e1a2b43c223","features":{},"yanked":false,"pubtime":"2025-02-10T12:03:12Z"}
+{"name":"astrie","vers":"1.0.0","deps":[{"name":"criterion","req":"^0.8","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"},{"name":"rand","req":"^0.10","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"46e06021b423e151d6ee6faa3eebcc15a8a0933c57195ea8f869df24697982c2","features":{},"yanked":false,"pubtime":"2026-12-13T08:22:37Z"}

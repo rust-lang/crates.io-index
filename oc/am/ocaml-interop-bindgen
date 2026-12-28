@@ -1,0 +1,1 @@
+{"name":"ocaml-interop-bindgen","vers":"0.13.0","deps":[{"name":"ocaml-interop","req":"^0.13.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"cd4b479d96f28e6a75e8bc9ecf8a53572fc8988d7c7a97f3d43ec1af9f437220","features":{"without-ocamlopt":["ocaml-interop/without-ocamlopt"]},"yanked":false,"pubtime":"2026-12-27T00:50:44Z"}

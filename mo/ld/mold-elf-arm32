@@ -1,0 +1,1 @@
+{"name":"mold-elf-arm32","vers":"3.1.0","deps":[{"name":"mold-elf","req":"=3.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ff90022b1330edec9c200b0bf49ceec03a5a7ccddc0e02136d2ae45c027e7540","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T05:15:34Z"}

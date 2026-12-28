@@ -1,0 +1,1 @@
+{"name":"libpng-rs","vers":"0.1.0","deps":[{"name":"rs-zlib","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"33f18e4c2fce14ee735013d90e78164195bd1f76d17f0f3781556ee72b415a20","features":{"default":[],"fixed-arithmetic":[],"full-config":[]},"yanked":false,"pubtime":"2026-12-17T12:59:48Z"}

@@ -1,0 +1,1 @@
+{"name":"akio-wasm","vers":"1.0.0","deps":[{"name":"akio-crypto","req":"=1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5612b2767e4972f29fc61c6d4446f24fa7d7992d4a9991b25552ddff89d429dc","features":{"fuzzing":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T08:54:17Z"}

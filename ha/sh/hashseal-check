@@ -1,0 +1,1 @@
+{"name":"hashseal-check","vers":"0.7.1","deps":[{"name":"hashseal-core","req":"^0.7.1","features":["check"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"c716660fdf5ffc254336e79c972299a889d299256bf687276ba443cce88b72d3","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-11-28T19:13:28Z"}

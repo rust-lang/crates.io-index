@@ -1,0 +1,1 @@
+{"name":"wandb-symon-windows-x86_64","vers":"0.32.1-dev.3","deps":[{"name":"lzma-rust2","req":"^0.27","features":["std","xz"],"optional":false,"default_features":false,"target":null,"kind":"build"}],"cksum":"f8963db203212db45334650c3247a5aa85f455f6832c05ddd278eec30dbf23d4","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T23:08:41Z"}

@@ -1,0 +1,1 @@
+{"name":"rightkit-wait","vers":"0.1.0","deps":[{"name":"tokio","req":"^1","features":["time"],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ac1e145b03f33a21ba8bae53480c4af9d44e27fee0aa6fe67f743c72aa68d30d","features":{},"features2":{"tokio":["dep:tokio"]},"yanked":false,"rust_version":"1.98.0","pubtime":"2026-12-25T00:50:28Z","v":2}

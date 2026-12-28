@@ -1,0 +1,1 @@
+{"name":"bald-wasm-reloc-decode","vers":"1.0.0","deps":[{"name":"bald-wasm-object","req":"^10.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8acab03ef976f9fe0c7ab6433dab1bad213657d129dea7c3702d9cdb8fe6dd0b","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-17T10:40:18Z"}

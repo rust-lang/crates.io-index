@@ -1,0 +1,1 @@
+{"name":"nv-scene","vers":"0.1.0","deps":[{"name":"flate2","req":"=1.1.11","features":["rust_backend"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"222b630b6440eea69e437a5a134f7fc9db4263d08c872f4ce3e2445e2d7b05fb","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-13T13:50:27Z"}

@@ -1,0 +1,1 @@
+{"name":"fs_verity_uapi","vers":"1.0.0","deps":[{"name":"libc","req":"^0.2.192","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1beea5d3427e2461127b6fcbf693eea9043ceed2a4e250640b191e02ef2285e4","features":{},"yanked":false,"pubtime":"2026-12-26T15:08:03Z"}

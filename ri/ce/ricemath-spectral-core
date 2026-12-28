@@ -1,0 +1,1 @@
+{"name":"ricemath-spectral-core","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"024ff83ffd619c71ea3cb3826883f44dd85d961bf61eb0b5431c4a66dbdbfd1e","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-24T17:49:55Z"}

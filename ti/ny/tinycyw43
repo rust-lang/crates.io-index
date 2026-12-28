@@ -1,0 +1,1 @@
+{"name":"tinycyw43","vers":"0.1.0","deps":[{"name":"proptest","req":"=1.11.0","features":["alloc","no_std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"8d17607ab112cc54e335a009cf9ad5cc94e8a08bc56f5f8ca90326069fe08071","features":{"mock":[]},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-17T14:38:25Z"}

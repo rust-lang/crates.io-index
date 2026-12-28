@@ -1,0 +1,2 @@
+{"name":"cargo-rattle","vers":"0.1.0","deps":[],"cksum":"e2c3e88f7676aa0e314e47d5010708b5997488e0afb363bf4161039c057773f8","features":{},"yanked":false,"pubtime":"2026-12-20T03:24:13Z"}
+{"name":"cargo-rattle","vers":"0.2.0","deps":[{"name":"toml","req":"^0.8","features":["parse"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"38430fd56ff0e322d247d0067f376d8207c1c38edc8951555bb1638eaaf4fed4","features":{},"yanked":false,"pubtime":"2026-12-20T04:02:43Z"}

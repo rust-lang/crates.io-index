@@ -1,0 +1,1 @@
+{"name":"symworx-npu","vers":"0.7.1","deps":[{"name":"libm","req":"^0.2.16","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ff13340b20dd61f00533df8611c0812ee699802dca14ef6c22c61dd2b708f355","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2026-11-29T10:36:28Z"}

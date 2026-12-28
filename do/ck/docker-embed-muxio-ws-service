@@ -1,0 +1,1 @@
+{"name":"docker-embed-muxio-ws-service","vers":"0.1.0-alpha","deps":[{"name":"docker-embed-extras","req":"^0.1.0-alpha","features":["muxio-ws"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c7ba0fa61d08e2afc9d7f040fcba4572d60c7c7717a93ecd5088d0ad253e32be","features":{},"yanked":false,"pubtime":"2026-12-27T21:34:35Z"}

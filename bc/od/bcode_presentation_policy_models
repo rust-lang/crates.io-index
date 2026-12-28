@@ -1,0 +1,1 @@
+{"name":"bcode_presentation_policy_models","vers":"0.0.1-alpha.1","deps":[{"name":"serde","req":"^1.0.219","features":["derive","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"915f74238972a05890f4ac08253855ae203bf21cb177405bee3b9698c8dcf8cf","features":{"default":[],"fail-on-warnings":[]},"yanked":false,"pubtime":"2026-12-14T13:47:32Z"}

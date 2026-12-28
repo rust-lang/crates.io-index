@@ -1,0 +1,1 @@
+{"name":"gpui-kms-mode","vers":"0.1.0-experimental","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2bd2fc22ca4216a5461cf10219d67f553ba4df42e11d41f0f06039e46c26ef0f","features":{},"yanked":false,"pubtime":"2026-12-18T14:55:35Z"}

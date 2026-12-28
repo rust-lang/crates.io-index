@@ -1,0 +1,2 @@
+{"name":"prismengine-cli","vers":"1.0.0","deps":[],"cksum":"7f8c6486efeaa1371b25643e37fb0d9e4767d8f8047f6f2b61bd6de5f7452c89","features":{},"yanked":false,"pubtime":"2026-12-14T17:45:12Z"}
+{"name":"prismengine-cli","vers":"1.1.0","deps":[{"name":"clap","req":"^4","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"99aa75758c9f16dc370c315d24f01547ea2ce2ca550b8002a75f2099f4aeb2f2","features":{},"yanked":false,"pubtime":"2026-12-14T19:48:46Z"}

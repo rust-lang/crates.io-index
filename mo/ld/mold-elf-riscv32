@@ -1,0 +1,1 @@
+{"name":"mold-elf-riscv32","vers":"3.1.0","deps":[{"name":"mold-elf","req":"=3.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8a2a7d6803151de7f0c301769993b38bd61d1a1b36658304d629e92556a096f1","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T06:34:01Z"}

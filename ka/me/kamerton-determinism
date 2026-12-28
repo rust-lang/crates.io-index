@@ -1,0 +1,1 @@
+{"name":"kamerton-determinism","vers":"0.1.2","deps":[{"name":"rstest","req":"=0.29.1","features":[],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"ce2615325088d6d7cb2a77a24801e315ac2508706f8b07fa4adc5cbba606d43b","features":{"test-support":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-27T21:56:07Z"}

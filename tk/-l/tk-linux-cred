@@ -1,0 +1,1 @@
+{"name":"tk-linux-cred","vers":"0.2.0","deps":[{"name":"linux-raw-sys","req":"^0.12","features":["general","no_std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"51096719d3c9b5ba346937521aca9de01df700a586957fccba28643e89d7a1de","features":{"default":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-27T19:02:10Z"}

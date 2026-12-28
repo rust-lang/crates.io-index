@@ -1,0 +1,2 @@
+{"name":"rust-qt","vers":"0.0.1","deps":[{"name":"cc","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"1b7f38b1871a4bddc0eb7d9320b3f4eceb36a74e7ef2819be9dd378dda933f70","features":{},"yanked":false,"pubtime":"2026-12-26T12:41:45Z"}
+{"name":"rust-qt","vers":"0.0.2","deps":[{"name":"cc","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"57f65398738eff2f87a1a647ab4f153c3daa3bc2d3e22e519ec1975112bbff96","features":{},"yanked":false,"pubtime":"2026-12-27T09:09:14Z"}

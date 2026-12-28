@@ -1,0 +1,1 @@
+{"name":"wasmkernel-lane","vers":"0.1.1","deps":[{"name":"libc","req":"^0.2.191","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ab62a28ef7e9c2b0cc4589cdda1d05bd4df8c2024749de95a5a24548a096fa5a","features":{"test-hooks":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-25T10:48:13Z"}

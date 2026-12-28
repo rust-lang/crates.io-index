@@ -1,0 +1,2 @@
+{"name":"zberg-core","vers":"0.0.1","deps":[],"cksum":"70bcac288eb99b4c120bc6b05581c0d24773806eb4a44cc3405e94de652513cb","features":{},"yanked":false,"pubtime":"2026-12-10T17:53:10Z"}
+{"name":"zberg-core","vers":"0.1.0","deps":[{"name":"zberg-macros","req":"^0.1.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"7cf1bafb3930fd57820b718d125961682d82ef69125b85aef019f7cd94206ad9","features":{},"features2":{"default":["macros"],"macros":["dep:zberg-macros"]},"yanked":false,"pubtime":"2026-12-14T19:26:46Z","v":2}

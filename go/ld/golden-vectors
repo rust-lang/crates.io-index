@@ -1,0 +1,1 @@
+{"name":"golden-vectors","vers":"0.1.1","deps":[{"name":"serde_json","req":"^1.0.154","features":["float_roundtrip"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e7c9996e5133886d45ad52c7847c24a711bde4eb9c6864629465348c20ae89d6","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-08T09:47:38Z"}

@@ -1,0 +1,3 @@
+{"name":"flux-confidence","vers":"0.1.0","deps":[{"name":"rand","req":"^0.8","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"baa6d2333843f06ea0cf2e40dc1a596cd8e1d1da89314d432a0f94a6a38b48a8","features":{},"yanked":false,"pubtime":"2026-05-01T16:07:31Z"}
+{"name":"flux-confidence","vers":"0.2.0","deps":[],"cksum":"718025d98799b4dbfabe898ba1c0779fe22a483726127ab3cd8323e4cb415b20","features":{},"yanked":false,"pubtime":"2026-12-27T07:05:58Z"}
+{"name":"flux-confidence","vers":"0.2.1","deps":[],"cksum":"fc76674543c01708f010e340a3af3923b7a9945134af2cbbce92afc3a4a84418","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-27T13:29:01Z"}

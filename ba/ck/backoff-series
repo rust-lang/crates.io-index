@@ -1,0 +1,3 @@
+{"name":"backoff-series","vers":"0.1.0","deps":[],"cksum":"39a20106e839c1d469b2b5aa4996f27d1b75ccf679c52fe32ad8edb8bfe2d269","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-04-21T05:03:07Z"}
+{"name":"backoff-series","vers":"0.1.1","deps":[],"cksum":"0b143524c9d0b6c3e8e80542a0a17e1e472ccfd5a3d3696bd6ad2b18248d3350","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-04-21T05:09:05Z"}
+{"name":"backoff-series","vers":"0.1.2","deps":[{"name":"proptest","req":"^1","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"82aaef27c80771248947706e00ad1b161700b4b9c150f8de177fd669c98440bb","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-19T09:55:52Z"}

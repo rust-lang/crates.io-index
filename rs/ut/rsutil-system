@@ -1,0 +1,1 @@
+{"name":"rsutil-system","vers":"0.1.0","deps":[{"name":"sysinfo","req":"^0.40.4","features":["system"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"96cf861869b62cde74ad4d392da66beef6c5d445f39ccf4f6a312a0b5121babe","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-11-28T23:14:55Z"}

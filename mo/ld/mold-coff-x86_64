@@ -1,0 +1,1 @@
+{"name":"mold-coff-x86_64","vers":"3.1.0","deps":[{"name":"mold-coff","req":"=3.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"75ba22d5c301aef4788dc0e45d8b9cdd914208b9ed0d60ba8bd038a0ceb25230","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-24T05:15:24Z"}

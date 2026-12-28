@@ -1,0 +1,1 @@
+{"name":"berm-abi","vers":"0.2.5","deps":[{"name":"serde","req":"^1","features":["derive","alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"3f10e1064738561dad6236378e482dfd3f2b2594b883845491e66a59f25df7e6","features":{},"yanked":false,"pubtime":"2026-12-26T16:35:07Z"}

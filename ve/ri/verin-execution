@@ -1,0 +1,1 @@
+{"name":"verin-execution","vers":"0.0.1","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"macos\")","kind":"normal"}],"cksum":"1b160d411b27a0d59c2501ebdfafc0784378431abc31a55ef81dafe722aa00b1","features":{},"yanked":false,"pubtime":"2026-12-19T19:34:03Z"}

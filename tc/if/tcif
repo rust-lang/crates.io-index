@@ -1,0 +1,2 @@
+{"name":"tcif","vers":"0.0.0","deps":[],"cksum":"bfa1664f88d270470222c269110b20f05ce2b2fdca5326868803df204ff1f60c","features":{},"yanked":false,"pubtime":"2026-12-13T22:05:50Z"}
+{"name":"tcif","vers":"0.1.0","deps":[{"name":"EnumBitFlags","req":"^1.0.11","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6e268b1ac12d83d1c44e637ec3893b8245575f61dedca018736941b60d127792","features":{},"yanked":false,"pubtime":"2026-12-15T21:13:35Z"}

@@ -1,0 +1,2 @@
+{"name":"verilox-diag","vers":"0.0.1","deps":[],"cksum":"047a469435101663bd6458d7e8e81ae6a3311c3e44ea992913bc4293e6904314","features":{},"yanked":false,"pubtime":"2026-12-14T05:09:47Z"}
+{"name":"verilox-diag","vers":"0.0.2","deps":[{"name":"verilox-span","req":"=0.0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"f352b21890eb3e0dcf123ca6c675f7980c8b41a1836cd2f6dc95e1518e4395ff","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-28T06:58:30Z"}

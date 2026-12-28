@@ -1,0 +1,1 @@
+{"name":"ace-bacnet-time","vers":"0.19.3","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"1f401e2c31cf1a2f8ed6dae41118281e4ef19cbb2ef2c312555ec3bd2bff4ae2","features":{"default":[],"std":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-18T19:25:59Z"}

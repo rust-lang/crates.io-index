@@ -1,0 +1,2 @@
+{"name":"bald-llvm-string-set","vers":"0.0.1","deps":[],"cksum":"0e8295bd5c986d20d5d73e6b8b7be233892e243ce65dd817a021ea302ec0401f","features":{},"yanked":false,"pubtime":"2026-12-18T22:47:17Z"}
+{"name":"bald-llvm-string-set","vers":"1.0.0","deps":[{"name":"twox-hash","req":"^2.1.2","features":["xxhash3_128","xxhash3_64"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"5346356e4c4801c36fe2cdd10752049d903a3c55a0f31bcc21c7f65fed06ed36","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-19T19:43:25Z"}

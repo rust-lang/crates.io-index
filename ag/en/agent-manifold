@@ -1,0 +1,1 @@
+{"name":"agent-manifold","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"cf7e849818a6792b42ee02c7ef567547af93d8793331c88b5bbed359a9cc236a","features":{},"yanked":false,"pubtime":"2026-12-28T05:03:38Z"}

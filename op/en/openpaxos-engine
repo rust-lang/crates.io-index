@@ -1,0 +1,1 @@
+{"name":"openpaxos-engine","vers":"0.1.0","deps":[{"name":"openpaxos-types","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"570c3a84769df3a2cd76c5c19c08413d20727068475b9dff0ffb045eadc72d1d","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T08:16:24Z"}

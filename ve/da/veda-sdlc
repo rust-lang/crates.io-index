@@ -1,0 +1,1 @@
+{"name":"veda-sdlc","vers":"0.0.1","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6981a7de63af32ea32b45343af32b8dc286e7f7146579685f74dd9c978dd6326","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-28T02:28:31Z"}

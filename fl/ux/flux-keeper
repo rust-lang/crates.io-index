@@ -1,0 +1,3 @@
+{"name":"flux-keeper","vers":"0.1.0","deps":[{"name":"rand","req":"^0.8","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"aff29082e1ff50c52766e1262c3021e770ba0c0e3e0eca86dba163356581c93b","features":{},"yanked":false,"pubtime":"2026-05-01T16:07:31Z"}
+{"name":"flux-keeper","vers":"0.2.0","deps":[],"cksum":"b8acaad9ee1c3c532c6c79fe9c47ccbc69606322c59c85b3fef441a52266e52c","features":{},"yanked":false,"pubtime":"2026-12-27T07:06:24Z"}
+{"name":"flux-keeper","vers":"0.2.1","deps":[],"cksum":"49cad22712a95d304276fd849ce4c3fcabe5a9e6985cff405665a2679949591e","features":{},"yanked":false,"pubtime":"2026-12-27T16:44:18Z"}

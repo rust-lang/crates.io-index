@@ -1,0 +1,1 @@
+{"name":"cellos-attestation","vers":"0.1.0","deps":[{"name":"p256","req":"^0.13","features":["ecdsa","ecdh"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"17f3b8ba7bda75b7fb55af36a728c971f6d182b2635f0303700becd9f4da4905","features":{},"yanked":false,"pubtime":"2026-12-27T09:34:16Z"}

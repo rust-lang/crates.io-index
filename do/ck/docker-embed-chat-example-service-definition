@@ -1,0 +1,1 @@
+{"name":"docker-embed-chat-example-service-definition","vers":"0.1.0","deps":[{"name":"docker-embed-extras","req":"^0.1.0-alpha","features":["muxio-rpc-service"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"267ca3f4a1af8836a49552116908b92a88b8fb90cb05581e0dfe2bad98bfd2f2","features":{},"yanked":false,"pubtime":"2026-12-27T21:34:34Z"}

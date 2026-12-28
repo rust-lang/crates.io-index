@@ -1,0 +1,1 @@
+{"name":"piecemeal","vers":"0.1.0","deps":[{"name":"criterion","req":"^0.8","features":["html_reports"],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"0054fca5e5e51788a2d744176dd85836dcddb60bc41470fb72258ac1e068829f","features":{"__docs":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-01T17:39:04Z"}

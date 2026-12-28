@@ -1,0 +1,1 @@
+{"name":"bcode_tui_theme_models","vers":"0.0.1-alpha.1","deps":[{"name":"serde","req":"^1.0.219","features":["derive","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"92b202f103702775d4be0b24e9946c461fe488036e65948b60dbd5975277eeb6","features":{"default":[],"fail-on-warnings":[]},"yanked":false,"pubtime":"2026-12-14T16:37:32Z"}

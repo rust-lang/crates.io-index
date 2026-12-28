@@ -1,0 +1,1 @@
+{"name":"ded-dissect","vers":"0.1.0","deps":[{"name":"flate2","req":"^1.1.11","features":["rust_backend"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"096ef3acd3d70bfeb0d7e550c2998d773e266c8889e1dc3ea8a079db627ff0e6","features":{"testing":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-27T00:49:19Z"}

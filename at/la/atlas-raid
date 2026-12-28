@@ -1,0 +1,1 @@
+{"name":"atlas-raid","vers":"26.2.0-a","deps":[{"name":"atlas-fs-core","req":"^26.2.0-a","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"582dff2417ca1b04868ca547fa1e3f40c06cfdaacdb1396c43e3be6b1aaa2bd1","features":{"test-util":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T22:40:55Z"}

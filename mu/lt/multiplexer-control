@@ -1,0 +1,1 @@
+{"name":"multiplexer-control","vers":"0.1.0+tmux.3.8a","deps":[{"name":"stats_alloc","req":"^0.1.10","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"84b01eea2dc1752ff826a089e15b2bfeafec343d3e5a4a692c2d63b73098808e","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-20T19:42:20Z"}

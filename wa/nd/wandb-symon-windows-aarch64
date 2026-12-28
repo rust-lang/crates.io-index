@@ -1,0 +1,1 @@
+{"name":"wandb-symon-windows-aarch64","vers":"0.32.1-dev.3","deps":[{"name":"lzma-rust2","req":"^0.27","features":["std","xz"],"optional":false,"default_features":false,"target":null,"kind":"build"}],"cksum":"12830cdbe80c59c6bec6d2f8a068140a36d073a03b7b28929ce0775cf5f41e52","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T23:09:25Z"}

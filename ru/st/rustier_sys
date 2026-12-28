@@ -1,0 +1,1 @@
+{"name":"rustier_sys","vers":"0.2.0","deps":[{"name":"napi-sys","req":"^3","features":["napi10"],"optional":false,"default_features":false,"target":"cfg(not(target_family = \"wasm\"))","kind":"normal"}],"cksum":"69a7d32d20dfcd7ea15e4d120348fcd1c4641da60e67d65077ecc19dea7e4b65","features":{},"yanked":false,"pubtime":"2026-12-25T15:23:54Z"}

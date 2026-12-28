@@ -1,0 +1,1 @@
+{"name":"helly","vers":"0.2.0","deps":[{"name":"proptest","req":"^1","features":["std","bit-set"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"e0e529ee468b08985864f91e6f8f647560b68f803b2ab15da514419237597557","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-14T09:50:19Z"}

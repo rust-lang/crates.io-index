@@ -1,0 +1,1 @@
+{"name":"simee-emu-x86cpu","vers":"0.5.1","deps":[{"name":"emu-x86walk","req":"=0.5.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"simee-emu-x86walk"}],"cksum":"2c764cc7fae5ad3609e2e4fb38ce0745db6262bf5c3fc5207c10ab656e64343e","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-27T08:31:54Z"}

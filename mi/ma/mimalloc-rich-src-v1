@@ -1,0 +1,1 @@
+{"name":"mimalloc-rich-src-v1","vers":"1.15.500","deps":[{"name":"mimalloc-rich-src-build","req":"^0.1.0-beta.3","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"9adc971d172fe7d02b5415716887ee5271266c92daa258a908f2bd4b525a38da","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T22:24:42Z"}

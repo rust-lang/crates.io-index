@@ -1,0 +1,1 @@
+{"name":"ruvue-view","vers":"0.2.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"eba0abe0ed6a626d0827355f981ceac695ffe611dce657bbd1b3b0750843c37d","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-19T18:57:48Z"}

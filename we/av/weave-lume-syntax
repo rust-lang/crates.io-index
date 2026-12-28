@@ -1,0 +1,1 @@
+{"name":"weave-lume-syntax","vers":"1.0.0-rc.1","deps":[{"name":"lume-diag","req":"^1.0.0-rc.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"weave-lume-diag"}],"cksum":"12c2453590a3c7912009e31988afcdebbc45014c9aa11fb656194e89bff3b64f","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-27T15:40:18Z"}

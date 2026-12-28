@@ -1,0 +1,2 @@
+{"name":"plecc","vers":"0.1.0","deps":[],"cksum":"e0a62b25051cb06a66332941dc08f6d26741b31819a00f00ffdd31cf63d43621","features":{},"yanked":false,"pubtime":"2026-12-22T00:32:22Z"}
+{"name":"plecc","vers":"0.2.0","deps":[{"name":"proptest","req":"^1.12.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"824202c9207b41e727d08879a72df64ef24f3be87cebd5c08cd39d8f2c58a58c","features":{},"yanked":false,"pubtime":"2026-12-28T06:22:16Z"}

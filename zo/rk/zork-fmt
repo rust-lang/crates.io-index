@@ -1,0 +1,8 @@
+{"name":"zork-fmt","vers":"0.3.4","deps":[],"cksum":"26824f068f3bf0ec7bb162e7e72fb6ad3bf04c290ca1152d6e749d890fa82fc8","features":{},"yanked":false,"pubtime":"2026-12-22T16:59:59Z"}
+{"name":"zork-fmt","vers":"0.4.1","deps":[],"cksum":"7a82b6903f604a88b5a3b949344d8edda4e13c51f9711fa8044f812260cbff5d","features":{},"yanked":false,"pubtime":"2026-12-25T15:38:11Z"}
+{"name":"zork-fmt","vers":"0.4.5","deps":[],"cksum":"3a18f75a2c4b75ea3bc577be9018feada38c2062902dd603114009d5e04f41bb","features":{},"yanked":false,"pubtime":"2026-12-26T11:04:02Z"}
+{"name":"zork-fmt","vers":"0.4.6","deps":[],"cksum":"dc46beeccf19feeade34424f60241bf9c2334ded28eb6eb570fd6a51bfe61123","features":{},"yanked":false,"pubtime":"2026-12-26T15:20:48Z"}
+{"name":"zork-fmt","vers":"0.4.7","deps":[],"cksum":"debd8a98d71e77ecd19ffae9e68714f2350094d1d88c04ec732309d5129fb7fa","features":{},"yanked":false,"pubtime":"2026-12-26T18:02:34Z"}
+{"name":"zork-fmt","vers":"0.4.8","deps":[],"cksum":"5eea1518e3694443e25d0ed4c65b829a472373337118423e8a6181f71c4b828b","features":{},"yanked":false,"pubtime":"2026-12-26T20:48:49Z"}
+{"name":"zork-fmt","vers":"0.4.9","deps":[{"name":"zork-syntax","req":"^0.4.9","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1685a9d653a58f3b5fc65227ec49a23d87c1f0bab1ed36aa3d440c584f8f32ef","features":{},"yanked":false,"pubtime":"2026-12-27T13:29:44Z"}
+{"name":"zork-fmt","vers":"0.4.10","deps":[{"name":"zork-syntax","req":"^0.4.10","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"18b243d60e2f9ea3d4c161da1d76fa65eb4df956577e99cd1e9852ae7c8e4089","features":{},"yanked":false,"pubtime":"2026-12-27T14:12:58Z"}

@@ -1,0 +1,1 @@
+{"name":"bcode_forge_models","vers":"0.0.1-alpha.1","deps":[{"name":"serde","req":"^1.0.219","features":["derive","std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ee4f4951cee33288844499391cb6d7cae9eb8cb7c81df56841527d5c765bc950","features":{"default":[],"fail-on-warnings":[]},"yanked":false,"pubtime":"2026-12-14T17:27:32Z"}

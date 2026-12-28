@@ -1,0 +1,2 @@
+{"name":"http-origin","vers":"0.1.0","deps":[],"cksum":"7f1ec73b8d2832ad5b83899cf9eb81196de1d708e72577eb63521d00b1398e51","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-14T18:03:17Z"}
+{"name":"http-origin","vers":"0.2.0","deps":[{"name":"http","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"cf8f6e11be78386264cefd541ac04f936a0c3ef8533243c89b5aa5f097c4bc2f","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-21T01:57:33Z"}

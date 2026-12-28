@@ -1,0 +1,5 @@
+{"name":"lumivy-cli","vers":"0.1.0","deps":[],"cksum":"252e873a94f8118182edd8bc2e6bd55a8f22cc73dc6ef265090c8e2e1138cae1","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-14T21:14:43Z"}
+{"name":"lumivy-cli","vers":"0.2.0","deps":[],"cksum":"0ceea7c6e00df3dcd8b90e39d941f7aa2c6d49bfa4216124c2b7ed199b07193a","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-15T19:41:26Z"}
+{"name":"lumivy-cli","vers":"0.2.1","deps":[],"cksum":"e96f524e96b26df5b0c60854ac5f82a76a9340a22b20811fd8bd57beb53bbd28","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-15T19:57:11Z"}
+{"name":"lumivy-cli","vers":"0.3.0","deps":[],"cksum":"6747febc9f707cd5a0749541ebe529895c2f2c5f9263746a94143ec02590694b","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-15T20:55:30Z"}
+{"name":"lumivy-cli","vers":"0.4.0","deps":[{"name":"lumivy-template","req":"^0.4.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"16b5b36e6071ff4015bc40b856fd078fe59148de8aebd3260add1da80afc5683","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-17T16:58:34Z"}

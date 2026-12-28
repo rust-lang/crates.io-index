@@ -1,0 +1,1 @@
+{"name":"gatt-values","vers":"0.1.0","deps":[{"name":"proptest","req":"^1.11.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"f8b01c68c7dadd00e38bf59cbfd348392100e9f468e6e482dc58ad2ff5c3f7ae","features":{},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-23T20:37:20Z"}

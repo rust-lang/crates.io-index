@@ -1,0 +1,1 @@
+{"name":"openapp-env","vers":"0.2.5","deps":[{"name":"log","req":"^0.4","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8799c3e3c392b5a4b721623325a6d61f1cd32546185f7aa3dd0b0238ef9a4d7b","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-15T11:45:04Z"}

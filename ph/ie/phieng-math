@@ -1,0 +1,1 @@
+{"name":"phieng-math","vers":"0.5.0","deps":[{"name":"glam","req":"^0.29","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3bc67b6efe3863c3050b531804435cb9210d24b6e254f7539708bad09f9dbe42","features":{"default":[],"simd":[]},"yanked":false,"rust_version":"1.78","pubtime":"2026-12-13T06:26:52Z"}

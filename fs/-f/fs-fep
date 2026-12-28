@@ -1,0 +1,1 @@
+{"name":"fs-fep","vers":"0.1.0","deps":[{"name":"disk-core","req":"^0.3","features":["fs"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2ef2869c389d60bd856a2abeaa48401ed4722aa420cc779e8f8972306acdb09c","features":{"rust173-polyfill":["disk-core/rust173-polyfill"]},"yanked":false,"rust_version":"1.73","pubtime":"2026-12-27T21:13:02Z"}

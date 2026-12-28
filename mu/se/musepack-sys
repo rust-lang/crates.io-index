@@ -1,0 +1,1 @@
+{"name":"musepack-sys","vers":"0.1.0","deps":[{"name":"cc","req":"^1.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"f5e8b7ef5610243fbc06b41e7befca91c463ba5ee135712c3afb764a700ed8c9","features":{"default":[],"mpcchap":[],"mpcgain":[]},"yanked":true,"rust_version":"1.74","pubtime":"2026-12-18T18:02:54Z"}

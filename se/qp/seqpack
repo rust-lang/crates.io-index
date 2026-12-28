@@ -1,0 +1,1 @@
+{"name":"seqpack","vers":"0.1.0","deps":[{"name":"criterion","req":"^0.7","features":["cargo_bench_support"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"49741c8fd5a6498b38944882a0a2378416bc9cd99e5b6d1fc9b52fce38124418","features":{},"yanked":false,"pubtime":"2026-12-27T06:55:32Z"}

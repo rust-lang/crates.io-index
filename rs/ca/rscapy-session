@@ -1,0 +1,2 @@
+{"name":"rscapy-session","vers":"1.0.0","deps":[],"cksum":"8de8ab9b0b919898316e43fa47797a4919b1ceecf18f4cc1050f5760995345d3","features":{},"yanked":false,"pubtime":"2026-12-23T06:38:40Z"}
+{"name":"rscapy-session","vers":"1.2.0","deps":[{"name":"rscapy-core","req":"=1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b738d8da8bf29642a470395fc1a9e73d5b893e3d2aa2cd46abd9f6d1b81b111b","features":{},"yanked":false,"pubtime":"2026-12-27T11:35:43Z"}

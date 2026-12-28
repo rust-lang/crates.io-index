@@ -1,0 +1,1 @@
+{"name":"openapp-clock","vers":"0.2.5","deps":[{"name":"web-time","req":"^1.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"87211537216ada28bdee5465fe3c70e98515159cec8d30d3e92999660de8bae6","features":{"__test-support":[],"default":[]},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-15T11:45:01Z"}

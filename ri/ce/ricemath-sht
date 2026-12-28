@@ -1,0 +1,1 @@
+{"name":"ricemath-sht","vers":"0.1.0","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2a4e4977afd30e7d2bef70c921919a466009e51ba7d0f88c671a1c15b543afe4","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-24T17:39:04Z"}

@@ -1,0 +1,1 @@
+{"name":"zero-fabric-crdt","vers":"0.1.0","deps":[{"name":"zr-core","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"zero-rs-core"}],"cksum":"8cabc40901aa718e9faa1b3412be7d53a5eb1bb3d4d39c8945cf38faef677054","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-01T07:30:27Z"}

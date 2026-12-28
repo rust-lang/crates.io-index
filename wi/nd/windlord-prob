@@ -1,0 +1,1 @@
+{"name":"windlord-prob","vers":"0.1.0","deps":[{"name":"windlord-simd","req":"^0.1.0","features":[],"optional":true,"default_features":false,"target":null,"kind":"normal"}],"cksum":"1e770079cfc61bc21240934e4adc3fa8a2c184ce670bed363427d6d938cd1d41","features":{"default":[]},"features2":{"simd":["dep:windlord-simd"]},"yanked":true,"pubtime":"2026-12-27T02:53:10Z","v":2}

@@ -1,0 +1,1 @@
+{"name":"netoxide-services","vers":"0.1.1","deps":[{"name":"ox-schema","req":"^0.1.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"netoxide-schema"}],"cksum":"3fa3b8ef724ca1e24bbf2acc02ae64b4b5ba9ba0ac5450175ef1cede539a813b","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-19T23:37:55Z"}

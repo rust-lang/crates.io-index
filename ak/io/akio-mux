@@ -1,0 +1,1 @@
+{"name":"akio-mux","vers":"1.0.0","deps":[{"name":"akio-core","req":"=1.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"dde90eb643addbc499285cbec08ddc2dddd3d35d82036fa48d5ca55d3626d8d6","features":{"fuzzing":["akio-core/fuzzing"]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T09:54:16Z"}

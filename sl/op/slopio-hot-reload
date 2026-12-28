@@ -1,0 +1,1 @@
+{"name":"slopio-hot-reload","vers":"0.2.0","deps":[{"name":"slopio","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2f7b3dcd9202e4c57944486ce10462be1714cc1eb396fd0b1369c3ca0c8ba57f","features":{"simulation":["slopio/simulation"]},"yanked":false,"pubtime":"2026-12-25T10:31:20Z"}

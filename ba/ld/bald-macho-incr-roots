@@ -1,0 +1,2 @@
+{"name":"bald-macho-incr-roots","vers":"0.0.1","deps":[],"cksum":"9de33caf83e61bf27697a95ed682e37d13cc25eeda730e3c389991d2f7d45702","features":{},"yanked":false,"pubtime":"2026-12-19T19:22:20Z"}
+{"name":"bald-macho-incr-roots","vers":"1.0.0","deps":[{"name":"rustc-hash","req":"^2.1.3","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e8669daf2929005c9cdd54d97d0504680cd73006fb0114a9e69ff8760ec0af18","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-19T19:43:39Z"}

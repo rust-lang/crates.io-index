@@ -1,0 +1,1 @@
+{"name":"nazo-linux-io","vers":"0.2.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"318fd4f6426c5d0e76ed6965ecea28275815d805cd1bfa52c7f520f902575e14","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-27T13:29:31Z"}

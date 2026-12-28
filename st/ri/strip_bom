@@ -1,0 +1,2 @@
+{"name":"strip_bom","vers":"1.0.0","deps":[],"cksum":"20cecc5f9998340da802809fe89e8a769b192960cf4dd77fccd9da7f60821d33","features":{},"yanked":false,"pubtime":"2020-09-10T21:19:46Z"}
+{"name":"strip_bom","vers":"2.0.0","deps":[],"cksum":"938be25dcd83a46e63b61144774ab7596b49e129342d723b7579b22f47c44c73","features":{"alloc":[],"default":["alloc"],"std":["alloc"]},"yanked":false,"rust_version":"1.100.1","pubtime":"2026-12-15T22:47:46Z"}

@@ -1,0 +1,1 @@
+{"name":"akio-buf","vers":"1.0.0","deps":[{"name":"loom","req":"^0.7","features":[],"optional":false,"default_features":true,"target":"cfg(loom)","kind":"normal"}],"cksum":"c62cf72811176c9cb159fb7731a1cbae99fd6e74d9ef6336e9985f5168226553","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T06:44:04Z"}

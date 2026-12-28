@@ -1,0 +1,3 @@
+{"name":"flux-telepathy","vers":"0.1.0","deps":[{"name":"rand","req":"^0.8","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2e8daf8e7871b78031ef21ec2390226001e40c1ca0f0cdf8e01856ee3eff1e3a","features":{},"yanked":false,"pubtime":"2026-05-01T16:07:31Z"}
+{"name":"flux-telepathy","vers":"0.2.0","deps":[],"cksum":"755db9d3373cb308e557cb171dfff3f63cfd92f80b6533d32f160767c14de8c5","features":{},"yanked":false,"pubtime":"2026-12-27T07:08:40Z"}
+{"name":"flux-telepathy","vers":"0.2.1","deps":[],"cksum":"abde5495a4c7cfa164d7760624cb4123230d6a613ab91259aa3547158ab126de","features":{},"yanked":false,"rust_version":"1.56","pubtime":"2026-12-27T17:19:55Z"}

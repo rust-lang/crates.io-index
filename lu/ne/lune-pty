@@ -1,0 +1,1 @@
+{"name":"lune-pty","vers":"0.1.0","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"linux\")","kind":"normal"}],"cksum":"36aa7f1c77de1496a4530d3750ae7aae507872f584bfad17ec1d8b563b3e3abe","features":{},"yanked":false,"pubtime":"2026-11-29T14:46:36Z"}

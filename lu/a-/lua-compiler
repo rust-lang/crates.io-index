@@ -1,0 +1,1 @@
+{"name":"lua-compiler","vers":"0.1.0","deps":[{"name":"lua-chunk","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"152ae7e55e115c51a8ca57c48aa30fe0c35b09d382ca1ea61c4689cbd3615019","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-24T00:53:34Z"}

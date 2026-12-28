@@ -1,0 +1,3 @@
+{"name":"wave-conservation","vers":"0.1.0","deps":[],"cksum":"59a89a7a9ba408404876f7b99fe91076eedcd4c9e21ae342049b4233d7b851e3","features":{},"yanked":false,"pubtime":"2026-05-29T08:53:46Z"}
+{"name":"wave-conservation","vers":"0.1.1","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"f8ed0bb1d6a6a5742000d3a6e730d151b3c6784c55fb261d87512df98555758f","features":{},"yanked":false,"pubtime":"2026-06-08T16:28:45Z"}
+{"name":"wave-conservation","vers":"0.1.2","deps":[],"cksum":"c2f6bfa5867951e62b420146ef6c278e053909a187b4a50c89fce74a5a244c17","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-27T16:15:22Z"}

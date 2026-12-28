@@ -1,0 +1,2 @@
+{"name":"swc_next_graphql_parser","vers":"0.0.0","deps":[],"cksum":"77f1ab79be648f1df39e85802df7413dcd7e43518dd91cc7d3e99b18ede90bc5","features":{},"yanked":false,"pubtime":"2026-12-21T03:23:35Z"}
+{"name":"swc_next_graphql_parser","vers":"0.12.0","deps":[{"name":"memchr","req":"^2.8.4","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"64d8ffe3a53073a2681a833c81335f9e1ab2fcde4ae99fee22ac9be8cfc7c170","features":{},"yanked":false,"pubtime":"2026-12-21T07:00:14Z"}
