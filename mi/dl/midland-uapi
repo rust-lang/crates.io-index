@@ -1,2 +1,3 @@
 {"name":"midland-uapi","vers":"0.1.0-rc.1","deps":[],"cksum":"8b840110c05e01153d8c8682f2948fac5aefd07b281db1aac5edba1294079f18","features":{"audio":[],"senales":[],"wayland":[]},"yanked":false,"pubtime":"2026-12-05T02:59:39Z"}
 {"name":"midland-uapi","vers":"0.1.0-rc.2","deps":[],"cksum":"4826ea1a5ded56055e181b61e339c857a996fdaaab400af700832c0cc97c14d9","features":{"audio":[],"senales":[],"wayland":[]},"yanked":false,"pubtime":"2026-12-28T00:48:06Z"}
+{"name":"midland-uapi","vers":"0.1.0-rc.3","deps":[],"cksum":"374b380c36a7b98df9ed1337cb0d49fa6226d29d5a6790d47201be0378603eeb","features":{"audio":[],"fs":[],"senales":[],"wayland":[]},"yanked":false,"pubtime":"2026-12-28T08:33:34Z"}
