@@ -1,2 +1,3 @@
 {"name":"zberg-style","vers":"0.0.1","deps":[],"cksum":"e4480b1ef605946a8e1b663f50c2ee278e59306b7b1d8d336284d9d5dfee0c6b","features":{},"yanked":false,"pubtime":"2026-12-10T17:53:18Z"}
 {"name":"zberg-style","vers":"0.1.0","deps":[],"cksum":"ee05cdb065e7b7ff7a5a1fccb507c7d7a6888d4dc4d9e75a3d09342f9627d11f","features":{},"yanked":false,"pubtime":"2026-12-14T19:25:34Z"}
+{"name":"zberg-style","vers":"0.2.0","deps":[{"name":"zberg-layout","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ba4fd327d9e72b9e09826f613c7a2d2bfc8e69d94dca25dca361e55c3944eb3c","features":{},"yanked":false,"pubtime":"2026-12-28T21:23:47Z"}
