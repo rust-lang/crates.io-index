@@ -1,0 +1,1 @@
+{"name":"blockscope-parallel","vers":"0.6.1","deps":[{"name":"rayon","req":"^1.12","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"888e928156efde82825761e647a2554e5d3aea4a7e242d1b91ebb9bab8786790","features":{},"yanked":false,"pubtime":"2026-12-28T23:38:02Z"}
