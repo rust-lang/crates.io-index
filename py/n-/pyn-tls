@@ -1,0 +1,1 @@
+{"name":"pyn-tls","vers":"0.4.8","deps":[{"name":"rustls","req":"^0.23.48","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"1a4d7e844cddf03766035ab672f35998e899df7e10b604f7f032c860b4bd5302","features":{},"yanked":false,"pubtime":"2026-12-28T16:57:21Z"}
