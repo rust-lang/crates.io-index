@@ -1,0 +1,1 @@
+{"name":"pixforge-core","vers":"1.0.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e847cf143dd2cd3f42d1bfde9b8fb6109d1a13bd05fe34287dfad7a2213f1716","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-28T11:16:34Z"}
