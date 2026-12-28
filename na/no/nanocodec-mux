@@ -1,0 +1,1 @@
+{"name":"nanocodec-mux","vers":"0.17.0","deps":[{"name":"nc-common","req":"^0.17.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"nanocodec-common"}],"cksum":"5ac167a22477fdddb1bb8d8585f13fade3d033bf1686f73d4cdca2ebb2d9ae5b","features":{},"yanked":false,"rust_version":"1.90","pubtime":"2026-12-28T12:49:57Z"}
