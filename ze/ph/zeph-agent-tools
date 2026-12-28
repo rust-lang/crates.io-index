@@ -15,3 +15,4 @@
 {"name":"zeph-agent-tools","vers":"0.23.0","deps":[],"cksum":"731854fed52acdabdfd6438ca938dda4a4de9710f6977340eee6b5cf1241afb5","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-13T19:02:49Z"}
 {"name":"zeph-agent-tools","vers":"0.24.0","deps":[],"cksum":"a1f82c502fb6df06882d1c15b7f7d6105db8bcc18c1016dcbdc50b0329e96f4b","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-11-16T22:37:57Z"}
 {"name":"zeph-agent-tools","vers":"0.25.0","deps":[],"cksum":"bd1e503084bb31695af733577596115a30e1bcd25cda1a8fd38ca22a81b7ab8a","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-24T12:19:34Z"}
+{"name":"zeph-agent-tools","vers":"0.26.0","deps":[],"cksum":"72dcdd36d15072538b8952ee8f9233014efb30fe9432307ab0e04baf293b5071","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-28T15:11:30Z"}
