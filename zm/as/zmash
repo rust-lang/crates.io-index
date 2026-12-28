@@ -1,2 +1,3 @@
 {"name":"zmash","vers":"0.0.1","deps":[],"cksum":"3b493df78f00ae1786016fc3292303d5043da6e520f003a9fe585108a1cb7b08","features":{"default":["std"],"libc":[],"places":[],"prof":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-26T17:51:09Z"}
 {"name":"zmash","vers":"0.0.2","deps":[],"cksum":"47937b69e44b76905649764f8ae9e73bcade80bf66b592bf73a8d572e9db9bcb","features":{"default":["std"],"libc":[],"places":[],"prof":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-27T06:43:43Z"}
+{"name":"zmash","vers":"0.0.3","deps":[],"cksum":"125e3735fd9fe284b0b2855896796e4c3377bc38799e2693e8d7322a30d0e9a9","features":{"default":["std"],"libc":[],"places":[],"prof":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-28T10:39:28Z"}
