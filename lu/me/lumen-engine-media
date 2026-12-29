@@ -6,3 +6,4 @@
 {"name":"lumen-engine-media","vers":"0.8.3","deps":[],"cksum":"f7ba279f92f31f51748b84def94cd0d05bb191f4f12f60ea7860602a633f9fc4","features":{"demux":["mp4-index"],"mp4-index":[]},"yanked":false,"pubtime":"2026-12-15T03:59:18Z"}
 {"name":"lumen-engine-media","vers":"0.9.0-beta.0","deps":[],"cksum":"1d4e47b2ce20dd7e4b147f7bc53e03c119e63c4bbbc32c18ce202bd34062535f","features":{"demux":["mp4-index"],"mp4-index":[]},"yanked":false,"pubtime":"2026-12-25T03:15:54Z"}
 {"name":"lumen-engine-media","vers":"0.9.0-beta.1","deps":[],"cksum":"23a13dd79acdcaa27e5a84841d8494a877728ed9b4d1ac864a8e93c48326009a","features":{"demux":["mp4-index"],"mp4-index":[]},"yanked":false,"pubtime":"2026-12-27T22:51:05Z"}
+{"name":"lumen-engine-media","vers":"0.9.0","deps":[],"cksum":"005a52b205408936edc2fcc6ce53ee1ef31ac2b752ede27f9a7a3834c79fad2d","features":{"demux":["mp4-index"],"mp4-index":[]},"yanked":false,"pubtime":"2026-12-29T04:06:46Z"}
