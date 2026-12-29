@@ -1,0 +1,1 @@
+{"name":"keldstone-tenancy","vers":"1.0.0","deps":[{"name":"keldstone","req":"^1.0.0","features":["authorization"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"de1afd544e9e554fb71b944a3974458390169ef0086b1861475117b17ab8cbe6","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-29T21:05:08Z"}
