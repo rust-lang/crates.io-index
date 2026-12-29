@@ -58,3 +58,4 @@
 {"name":"token-bucket","vers":"17.112.0","deps":[],"cksum":"e4cfdab706402367add2c30f115f7fcc6fad2227f0342066e188f1a6033686a7","features":{},"yanked":false,"pubtime":"2026-12-27T20:43:13Z"}
 {"name":"token-bucket","vers":"17.114.0","deps":[],"cksum":"7b60fa3a3e615d6d0321cf21eefdc8b3958886c2a19dc0d785df2302c64b9790","features":{},"yanked":false,"pubtime":"2026-12-27T21:49:13Z"}
 {"name":"token-bucket","vers":"17.118.0","deps":[],"cksum":"ab111a3bdb095824b76cd162aa1b4b05fcfa014a9f0c7b097a46f34a6907db6d","features":{},"yanked":false,"pubtime":"2026-12-27T22:49:13Z"}
+{"name":"token-bucket","vers":"17.119.0","deps":[],"cksum":"9f364cc8e1fd4105769d121670dc02cc450c7d32784a2bb4c525f10762ee5706","features":{},"yanked":false,"pubtime":"2026-12-29T08:58:37Z"}
