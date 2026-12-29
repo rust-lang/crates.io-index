@@ -4,3 +4,4 @@
 {"name":"restqs","vers":"0.2.1","deps":[],"cksum":"dfddd05555553d4d7d793511557c46f53c4f43ee0e916ff4f1acb87e2c47536e","features":{"default":[],"sqlx":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-10-26T21:01:04Z"}
 {"name":"restqs","vers":"0.2.2","deps":[],"cksum":"1136df423fe998078daac16f18e2def863de6f5e8643065c313b9b8b62c00817","features":{"default":[],"sqlx":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-11-11T00:49:50Z"}
 {"name":"restqs","vers":"0.2.3","deps":[],"cksum":"0e07dfadc6e0adb069be7a1a48d103544d356174778e016bb982ec935e569e94","features":{"default":[],"sqlx":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-02T19:15:09Z"}
+{"name":"restqs","vers":"0.2.4","deps":[],"cksum":"c53708527c1cb800760264f0cb13eab1ce4c196ba73e14b58f0a3744e671fadc","features":{"default":[],"sqlx":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-29T20:39:48Z"}
