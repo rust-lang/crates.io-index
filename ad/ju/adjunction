@@ -1,0 +1,1 @@
+{"name":"adjunction","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"802ba60b5e7cb4ef1b0015d7f925a3713477d7d239ed0ad95e5342bdf34c4393","features":{},"yanked":false,"pubtime":"2026-12-29T17:56:18Z"}
