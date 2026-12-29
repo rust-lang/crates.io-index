@@ -15,3 +15,4 @@
 {"name":"hawdb-scheduler","vers":"0.55.0","deps":[],"cksum":"dcdee8049cf16cfea86c53741155ee08e337524680b2a14f3837e15c9de712b9","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-23T05:32:51Z"}
 {"name":"hawdb-scheduler","vers":"0.56.0","deps":[],"cksum":"6f59cf6b9c4d255f467f6b495d149c7329a3689daabc9b5db5864b096f5b7142","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-24T12:40:38Z"}
 {"name":"hawdb-scheduler","vers":"0.57.0","deps":[],"cksum":"17443e1bcb98ac1d4bb9ad7cf68584b052f20fd9ee2fdef4669af934e25b01a7","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-26T14:23:32Z"}
+{"name":"hawdb-scheduler","vers":"0.58.0","deps":[],"cksum":"25d30da0ed32dbfe43fb920246dafff68889b6781aaf8f9afcd2eda67ae3d8cd","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-29T14:21:30Z"}
