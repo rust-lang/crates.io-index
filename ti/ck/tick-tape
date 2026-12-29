@@ -1,0 +1,1 @@
+{"name":"tick-tape","vers":"0.1.0","deps":[{"name":"honest-core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"6da8be02d8e2a9b17f60f771eb69a5932248ed6f7a1bdb30ecbdc0c2b97528c5","features":{"default":[],"std":["honest-core/std"]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-29T17:59:55Z"}
