@@ -1,0 +1,1 @@
+{"name":"quantum-thermo","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"da43752035c00c8f431e3e5be0cccb3ca3192f0a2f30d60123dcb57cc7dc3b98","features":{},"yanked":false,"pubtime":"2026-12-29T03:40:26Z"}
