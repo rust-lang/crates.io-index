@@ -1,0 +1,1 @@
+{"name":"librats","vers":"0.1.0","deps":[{"name":"librats-sys","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c0daf930680b80656c69ef02f6901aefe405c320e0271a281caf9b75eb3531ec","features":{"bittorrent":["librats-sys/bittorrent"]},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-29T14:26:12Z"}
