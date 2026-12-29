@@ -1,0 +1,1 @@
+{"name":"vq-sys","vers":"0.4.0","deps":[{"name":"libc","req":"^0.2.191","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"a5bcab3b5e50449a1c783d44fe69a88b34da750e82173b3d09dc39788afc2c76","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-29T05:57:57Z"}
