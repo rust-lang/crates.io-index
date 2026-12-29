@@ -1,1 +1,2 @@
 {"name":"constraint-governor","vers":"0.1.0","deps":[],"cksum":"61c0ba4cb1e41edf181e34920cd667bd9e76a15fa7bff8bb7ef402d6c62f25b8","features":{},"yanked":false,"pubtime":"2026-12-28T00:10:25Z"}
+{"name":"constraint-governor","vers":"0.2.0","deps":[{"name":"sha2","req":"^0.10","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"4873837068484e3b1fdbdf852572797ef3ba52de7971837423277b0ffe0daa42","features":{},"yanked":false,"pubtime":"2026-12-29T02:45:01Z"}
