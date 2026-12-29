@@ -1,0 +1,1 @@
+{"name":"bitview_secp256k1_sys","vers":"2026.12.6","deps":[{"name":"cc","req":"^1.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"build"}],"cksum":"f64641079a9b136e975cc2ffc2adf4aaa9b6d28eb88cdf49c6e271c36d2cfdee","features":{},"yanked":false,"links":"brksecp256k1","pubtime":"2026-12-29T13:01:08Z"}
