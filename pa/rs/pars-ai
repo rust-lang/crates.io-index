@@ -1,0 +1,1 @@
+{"name":"pars-ai","vers":"0.1.0-alpha.1","deps":[{"name":"clap","req":"^4.6","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"027dfbce545c37af9c785c8c649c1543c33342a0c9625e856fe5176c7537780c","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-29T12:34:26Z"}
