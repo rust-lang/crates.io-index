@@ -1,0 +1,1 @@
+{"name":"sysml-rs-evaluation","vers":"0.1.0","deps":[{"name":"sysml-semantics","req":"=0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"sysml-rs-semantics"}],"cksum":"e20d99e5ca6aa2a7b86c9011d99cd4ef44507e7bfd4db4891bc2d206e2a824c3","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-29T18:19:52Z"}
