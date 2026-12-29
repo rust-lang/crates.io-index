@@ -1,1 +1,2 @@
 {"name":"siri-transit","vers":"0.0.1","deps":[],"cksum":"1c81c261b9b545533c888ea018081b1e2172d450af0a4c0a2561268efabab569","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-29T07:10:04Z"}
+{"name":"siri-transit","vers":"0.1.0","deps":[{"name":"quick-xml","req":"^0.43","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"683d812ae42fdd9fcf5446b30edb5afa282ef632df1192f2ee2022478ccd801b","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-12-29T13:50:59Z"}
