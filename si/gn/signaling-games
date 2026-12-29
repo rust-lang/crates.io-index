@@ -1,0 +1,1 @@
+{"name":"signaling-games","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"039348c28b91bc500a4eb313663965e62014749c006f986825650332ae62fc41","features":{},"yanked":false,"pubtime":"2026-12-29T17:23:09Z"}
