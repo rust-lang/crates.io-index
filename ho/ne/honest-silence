@@ -1,0 +1,1 @@
+{"name":"honest-silence","vers":"0.1.0","deps":[{"name":"honest-core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"3b947741a42901194a3d0ba8f7dc3d7a2da646f12dd8dafe02cab4d76a1bbfcd","features":{"default":[],"std":["honest-core/std"]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-29T10:19:25Z"}
