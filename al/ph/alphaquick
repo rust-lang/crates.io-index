@@ -1,0 +1,1 @@
+{"name":"alphaquick","vers":"0.3.5","deps":[{"name":"lz4_flex","req":"^0.14","features":["safe-decode"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ff8a0507c5e151392d816715acdd9c9ba39338a31367a4c8298790a159f49e93","features":{"wallets":["lz4_flex/frame"]},"yanked":false,"rust_version":"1.81","pubtime":"2026-12-29T19:12:33Z"}
