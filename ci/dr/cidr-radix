@@ -58,3 +58,4 @@
 {"name":"cidr-radix","vers":"17.112.0","deps":[],"cksum":"ad721b0fe7897239a37689b05d4b5168eef9a92dcd70b1674e5fef0abf73166f","features":{},"yanked":false,"pubtime":"2026-12-27T20:42:13Z"}
 {"name":"cidr-radix","vers":"17.114.0","deps":[],"cksum":"ae9165c136c478a6e54f5f59054de11e421c14d4ba5724f595ceb17bcf4b713e","features":{},"yanked":false,"pubtime":"2026-12-27T21:48:14Z"}
 {"name":"cidr-radix","vers":"17.118.0","deps":[],"cksum":"6b6ddd1b5522cd88fb96146d2b1e30e334067f0c4104fadb44d47778ba365b43","features":{},"yanked":false,"pubtime":"2026-12-27T22:48:13Z"}
+{"name":"cidr-radix","vers":"17.119.0","deps":[],"cksum":"553b3c4f8c23efee7dca5399ff32138ed674761607219923d037a07ca6657f8f","features":{},"yanked":false,"pubtime":"2026-12-29T08:58:35Z"}
