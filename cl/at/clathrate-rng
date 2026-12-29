@@ -1,0 +1,1 @@
+{"name":"clathrate-rng","vers":"0.1.0","deps":[{"name":"clathrate-sys","req":"^0.1.0","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"5a14d107eb547e64843da9875f91a8f03facfde07853302b437a0c000a4c9d5e","features":{"wasm-js":["clathrate-sys/wasm-js"]},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-29T04:36:12Z"}
