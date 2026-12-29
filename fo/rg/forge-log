@@ -1,0 +1,1 @@
+{"name":"forge-log","vers":"0.3.0","deps":[{"name":"forge-time","req":"=0.3.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b7b8bff42eb4774946ecf8946d6cabff856cbbc5f93e025d10c1e457553ad026","features":{"default":[]},"features2":{"time":["dep:forge-time"]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-29T17:42:28Z","v":2}
