@@ -56,3 +56,4 @@
 {"name":"hmac-sha256-sign","vers":"17.112.0","deps":[],"cksum":"df621efd1f845327bb2d12b18780b32832b6d7b7f475aacc1b05021c267199a0","features":{},"yanked":false,"pubtime":"2026-12-27T20:53:13Z"}
 {"name":"hmac-sha256-sign","vers":"17.114.0","deps":[],"cksum":"3f2657d896b8b23811e741c63ba9c86f58cf75eea9093e5447b85a1eed609a84","features":{},"yanked":false,"pubtime":"2026-12-27T21:58:13Z"}
 {"name":"hmac-sha256-sign","vers":"17.118.0","deps":[],"cksum":"5969a128beee207c51621fa4e6fd33d260ba051749ea932e5196539cda809374","features":{},"yanked":false,"pubtime":"2026-12-27T22:59:13Z"}
+{"name":"hmac-sha256-sign","vers":"17.119.0","deps":[],"cksum":"26364a1b3cb076804c449db5e40e3927f952b6692db0c22cdb89aa94532a5115","features":{},"yanked":false,"pubtime":"2026-12-29T09:03:13Z"}
