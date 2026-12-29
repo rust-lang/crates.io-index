@@ -1,0 +1,1 @@
+{"name":"homology-engine","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1cf86e63945539de3a5a6a4efbc1eb265e980ce571c769e96cd7a49b64766402","features":{},"yanked":false,"pubtime":"2026-12-29T03:18:18Z"}
