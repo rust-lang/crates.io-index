@@ -1,0 +1,1 @@
+{"name":"trilith-icons","vers":"0.1.0","deps":[{"name":"serde","req":"^1.0.230","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"cbdb25505696ce014be135cc8654d6e762989c60aeff030985ad523c2903d841","features":{"drawings":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-29T00:50:48Z"}
