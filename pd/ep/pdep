@@ -1,2 +1,3 @@
 {"name":"pdep","vers":"1.0.0","deps":[],"cksum":"e1d967a2c3b8961abd52c029bc0d37e10ca0201c83bc0934edf287aaba96bb17","features":{},"yanked":false,"pubtime":"2026-12-30T02:50:09Z"}
 {"name":"pdep","vers":"1.1.0","deps":[],"cksum":"ee6a0b4fe3769116327a7f044d760aa09742d20cf56ad340b8f924aeb2c34197","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2026-12-30T14:03:58Z"}
+{"name":"pdep","vers":"1.1.1","deps":[],"cksum":"4a1386d6541340b3fd234d05f84fb1528279eca095f942f084cabb40a5558160","features":{"default":["std"],"std":[]},"yanked":false,"pubtime":"2026-12-30T16:13:33Z"}
