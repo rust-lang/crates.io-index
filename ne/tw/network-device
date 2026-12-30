@@ -8,3 +8,4 @@
 {"name":"network-device","vers":"0.8.0","deps":[],"cksum":"dd45bffa18264b047ec18faf2cbbc406fc3e039afbc8e52482f6beb160f800b3","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-12-06T12:00:36Z"}
 {"name":"network-device","vers":"0.9.0","deps":[],"cksum":"0cb812886539e0f6b7804ebbddb9f5a0db12650305f2d105097e1fb965855cb2","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-12-06T12:22:57Z"}
 {"name":"network-device","vers":"0.10.0","deps":[],"cksum":"5a37fc6fd27befa10863a4dcb70c4583e6217447ac07f6a0ab756a338b8df8cd","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-12-06T12:44:13Z"}
+{"name":"network-device","vers":"0.11.0","deps":[],"cksum":"ba9ae4de701c23bd26a16085b6681a5fa4b630ac99ec793d2e1bc155d1830080","features":{},"yanked":false,"rust_version":"1.86","pubtime":"2026-12-30T23:34:42Z"}
