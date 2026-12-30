@@ -1,0 +1,1 @@
+{"name":"otf-http-proto","vers":"0.1.0","deps":[{"name":"serde_json","req":"^1.0.157","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"68b6c6f728a747f7aa75794d70034c7927cb8cc191c8f2c4e37aa17ca6123766","features":{},"yanked":false,"rust_version":"1.98.1","pubtime":"2026-12-30T09:50:56Z"}
