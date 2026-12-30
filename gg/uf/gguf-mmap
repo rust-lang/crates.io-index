@@ -1,2 +1,3 @@
 {"name":"gguf-mmap","vers":"0.1.0","deps":[],"cksum":"a96c7877b525ee7cca4f83b100583a6c30a7707ad9dba502a82078694107024c","features":{"default":["proc"],"proc":[]},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-30T09:46:41Z"}
 {"name":"gguf-mmap","vers":"0.1.1","deps":[],"cksum":"8236f213c46c21f48f122f0b05f6f3d75d8f1019be5916eb159968e281c6f896","features":{"default":["proc"],"proc":[]},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-30T10:08:34Z"}
+{"name":"gguf-mmap","vers":"0.1.2","deps":[],"cksum":"706c456489ce594f76719b7456291f8cb0f55a4f0ed51af545413974dadeb0aa","features":{"default":["proc"],"proc":[]},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-30T10:12:06Z"}
