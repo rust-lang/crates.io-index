@@ -1,0 +1,1 @@
+{"name":"lldp-agent","vers":"0.2.1","deps":[{"name":"lldp-wire","req":"^0.2.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1270e85594ac2da131837557e911d9272030f573551f5d2ea52f6c62ae5da4f6","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T01:06:46Z"}
