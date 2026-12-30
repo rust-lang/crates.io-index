@@ -1,2 +1,3 @@
 {"name":"neostream","vers":"0.0.1","deps":[],"cksum":"fa6c6ab37524ae313fb9e4315333228e2584c40ef055f3651d53640a9f1a40eb","features":{},"yanked":false,"rust_version":"1.85.0","pubtime":"2026-12-29T08:42:30Z"}
 {"name":"neostream","vers":"0.1.0","deps":[],"cksum":"825f3b5e73585dc5365ea41f26a3a36e213a270dcf489ed8f95b642bc890f84d","features":{},"yanked":false,"rust_version":"1.85.0","pubtime":"2026-12-30T05:09:02Z"}
+{"name":"neostream","vers":"0.2.0","deps":[{"name":"futures-core","req":"^0.3","features":[],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8fd71c4d3601ad15b07ce5ebeb3b3e036d77e91572749a79110e0a124058b12c","features":{},"yanked":false,"rust_version":"1.85.0","pubtime":"2026-12-30T07:26:09Z"}
