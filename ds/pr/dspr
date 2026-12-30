@@ -1,2 +1,3 @@
 {"name":"dspr","vers":"0.0.1","deps":[],"cksum":"4bba04d844149cf71792c9e5db58d57599785da6ef6995cfb9caf2bae2f46b2f","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T06:36:38Z"}
 {"name":"dspr","vers":"0.1.0","deps":[],"cksum":"47960095f697d520ac95e821cffd3546a77cae121c8eac609c40984f2211e13b","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-25T07:35:24Z"}
+{"name":"dspr","vers":"0.5.0","deps":[{"name":"biquad","req":"^0.6","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"a38f79729ab259540eca49595650991e141c80a5b4b0a9cd10b500f5b1039c3d","features":{"block":[],"c-api":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T06:15:22Z"}
