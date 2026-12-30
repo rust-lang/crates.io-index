@@ -1,0 +1,1 @@
+{"name":"lucena","vers":"0.1.0","deps":[{"name":"criterion","req":"^0.8.2","features":["cargo_bench_support"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"e6c4dfc3dd5a1178372b377e60439091e751e581502627aec9e87165f51e9e27","features":{"strategy":[]},"yanked":false,"rust_version":"1.101","pubtime":"2026-12-30T17:00:57Z"}
