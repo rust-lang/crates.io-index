@@ -1,0 +1,1 @@
+{"name":"piano-sysex","vers":"0.1.0","deps":[{"name":"midir","req":"^0.11","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"4831ef1d452cf5fce1f7d411ae5abc2c05d1bcd56bb8eba992f9be743c1776f6","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-30T05:24:30Z"}
