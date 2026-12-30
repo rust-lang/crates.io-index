@@ -1,0 +1,1 @@
+{"name":"qrace-control-timeouts","vers":"2027.1.0-rc.3","deps":[{"name":"rustix","req":"^1","features":["event","fs","pty","termios"],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"7d821857d14146e25c8babededac1c52795e06970fef04e9c693418e437079f4","features":{},"yanked":false,"pubtime":"2026-12-30T09:42:39Z"}
