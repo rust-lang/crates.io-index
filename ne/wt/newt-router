@@ -1,0 +1,1 @@
+{"name":"newt-router","vers":"0.9.0","deps":[{"name":"serde","req":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c5a080f708fd60de3d5d3dbd1f575c396fe50b60367046d11abfb56fb8eb31b3","features":{},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-30T17:18:04Z"}
