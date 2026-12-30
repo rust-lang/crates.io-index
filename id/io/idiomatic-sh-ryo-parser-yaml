@@ -1,1 +1,2 @@
 {"name":"idiomatic-sh-ryo-parser-yaml","vers":"0.0.0","deps":[],"cksum":"eea9f178040effec74547d091270bec4f06d82b99fc48106b06883a1ddad80fd","features":{},"yanked":true,"pubtime":"2026-12-27T16:10:04Z"}
+{"name":"idiomatic-sh-ryo-parser-yaml","vers":"0.5.0","deps":[{"name":"ryo_parser","req":"^0.5.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"idiomatic-sh-ryo-parser"}],"cksum":"c46abacb27bfe43348cbb8598bccd1c880b41bc69b7dfbaec9a2e698ab4457dd","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-30T18:47:06Z"}
