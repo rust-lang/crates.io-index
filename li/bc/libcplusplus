@@ -1,1 +1,2 @@
 {"name":"libcplusplus","vers":"0.1.0","deps":[],"cksum":"cf4e699a106ba0327251c2a99575de87cae07db8f0a55560f267c3cffb5f9714","features":{"default":[],"sanitize":[]},"yanked":false,"pubtime":"2026-02-07T22:16:29Z"}
+{"name":"libcplusplus","vers":"0.1.1","deps":[{"name":"cargo-husky","req":"^1.5.0","features":["user-hooks"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"bc17c66e8786938ca920702bd6b4c76d48eb6378c5a9beafef2519a45fd650a9","features":{"default":["sanitize"],"sanitize":[]},"yanked":false,"pubtime":"2026-12-30T15:58:13Z"}
