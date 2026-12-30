@@ -23,3 +23,4 @@
 {"name":"subspace-client-test-support","vers":"0.22.0","deps":[],"cksum":"165072b825ec8b43e1b18088f2abde3123453eacd958485fe6c99367fd1cfc85","features":{"test-support":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-18T08:41:02Z"}
 {"name":"subspace-client-test-support","vers":"0.22.1","deps":[],"cksum":"0f5684a6f0567a04345002a5afe0f3d11275bdda999a739dc6a37b87d9c7ab30","features":{"test-support":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-19T08:16:22Z"}
 {"name":"subspace-client-test-support","vers":"0.23.0","deps":[],"cksum":"1eaa57c68ea5e855396fd704775d4a839ef359c5637b9a050e348ad0163527e8","features":{"test-support":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-29T03:12:31Z"}
+{"name":"subspace-client-test-support","vers":"0.24.0","deps":[],"cksum":"d19094b9207a916f48907df005959e0425b413b9b789e726ed31601cc90d5d75","features":{"test-support":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-30T02:55:19Z"}
