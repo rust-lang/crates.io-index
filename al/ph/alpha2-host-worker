@@ -1,1 +1,2 @@
 {"name":"alpha2-host-worker","vers":"0.0.0","deps":[],"cksum":"2fa03afd4877b623f1b0945128e4336cd7915878075cf742755ffac9b2988462","features":{},"yanked":false,"pubtime":"2026-12-28T05:04:10Z"}
+{"name":"alpha2-host-worker","vers":"0.14.0","deps":[{"name":"alpha2-os","req":"=0.14.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"e262a8c6bee1be07d5a7b2117c1da4ac0753cbe24502ef897abd4d8769ee161b","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-30T02:14:12Z"}
