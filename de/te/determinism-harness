@@ -1,1 +1,2 @@
 {"name":"determinism-harness","vers":"0.1.0","deps":[],"cksum":"75df02d377ba1d2002e457ff251a5a3c317153adea48f0ed7b8ba708322e0a13","features":{"chain":[],"default":["std","chain"],"std":[],"test-util":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T11:53:31Z"}
+{"name":"determinism-harness","vers":"0.1.1","deps":[],"cksum":"f03e57720491a8f3a18ae3f89abcb6128d9a59725864e397289323a45a4cb65b","features":{"chain":[],"default":["std","chain"],"std":[],"test-util":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T15:01:09Z"}
