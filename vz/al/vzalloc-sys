@@ -1,0 +1,1 @@
+{"name":"vzalloc-sys","vers":"0.1.0","deps":[{"name":"mi-core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"vzalloc-core"}],"cksum":"c32650f76fab3433bd155a8636c118ac8447ecc37caad706d0e8f4199ab68c4c","features":{"default":[],"mock":[]},"yanked":false,"pubtime":"2026-12-30T03:27:40Z"}
