@@ -6,3 +6,4 @@
 {"name":"amr-nb","vers":"0.2.3","deps":[],"cksum":"2be6f93cd3d7803779ffa6006ad1173514175fa794f28584d61621d111267bdc","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-06T11:12:10Z"}
 {"name":"amr-nb","vers":"0.2.4","deps":[],"cksum":"725dfc63cb15b58c80080341de903a167416012267c5af41146fdf21c1ea13c6","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-09T22:22:18Z"}
 {"name":"amr-nb","vers":"0.2.5","deps":[],"cksum":"2756df7d326e3407c9d726140dbd01d01b596db4d2013e0876fae8425e80f0ce","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-29T14:30:05Z"}
+{"name":"amr-nb","vers":"0.2.6","deps":[],"cksum":"cd79e8503bf4b66c9d1d3fa36cdb7368e4e2b00c30fced35b29f3df31a63a6b5","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T23:43:15Z"}
