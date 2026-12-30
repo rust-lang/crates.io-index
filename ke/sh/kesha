@@ -1,1 +1,2 @@
 {"name":"kesha","vers":"0.0.1","deps":[],"cksum":"f7d024efa3466118e588212ef513cb9da99688c80432211ad9bcbebc5548f0e2","features":{},"yanked":false,"pubtime":"2026-12-27T10:19:29Z"}
+{"name":"kesha","vers":"0.0.2","deps":[{"name":"motherbox","req":"^0.2.5","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"fcee673bc56c6698b0170f786546596f18c16c0f7bf9ec6ac1fa3eeae27e2b34","features":{},"yanked":false,"pubtime":"2026-12-30T08:51:21Z"}
