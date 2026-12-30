@@ -1,0 +1,1 @@
+{"name":"dogfood","vers":"0.1.0","deps":[{"name":"proptest","req":"^1","features":["std","bit-set"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"d1907c41a155cb76a10c4a370f96198b688f8faa2df96c3cf5f3d953997f7889","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.98","pubtime":"2026-12-30T09:34:44Z"}
