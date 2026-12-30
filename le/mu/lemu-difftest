@@ -1,0 +1,1 @@
+{"name":"lemu-difftest","vers":"0.2.0","deps":[{"name":"lemu","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"lemu-emulator"}],"cksum":"58a8c576d1d90c61cbf1372a2cec25a22dcc13c062fd5e76f4399eae5bfa08e0","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-30T09:13:30Z"}
