@@ -1,0 +1,1 @@
+{"name":"ccsrv-stop","vers":"1.1.2","deps":[{"name":"libc","req":"^0.2","features":[],"optional":false,"default_features":true,"target":"cfg(unix)","kind":"normal"}],"cksum":"cfc08ffc257d3209a8fc8c981ddd45d0f7a2d41d3bb940cffbbbdd149930e403","features":{},"yanked":false,"pubtime":"2026-12-30T06:56:36Z"}
