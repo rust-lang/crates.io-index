@@ -1,1 +1,2 @@
 {"name":"bare-lattice","vers":"0.1.0","deps":[],"cksum":"1f45ced37fb466080b435ac533840ce1e454a8031fbacfa22cb7f0e678849876","features":{},"yanked":false,"pubtime":"2026-12-30T07:45:37Z"}
+{"name":"bare-lattice","vers":"0.2.0","deps":[],"cksum":"1940e7b149f21f287ac8a52d07c79b2df095012fa34440887b55f38147aabbbd","features":{"crc-nibble":[],"critical-section":[],"default":[]},"yanked":false,"rust_version":"1.79","pubtime":"2026-12-30T09:51:10Z"}
