@@ -9,3 +9,4 @@
 {"name":"abmseed-core","vers":"0.5.0","deps":[],"cksum":"77c5ac8e081cd1251d7379b048b19ff02453c52bf8e3e2efbf0dc63b9237e1cc","features":{},"yanked":false,"pubtime":"2026-12-27T02:38:09Z"}
 {"name":"abmseed-core","vers":"0.6.0","deps":[],"cksum":"a032b0be38ac09651b7fb1521bcc3227586b66ab5344be372d7ed8ff582c18ab","features":{},"yanked":false,"pubtime":"2026-12-27T04:48:45Z"}
 {"name":"abmseed-core","vers":"0.6.1","deps":[],"cksum":"6c429a585e40b2bcc48234d24e5c87850b377ba6d5004ff94e593b6c4bd9c1f9","features":{},"yanked":false,"pubtime":"2026-12-30T09:20:27Z"}
+{"name":"abmseed-core","vers":"0.7.0","deps":[{"name":"rayon","req":"^1.12","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"5f6cc750373561c1ea0a73b67ab8fdd832dee906b1cadd17cd937addcef55c44","features":{},"features2":{"parallel":["dep:rayon"]},"yanked":false,"pubtime":"2026-12-30T22:39:47Z","v":2}
