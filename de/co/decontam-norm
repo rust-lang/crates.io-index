@@ -1,0 +1,1 @@
+{"name":"decontam-norm","vers":"0.1.0","deps":[{"name":"xxhash-rust","req":"^0.8","features":["xxh3"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b3867f0c70d2a3307f6809d108dabdb5e10a0ebf6692521526d04c1baa2f4f74","features":{},"yanked":false,"pubtime":"2026-12-30T06:29:36Z"}
