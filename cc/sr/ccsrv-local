@@ -1,0 +1,1 @@
+{"name":"ccsrv-local","vers":"1.1.2","deps":[{"name":"ccsrv-pipes","req":"^1.1.2","features":[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"normal"}],"cksum":"0f7adabeadcbd3cf8dbec5d655fcd552127985e84c8c1a7714e7797013acb7d2","features":{},"yanked":false,"pubtime":"2026-12-30T08:18:05Z"}
