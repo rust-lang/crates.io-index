@@ -1,1 +1,2 @@
 {"name":"aidens-profile-daemon","vers":"0.1.0","deps":[],"cksum":"9794dddc4d34555fdc60bf602595c7b4e5fcbf860bf9451f5cf633dfe3b36741","features":{},"yanked":false,"rust_version":"1.76","pubtime":"2026-07-05T14:29:46Z"}
+{"name":"aidens-profile-daemon","vers":"0.2.0","deps":[{"name":"aidens-contracts","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9695906eaeee83caa8b210590cd0f05dd4f8076f131307320351233b63e8430a","features":{},"yanked":false,"rust_version":"1.76","pubtime":"2026-12-30T10:42:53Z"}
