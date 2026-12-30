@@ -1,0 +1,1 @@
+{"name":"qwell","vers":"0.0.3","deps":[{"name":"serde_json","req":"^1","features":["preserve_order"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"569cb6ca892bf0837403eeb73b146e6cfe05507f0f6df612c176efbf639b7482","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T17:04:29Z"}
