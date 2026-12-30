@@ -1,0 +1,1 @@
+{"name":"pipit-css","vers":"0.1.0","deps":[{"name":"serde","req":"^1.0.229","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"bea276c67c7b2fce70c4abe37c80bce079471821abc753155820580a4830d8f5","features":{"default":[]},"yanked":false,"rust_version":"1.97.1","pubtime":"2026-12-30T19:00:43Z"}
