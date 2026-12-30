@@ -1,0 +1,1 @@
+{"name":"qrace-control-error","vers":"2027.1.0-rc.3","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b7c58576beda4df559410239e35f826a08e99309c4387344c10231cd35298f56","features":{},"yanked":false,"pubtime":"2026-12-30T09:42:38Z"}
