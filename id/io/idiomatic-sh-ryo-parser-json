@@ -1,1 +1,2 @@
 {"name":"idiomatic-sh-ryo-parser-json","vers":"0.0.0","deps":[],"cksum":"6203deca3b9aa997b1d8466fe221de215135b85f95ca92476817ef5acbfc3d65","features":{},"yanked":true,"pubtime":"2026-12-27T16:10:06Z"}
+{"name":"idiomatic-sh-ryo-parser-json","vers":"0.5.0","deps":[{"name":"ryo_parser","req":"^0.5.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"idiomatic-sh-ryo-parser"}],"cksum":"72ab7ac1d455ee047a0a5918e47d683a6faaa53f5599bb1dafc43c0a7b86e964","features":{},"yanked":false,"rust_version":"1.97","pubtime":"2026-12-30T18:47:04Z"}
