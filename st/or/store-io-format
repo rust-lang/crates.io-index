@@ -17,3 +17,4 @@
 {"name":"store-io-format","vers":"0.7.1","deps":[],"cksum":"555a77c58453ae6bcae5ebb4f227688c65241b7e92a753825037535b66c29505","features":{"__test-oracle":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-27T06:16:27Z"}
 {"name":"store-io-format","vers":"0.8.0","deps":[],"cksum":"31a64acce95ca46bb4caa48149dd976c5c54fa583980ed1b706492536dd7af5f","features":{"__test-oracle":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-27T09:07:15Z"}
 {"name":"store-io-format","vers":"0.8.1","deps":[],"cksum":"27b6deef8354b9df253020bd4dd5621a44c89d6faf328e27b7f8c9a71291cb11","features":{"__test-oracle":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-27T15:10:59Z"}
+{"name":"store-io-format","vers":"0.9.0","deps":[],"cksum":"558dd41754c66a3904b325437c689ad14097748052ebc78d7687e7bc5c98c002","features":{"__test-oracle":[],"default":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-30T03:17:10Z"}
