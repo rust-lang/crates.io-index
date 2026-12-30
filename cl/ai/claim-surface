@@ -4,3 +4,4 @@
 {"name":"claim-surface","vers":"0.1.3","deps":[],"cksum":"55c9fa84022b916ed91e5ff67253db37e299c39693b3983104063121ed6b33c8","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T08:02:23Z"}
 {"name":"claim-surface","vers":"0.1.4","deps":[],"cksum":"bf45181f6e51091d93612c5154fdde3ebdbc8760a36eccb8b9d6217fa6cd9fbd","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T10:00:03Z"}
 {"name":"claim-surface","vers":"0.1.5","deps":[],"cksum":"47e0f9b3dc2518332cfc494f7161d3c029e580ad48142c7522eb9ecf46deaba6","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T13:52:45Z"}
+{"name":"claim-surface","vers":"0.1.6","deps":[{"name":"lexer-conformance-corpus","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"1ca3315ba36aa1adaa49fbf3483176bfe7c5f6249e5832e3c264e150603cb0be","features":{},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T15:52:34Z"}
