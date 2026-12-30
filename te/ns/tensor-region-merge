@@ -1,1 +1,2 @@
 {"name":"tensor-region-merge","vers":"0.1.0","deps":[],"cksum":"486615f890c2c3db23fd1624dfc3e23226008482852afdce9f97c367c7c5fe81","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T11:25:21Z"}
+{"name":"tensor-region-merge","vers":"0.1.1","deps":[],"cksum":"99e3d9b25f9e4927e71eee25d2bd0c67a7a29eb8ad75fc9c58de4d5b6ca63bdc","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T15:00:44Z"}
