@@ -1,1 +1,2 @@
 {"name":"aidens-profile-desktop","vers":"0.1.0","deps":[],"cksum":"5b77d2d12095ff22b4156c51d2d45103907453b586c65477a44b53c83cb045f6","features":{},"yanked":false,"rust_version":"1.76","pubtime":"2026-07-05T14:39:45Z"}
+{"name":"aidens-profile-desktop","vers":"0.2.0","deps":[{"name":"aidens-contracts","req":"^0.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ce370056ac7df8863f352bd3a4ccdc9e9847436934f39f5a17eb319aa689532b","features":{},"yanked":false,"rust_version":"1.76","pubtime":"2026-12-30T10:42:58Z"}
