@@ -1,0 +1,1 @@
+{"name":"oxpage-model","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"01a5aee7eed4a35d951879b524d66b03d488f4faf663afcdc44390d94a783d52","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T02:03:19Z"}
