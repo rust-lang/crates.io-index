@@ -1,2 +1,3 @@
 {"name":"weight-journal","vers":"0.1.0","deps":[],"cksum":"76ef306ff9989e650ecf54657dadc792fe6786fab135a91c36f1f165f87cb56f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T10:43:57Z"}
 {"name":"weight-journal","vers":"0.1.1","deps":[],"cksum":"70b3ea195a15b3d30a0d190f574ecbfef1e75fd8df5993356ea6659dbb656471","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T13:52:57Z"}
+{"name":"weight-journal","vers":"0.1.2","deps":[],"cksum":"82378ca82a79682d0fa581d47cc870f46002a019a553a781a312dc8d5fdef284","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.70","pubtime":"2026-12-30T17:28:30Z"}
