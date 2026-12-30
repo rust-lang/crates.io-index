@@ -2,3 +2,4 @@
 {"name":"ritk-morphology","vers":"0.2.0","deps":[],"cksum":"8a226958b464fffa71f68e88982a43ed9024a7fae56ae4d9d1d76584931c6626","features":{},"yanked":false,"pubtime":"2026-08-11T21:44:57Z"}
 {"name":"ritk-morphology","vers":"0.2.1","deps":[],"cksum":"f04253e01b992f3c45c6956b96f83dd243e3544727daf2b51860e67b4fbc19d9","features":{},"yanked":false,"pubtime":"2026-10-19T19:55:10Z"}
 {"name":"ritk-morphology","vers":"0.2.2","deps":[],"cksum":"c5940fe4328da5b1155b6832b167921500b5418a450ab42c8b52d8ec44d02445","features":{},"yanked":false,"pubtime":"2026-12-27T10:14:11Z"}
+{"name":"ritk-morphology","vers":"0.3.0","deps":[{"name":"moirai-parallel","req":"^0.14.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"a1a61a1c19e9c7063548bb1d9fd11b3a0d99af21102ae0878405ca7fd2c2cf24","features":{},"features2":{"default":["parallel"],"parallel":["dep:moirai-parallel"]},"yanked":false,"pubtime":"2026-12-30T02:08:29Z","v":2}
