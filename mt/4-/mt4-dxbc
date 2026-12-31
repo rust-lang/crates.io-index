@@ -1,2 +1,3 @@
 {"name":"mt4-dxbc","vers":"0.1.0","deps":[],"cksum":"7d6087f5ef12bf9317e0826f1730d13ca64bd176bbacd088bb377b3851083703","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-29T10:37:13Z"}
 {"name":"mt4-dxbc","vers":"0.2.0","deps":[],"cksum":"1038600d5ed3f6ff6949494ee1433635b45de39e3f3b85539d4b79563cdcb189","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-29T12:26:41Z"}
+{"name":"mt4-dxbc","vers":"0.3.0","deps":[{"name":"naga","req":"^31","features":["wgsl-in"],"optional":false,"default_features":false,"target":null,"kind":"dev"}],"cksum":"2c3f1d21a0c6e5c7e8495ad7fe603e32e8c18f451c23cefc7f37aa169e71c037","features":{},"yanked":false,"rust_version":"1.87","pubtime":"2026-12-31T07:01:05Z"}
