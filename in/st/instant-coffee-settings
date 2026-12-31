@@ -1,0 +1,1 @@
+{"name":"instant-coffee-settings","vers":"0.1.0","deps":[{"name":"coffee","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":"cfg(target_os = \"macos\")","kind":"normal","package":"instant-coffee"}],"cksum":"2d148c9288b2d84184ab9e2feb58ddaf40ef33cf0646f4530af14efe38586491","features":{},"yanked":false,"pubtime":"2026-12-31T18:15:40Z"}
