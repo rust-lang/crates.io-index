@@ -1,0 +1,1 @@
+{"name":"canto-audio","vers":"1.0.0-rc.3","deps":[{"name":"rodio","req":"^0.23","features":["playback","mp3","wav","flac","vorbis","mp4"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"0808208af53c29afbc5a9efd4951d332decf72f63d06ea45932306ac5c60a19f","features":{},"yanked":false,"pubtime":"2026-12-31T10:37:12Z"}
