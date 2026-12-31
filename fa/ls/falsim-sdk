@@ -1,0 +1,1 @@
+{"name":"falsim-sdk","vers":"0.9.0-rc.1","deps":[{"name":"serde_json","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ea16262e243aadbde833860d8ea664d5d58c9e735a479693fa6ad8e3ca2072b7","features":{"sancov":[]},"yanked":false,"pubtime":"2026-12-31T22:20:51Z"}
