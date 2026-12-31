@@ -155,3 +155,4 @@
 {"name":"geiserx_ts_dns_wire","vers":"0.72.0","deps":[],"cksum":"7480b14fd401c7366730f9c19ab9db663ed6cbc8facd6594929f868f9a64daba","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-29T23:16:08Z"}
 {"name":"geiserx_ts_dns_wire","vers":"0.72.1","deps":[],"cksum":"52727e9a6e55225fe167375252b90a5434b25b5e2af2f089825e57104fa170cf","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-30T12:09:19Z"}
 {"name":"geiserx_ts_dns_wire","vers":"0.73.0","deps":[],"cksum":"a9ed88bf3b01cd554bae67485d68d852a0026449f5cbe522e1342027a40b021d","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-30T18:33:31Z"}
+{"name":"geiserx_ts_dns_wire","vers":"0.74.0","deps":[],"cksum":"e6c4c47f93376310a6f9507721cf14407a7b1364ed0453f5ec9e55a7e8c5346e","features":{},"yanked":false,"rust_version":"1.94.1","pubtime":"2026-12-31T04:30:37Z"}
