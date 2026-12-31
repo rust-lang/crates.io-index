@@ -27,3 +27,4 @@
 {"name":"thruput-syscall","vers":"0.87.0","deps":[],"cksum":"ceec5c01d0c872d995d602e40ef39bf6ad9c7e1892aa3f907674076a2df88472","features":{"default":[],"syscalls_mock":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-24T22:36:55Z"}
 {"name":"thruput-syscall","vers":"0.88.0","deps":[],"cksum":"42a1ad720b18818752aa995cdaa73191dad5b7d58be3ea57cf77e2856dc54fcb","features":{"default":[],"syscalls_mock":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-27T00:36:40Z"}
 {"name":"thruput-syscall","vers":"0.89.0","deps":[],"cksum":"4c48f07f347dcfb60568695d64cc84500cb71fce3726194dd52d907b352a0fc5","features":{"default":[],"syscalls_mock":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-29T04:21:20Z"}
+{"name":"thruput-syscall","vers":"0.90.0","deps":[],"cksum":"704ca2d962c40126ae3c62784dd7b586dc60a6119ff7798f0bcaaa35076c862a","features":{"default":[],"syscalls_mock":[]},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-31T21:02:36Z"}
