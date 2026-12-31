@@ -8,3 +8,4 @@
 {"name":"nihilurk-strings","vers":"0.6.0","deps":[],"cksum":"d90f34446060812b9857c2cd4dfe0494daf5da8fa870905d7f99e47db1dc75dc","features":{"default":["lang-en"],"lang-en":[],"lang-es":[],"lang-ht":[],"lang-pt":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-10-18T03:01:49Z"}
 {"name":"nihilurk-strings","vers":"0.7.0","deps":[],"cksum":"157ea946cc1b3aa26f629f8e056211223d6f4baea1daceac57b2e275138e8853","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-10-23T12:32:44Z"}
 {"name":"nihilurk-strings","vers":"1.0.0","deps":[],"cksum":"742b1f9ae72110461b1f0b2a5d5f1f2a1b4776a2a851a13e2b4d4df0577981ac","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-10-25T14:38:36Z"}
+{"name":"nihilurk-strings","vers":"1.2.1","deps":[],"cksum":"ab465186a900ced3369f44a086d0e9b7c0a464d466daa8d9df51025a1158c21e","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-31T17:16:45Z"}
