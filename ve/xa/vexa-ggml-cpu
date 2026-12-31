@@ -1,0 +1,1 @@
+{"name":"vexa-ggml-cpu","vers":"0.0.0","deps":[{"name":"ggml","req":"=0.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","package":"vexa-ggml"}],"cksum":"260901cbeccebb674e8105c98fbad509a05cad62ed34f6d8e6e8372b348275df","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-31T09:31:56Z"}
