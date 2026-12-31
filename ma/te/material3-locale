@@ -1,0 +1,1 @@
+{"name":"material3-locale","vers":"0.1.0","deps":[{"name":"sys-locale","req":"^0.3","features":[],"optional":false,"default_features":true,"target":"cfg(any(windows, target_vendor = \"apple\"))","kind":"normal"}],"cksum":"9a1f0a0c374ef4d83a2b0fbe57399a99d402214f5ba9957f7f0eb11c153fda23","features":{},"yanked":false,"rust_version":"1.96","pubtime":"2026-12-31T14:56:54Z"}
