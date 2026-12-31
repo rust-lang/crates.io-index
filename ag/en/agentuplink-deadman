@@ -1,0 +1,1 @@
+{"name":"agentuplink-deadman","vers":"0.2.0","deps":[{"name":"rustix","req":"^1.1.7","features":["fs","process","std"],"optional":false,"default_features":false,"target":"cfg(unix)","kind":"normal"}],"cksum":"701f03c575ac89bae4a36bf68f511a89c832b5c1559df3bd7db8c8c2f543e5f3","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-31T11:42:52Z"}
