@@ -1,0 +1,1 @@
+{"name":"linaria","vers":"0.0.1","deps":[{"name":"linaria-jellyfin","req":"^0.0.1","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"25e9697261765e43533a4706c18d62e9a70f00866eba0d30748e1ea5054ee573","features":{},"features2":{"jellyfin":["dep:linaria-jellyfin"]},"yanked":false,"pubtime":"2026-12-31T21:50:58Z","v":2}
