@@ -1,0 +1,1 @@
+{"name":"bitnum","vers":"0.1.0","deps":[{"name":"bitnum_core","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"52040c5f3c2d79df1c67a2d5c90a5184e5003e1cddf431aeb3dc3370360d29d2","features":{"default":[],"max-4096":["bitnum_core/max-4096"]},"yanked":false,"pubtime":"2026-12-31T12:36:22Z"}
