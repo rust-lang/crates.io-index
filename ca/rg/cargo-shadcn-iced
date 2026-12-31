@@ -3,3 +3,4 @@
 {"name":"cargo-shadcn-iced","vers":"0.2.0","deps":[],"cksum":"d2e82f397714997ac0c61aa971a6a28434c421586230d60892f521fc51be584e","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-10-19T00:43:51Z"}
 {"name":"cargo-shadcn-iced","vers":"0.3.0","deps":[],"cksum":"6b2b89a99c8e75cea2936ffe8a8ec142d97fe825e23efe544ed6d8365585b336","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-10-24T08:31:07Z"}
 {"name":"cargo-shadcn-iced","vers":"0.3.1","deps":[],"cksum":"1e582085eb0d4e927695f64ff0ac435d4e2f129abd7ae9a16f9ee65b8cc78b3f","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-22T08:48:26Z"}
+{"name":"cargo-shadcn-iced","vers":"0.3.2","deps":[{"name":"proptest","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"8615055d4f941fa44819681e44bbae11ad38d2555e7463a06192b28aebee1405","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-31T10:36:46Z"}
