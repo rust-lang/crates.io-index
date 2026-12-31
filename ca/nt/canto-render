@@ -1,0 +1,1 @@
+{"name":"canto-render","vers":"1.0.0-rc.3","deps":[{"name":"wgpu","req":"^31.0.1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b4302bfda13d8ef0a22022f771905bb1aa1c2398b7efd7780a6b4dd600763499","features":{"profiling":["wgpu/counters"]},"yanked":false,"pubtime":"2026-12-31T09:46:43Z"}
