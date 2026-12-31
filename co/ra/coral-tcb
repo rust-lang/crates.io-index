@@ -1,1 +1,2 @@
 {"name":"coral-tcb","vers":"0.1.0-alpha.0","deps":[],"cksum":"0d9ffb91e12645a3481ea217b5fc2539332700a76bd225ec42875c0b403fc549","features":{},"yanked":false,"rust_version":"1.75","pubtime":"2026-12-10T21:38:59Z"}
+{"name":"coral-tcb","vers":"0.1.0","deps":[{"name":"vstd","req":"=0.0.0-2026-12-27-0304","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"2ffaf87cd58de895150e7915555b2a8eab88156d6e4405d8892116b280183452","features":{"mutant":[]},"yanked":false,"pubtime":"2026-12-31T00:41:09Z"}
