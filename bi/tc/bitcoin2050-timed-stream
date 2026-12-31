@@ -1,0 +1,1 @@
+{"name":"bitcoin2050-timed-stream","vers":"1.0.0","deps":[{"name":"rustix","req":"^1.1","features":["event","net"],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"normal"}],"cksum":"a3dbc262addd4a454d585e4dba193a4f8ecbb19fd5cfcbbc2f46926e286109ea","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2026-12-31T17:13:34Z"}
