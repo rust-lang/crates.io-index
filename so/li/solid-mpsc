@@ -2,3 +2,4 @@
 {"name":"solid-mpsc","vers":"1.4.0","deps":[],"cksum":"ac79c5e14de8af833d5d25d67c1b3f6d55bb9d5c4e507da89b465bcb6bf4352a","features":{"fault-injection":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-27T20:17:51Z"}
 {"name":"solid-mpsc","vers":"1.4.1","deps":[],"cksum":"13b6364b077951b984a2fd7a0aaf94b125e7e113e0e1bac123d3a462481b88f2","features":{"fault-injection":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-27T21:32:22Z"}
 {"name":"solid-mpsc","vers":"1.4.2","deps":[],"cksum":"ebbaaa657d2879619d65c0972fdcaca9d6a6544f0a34a70fa44dcb2585b4fb2b","features":{"fault-injection":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-29T10:42:38Z"}
+{"name":"solid-mpsc","vers":"1.4.3","deps":[],"cksum":"fd9ce3bedb8f2162f7e2031264e682bafbaffda4f0b8ae1e35542c5e4f0087f2","features":{"fault-injection":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-31T18:08:16Z"}
