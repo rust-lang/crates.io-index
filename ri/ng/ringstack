@@ -4,3 +4,4 @@
 {"name":"ringstack","vers":"0.3.0","deps":[],"cksum":"07ba5cd581badd253342e31c2944d27e9783cb944ad74223dcd1fa3a18869cf3","features":{},"yanked":false,"pubtime":"2025-03-18T11:37:54Z"}
 {"name":"ringstack","vers":"0.3.1","deps":[],"cksum":"1fb5f9e6d632230f59ba116dd1bf4b82af8069f3c7c5d7f444dbdff64d3870f3","features":{},"yanked":false,"rust_version":"1.57","pubtime":"2026-12-30T14:19:32Z"}
 {"name":"ringstack","vers":"0.4.0","deps":[],"cksum":"d23221c87458a4a3b7f9f5c31ada5e292fbdec187bf75cc2f87dc6f28d56ddbc","features":{},"yanked":false,"rust_version":"1.57","pubtime":"2026-12-31T11:03:44Z"}
+{"name":"ringstack","vers":"0.5.0","deps":[],"cksum":"c40492aece9a5aaf7a46910d05e315e3bfb94eab597efdaf07b38ab7dd62f9b4","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.57","pubtime":"2026-12-31T11:42:37Z"}
