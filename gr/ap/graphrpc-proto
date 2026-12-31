@@ -1,1 +1,2 @@
 {"name":"graphrpc-proto","vers":"0.0.0","deps":[],"cksum":"ccc28b9c9d90796bd6de262e24801ed0b6a284b3fe45dea64dad6ccb3f99b0cd","features":{},"yanked":false,"pubtime":"2026-12-31T02:28:02Z"}
+{"name":"graphrpc-proto","vers":"0.0.1","deps":[],"cksum":"0cd3bfc0e6357710d86250b3dd6d1c80faea4af2e9091c0cd382d65b588a2713","features":{"alloc":[],"default":["std"],"simulation":[],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-12-31T09:51:53Z"}
