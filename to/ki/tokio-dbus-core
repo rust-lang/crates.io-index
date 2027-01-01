@@ -10,3 +10,4 @@
 {"name":"tokio-dbus-core","vers":"0.2.3","deps":[],"cksum":"9bff856aa57de25878666a6f3892e26cab5e38bbe64a1f139224feac23e063c4","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-21T09:38:00Z"}
 {"name":"tokio-dbus-core","vers":"0.2.4","deps":[],"cksum":"dece3cd616b5f8497f5d00dabb0146e34c31650e9a2f0e7d8438c0d62b1c6bd8","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-21T09:42:10Z"}
 {"name":"tokio-dbus-core","vers":"0.2.5","deps":[],"cksum":"39f598d411bed75062e54e9ac5aaf8a371f5fd48bdd7b39ac81d89a962f13a5c","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.90","pubtime":"2026-11-28T20:23:10Z"}
+{"name":"tokio-dbus-core","vers":"0.2.6","deps":[],"cksum":"e3487ec8311def6c8c12079a5eabc9d3a9d5dce8f0cc7e16b8f87843084bc2cf","features":{"alloc":[],"default":["alloc"]},"yanked":false,"rust_version":"1.90","pubtime":"2027-01-01T22:20:45Z"}
