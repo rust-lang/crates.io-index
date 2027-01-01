@@ -2,3 +2,4 @@
 {"name":"zstd_nrp","vers":"0.2.1","deps":[],"cksum":"4627c9fcbde87f9b33a8aff356a30210479b7c1e622ce6ff195ecbc135c82234","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-19T11:02:55Z"}
 {"name":"zstd_nrp","vers":"0.3.0","deps":[],"cksum":"a028c8733696739fbc0812227321c037214920dde569c69ff628ba9f6e7e491b","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-22T18:34:46Z"}
 {"name":"zstd_nrp","vers":"0.4.0","deps":[],"cksum":"98a504b0c54ad3c14045927af916d185320ddf778e1c1d5f48a10909138b4320","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2026-11-30T10:36:40Z"}
+{"name":"zstd_nrp","vers":"0.4.1","deps":[],"cksum":"42297dc3528ab7bb24241962b34d2981465f71f27952ec5d608f76b2e0beb1f7","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-01T11:00:39Z"}
