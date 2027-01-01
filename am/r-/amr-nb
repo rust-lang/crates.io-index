@@ -8,3 +8,4 @@
 {"name":"amr-nb","vers":"0.2.5","deps":[],"cksum":"2756df7d326e3407c9d726140dbd01d01b596db4d2013e0876fae8425e80f0ce","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-29T14:30:05Z"}
 {"name":"amr-nb","vers":"0.2.6","deps":[],"cksum":"cd79e8503bf4b66c9d1d3fa36cdb7368e4e2b00c30fced35b29f3df31a63a6b5","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T23:43:15Z"}
 {"name":"amr-nb","vers":"0.2.7","deps":[],"cksum":"5b6bb9407d40f46959878132f4166fa0e80b9266bea9d236be5f8ae1f41230e6","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-31T15:29:12Z"}
+{"name":"amr-nb","vers":"0.2.8","deps":[],"cksum":"06b005a42482bbb3a47cf3c9da8f1196e7038763d3458707b32b718aa8420dcf","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2027-01-01T17:20:50Z"}
