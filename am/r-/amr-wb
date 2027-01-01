@@ -10,3 +10,4 @@
 {"name":"amr-wb","vers":"0.4.4","deps":[],"cksum":"c0c4fac629f47e005a50b22e39c3133d82fec746e0bcc4a3f044f0e571c57571","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-06T11:12:31Z"}
 {"name":"amr-wb","vers":"0.4.5","deps":[],"cksum":"70cdeb70634c1e94848092176d449e7e37112003fe066a57499cb334b5f5654f","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T23:44:17Z"}
 {"name":"amr-wb","vers":"0.4.6","deps":[],"cksum":"51257eca834671eeaac387bee8cc7f0cdeea43adce077b406c92e56b4478a2b8","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-31T15:29:22Z"}
+{"name":"amr-wb","vers":"0.4.7","deps":[],"cksum":"5c6b830cd22ab84e2968b419fe360de3180da1a1eaffee931c2c60891c0458e6","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2027-01-01T17:28:17Z"}
