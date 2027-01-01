@@ -1,0 +1,1 @@
+{"name":"cookie-inspector-core","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"bd94d0c9a5b8cf298d6c74f79ab3e9f5f0f2cfa6f8d0b9615cb3d91e99909eab","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-01T08:50:49Z"}
