@@ -12,3 +12,4 @@
 {"name":"gwz-repo-contract","vers":"0.0.14","deps":[],"cksum":"2cf6cf692f8cf54dc0507b7a25d0a6353b4f18ffbb5b6c9b8656ec4a956ba5f6","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2026-12-26T06:53:02Z"}
 {"name":"gwz-repo-contract","vers":"0.0.15","deps":[],"cksum":"b35a93f087e159fd23463fe2cfdb2e1df457d1b5d2e83226687f334e5674fb3b","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2027-01-01T07:55:00Z"}
 {"name":"gwz-repo-contract","vers":"0.0.16","deps":[],"cksum":"2eb4055144d846a4e7bdd346866d232d9c4f66001a6a78d6e5f0e9501eca5899","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2027-01-01T11:53:47Z"}
+{"name":"gwz-repo-contract","vers":"0.0.17","deps":[],"cksum":"4c47dd3a8e672ca55b76728b06820d3636cd0f08401403e9a1deadb923e3a28a","features":{"contract-tests":[]},"yanked":false,"rust_version":"1.95","pubtime":"2027-01-01T15:07:03Z"}
