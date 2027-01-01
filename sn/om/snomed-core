@@ -81,3 +81,4 @@
 {"name":"snomed-core","vers":"0.70.0","deps":[],"cksum":"13f03e3fa541949f5b548a541bb982cef6d8bcfec1d450bd2c687b55370cab81","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-30T15:38:59Z"}
 {"name":"snomed-core","vers":"0.70.1","deps":[],"cksum":"e41f0711b6dc922eb1ecd6cbbcdef0588325b19a1d8fb75f15ed79e4bab3d087","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-12-30T16:27:29Z"}
 {"name":"snomed-core","vers":"0.71.0","deps":[],"cksum":"16e2bf880b03492312e253b59eaf476c13a0c75a8a97e3cecc6b41ba7c4e8f5d","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2027-01-01T07:44:26Z"}
+{"name":"snomed-core","vers":"0.71.1","deps":[],"cksum":"aabd69e223c7293d78cd4e1f9f0b8578e552471c7d7eeedcdfda2a7c657fff6e","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2027-01-01T18:21:16Z"}
