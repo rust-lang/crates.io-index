@@ -21,3 +21,4 @@
 {"name":"sql-dialect-fmt-text","vers":"1.28.0","deps":[],"cksum":"9efe4cda586d3ac06574513118bb32ae752d2aa7a2e9a892895bf2197407f812","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-09-27T13:07:07Z"}
 {"name":"sql-dialect-fmt-text","vers":"1.29.0","deps":[],"cksum":"87588ca3273a956c9aa4056815c6174328defee4ddc2c9957579cd3ca555cab4","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-09-27T13:31:24Z"}
 {"name":"sql-dialect-fmt-text","vers":"1.29.2","deps":[],"cksum":"b836aba716d855b764a559811db1ec8bd5d0f2ee42d60a4a6547888f7b131a0a","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-31T03:11:37Z"}
+{"name":"sql-dialect-fmt-text","vers":"1.30.0","deps":[],"cksum":"de3b347c3b73874f2db15c069131306bb1d9a5a2f220166b4191381d2d8cab90","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2027-01-01T13:33:17Z"}
