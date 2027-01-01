@@ -1,0 +1,1 @@
+{"name":"vela-hardware","vers":"0.1.0","deps":[{"name":"sysinfo","req":"^0.40.5","features":["system","gpu"],"optional":false,"default_features":false,"target":"cfg(not(target_arch = \"wasm32\"))","kind":"normal"}],"cksum":"8e056f0d61de32d155478b768908dbd258c5912a80d15f42fe6dad4b0d3c277b","features":{},"yanked":false,"pubtime":"2027-01-01T17:14:32Z"}
