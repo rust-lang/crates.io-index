@@ -1,2 +1,3 @@
 {"name":"ilorin_db","vers":"0.1.0","deps":[],"cksum":"153e3d5b2b3e5deac441c50c2063c17bf0cf49dede919469a876457c2caf6c08","features":{},"yanked":false,"pubtime":"2026-12-28T18:07:27Z"}
 {"name":"ilorin_db","vers":"0.1.1","deps":[],"cksum":"2eb153cf3018bfb5cc9b6af2057a0c901165fc28eb186c819c5ec49a85dff2df","features":{},"yanked":false,"pubtime":"2027-01-01T08:44:57Z"}
+{"name":"ilorin_db","vers":"0.1.2","deps":[{"name":"dirs","req":"^7.0.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"1de55cd275f175eaa210b199fda7217102cd0383fb7522cedfb1ef2415357c9c","features":{},"yanked":false,"pubtime":"2027-01-01T17:29:20Z"}
