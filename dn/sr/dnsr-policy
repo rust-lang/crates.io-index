@@ -1,0 +1,1 @@
+{"name":"dnsr-policy","vers":"0.1.0","deps":[{"name":"dnsr-proto","req":"^0.1.0","features":["std"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"083ad0ae1acb7ea82bef2714052a0da8ffc6e8cf5edd6b1a453322cd31324c88","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2027-01-01T22:38:23Z"}
