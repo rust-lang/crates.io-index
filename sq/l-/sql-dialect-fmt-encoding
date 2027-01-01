@@ -22,3 +22,4 @@
 {"name":"sql-dialect-fmt-encoding","vers":"1.28.0","deps":[],"cksum":"0ed150ddee8576cd97664518139d53e97b79df8b82fb43807ad3416df20e877e","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-09-27T13:07:27Z"}
 {"name":"sql-dialect-fmt-encoding","vers":"1.29.0","deps":[],"cksum":"67977f0c76d7b8b5502635f4eceaa389c214bf92a3b28c6edf1d1039b87f6bad","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-09-27T13:31:48Z"}
 {"name":"sql-dialect-fmt-encoding","vers":"1.29.2","deps":[],"cksum":"e228247b114cfbc9b2afd3f612270353a2ba05c16cf6422eebb461c3f3865a8f","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2026-12-31T03:12:00Z"}
+{"name":"sql-dialect-fmt-encoding","vers":"1.30.0","deps":[],"cksum":"53735159d059d407de528bbbefb27c4b0832132c6e7102b23248718766d31ec0","features":{},"yanked":false,"rust_version":"1.94","pubtime":"2027-01-01T13:33:45Z"}
