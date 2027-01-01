@@ -1,0 +1,1 @@
+{"name":"qbremote","vers":"0.1.0","deps":[{"name":"qbt-qt","req":"^0.1.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"15ee6cc1d8f4196df58d12633223078a19323cbb8606675be4bacf4cc22d9397","features":{"test-hooks":["qbt-qt/test-hooks"]},"yanked":false,"pubtime":"2027-01-01T05:30:43Z"}
