@@ -25,3 +25,4 @@
 {"name":"ps2-memcard","vers":"0.12.0","deps":[],"cksum":"1a4aa2f2a9a80cc494ef4637608fe4e2af0c0c3b74d74b2233a165733342a00e","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-07T18:44:53Z"}
 {"name":"ps2-memcard","vers":"0.13.0","deps":[],"cksum":"4f53910b639921ff6bd402020daf6594be023cfab2e3923bb1cf01a0f3630b0e","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-17T00:49:13Z"}
 {"name":"ps2-memcard","vers":"0.14.0","deps":[],"cksum":"e549880419625037e6b0bff1ab42ce00efb55d2f7000c459f9bf7cec36291716","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T20:19:32Z"}
+{"name":"ps2-memcard","vers":"0.14.1","deps":[],"cksum":"30d1afaf5126702eaa3c44a6c551d8929f1c76ba4ba26a47c7ecc989b188a930","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2027-01-01T01:15:06Z"}
