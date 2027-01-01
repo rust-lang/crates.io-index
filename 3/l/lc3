@@ -2,3 +2,4 @@
 {"name":"lc3","vers":"0.2.0","deps":[],"cksum":"91d3a80700d0fa4663075ad33b400b8e0e067a9f289f92889778a38d8c1509da","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-11-21T12:53:55Z"}
 {"name":"lc3","vers":"0.2.1","deps":[],"cksum":"7c6f946a0335a71d40f50e80b7813659944b9ba2c4f4fdec1ed8864ee130847c","features":{},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-29T15:33:56Z"}
 {"name":"lc3","vers":"0.2.2","deps":[],"cksum":"8ca3875d4b91a7bf28846fba138c1182b45065b76c2bd8d78a25b22c5779a9ad","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2026-12-30T23:44:36Z"}
+{"name":"lc3","vers":"0.2.3","deps":[],"cksum":"683e6d126d589e91732484cf3a385007a972ffb045d0c101420e409d4ab08792","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.88","pubtime":"2027-01-01T17:32:48Z"}
