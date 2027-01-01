@@ -1,2 +1,3 @@
 {"name":"kodecs-yuv","vers":"0.1.0","deps":[],"cksum":"68f4b3bbf43e9dac8523b798d1ae6ef700c1b96f49048cd063e524fa6874889d","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-28T17:02:58Z"}
 {"name":"kodecs-yuv","vers":"0.2.0","deps":[],"cksum":"b517f78543d530c15bd4a68882114d8c9944f19abade84e17a8004a0a0350ab6","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-29T17:08:26Z"}
+{"name":"kodecs-yuv","vers":"0.2.1","deps":[{"name":"swole","req":"^0.3.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"c27b452b52fd92de432ef45fcbbab1c6dd5fc9797cd7ad6be68eac3d3ee523f9","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2027-01-01T15:39:43Z"}
