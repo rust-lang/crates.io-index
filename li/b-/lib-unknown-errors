@@ -10,3 +10,4 @@
 {"name":"lib-unknown-errors","vers":"0.8.1","deps":[],"cksum":"9636cdb95d3a4c8abe9669bb06f61378eee6106982eb4c1926fd53fa7e667bcd","features":{"alloc":[],"default":[]},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-13T06:29:18Z"}
 {"name":"lib-unknown-errors","vers":"0.9.0","deps":[],"cksum":"d7bdae437a6ffd960c22f976b29ed74e181e9322df69b8a8b4565c11b02cfbe2","features":{"alloc":[],"default":[]},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-18T07:38:29Z"}
 {"name":"lib-unknown-errors","vers":"0.9.1","deps":[],"cksum":"d86c7074ff395e97a3d3a35a0b2240d984e5235d2c7425c9a96935d31bb0a0a9","features":{"alloc":[],"default":[]},"yanked":false,"rust_version":"1.92","pubtime":"2026-12-22T11:54:38Z"}
+{"name":"lib-unknown-errors","vers":"0.10.0","deps":[],"cksum":"2d96b2858e972eb9c72098b6f5aab600e446a25f9d2de2eb4791c68c9807d23c","features":{"alloc":[],"default":[]},"yanked":false,"rust_version":"1.92","pubtime":"2027-01-01T13:35:03Z"}
