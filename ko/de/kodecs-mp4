@@ -1,2 +1,3 @@
 {"name":"kodecs-mp4","vers":"0.1.0","deps":[],"cksum":"eb249da4a9cb8c85015e8e08947ede049b1d8542903898d90dbe2964b478a5d2","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-28T17:01:38Z"}
 {"name":"kodecs-mp4","vers":"0.2.0","deps":[],"cksum":"936f863e2994e3a4661571550c976143ea7112fc25038516b4e18d498c8b3b4e","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2026-12-29T17:06:59Z"}
+{"name":"kodecs-mp4","vers":"0.3.0","deps":[{"name":"klaw","req":"^0.8","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"35920fc89f142529d93778b6151ae4bb9355bb826e05bc29f5b69dd34cbfc045","features":{},"yanked":false,"rust_version":"1.91","pubtime":"2027-01-01T15:37:52Z"}
