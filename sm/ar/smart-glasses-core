@@ -1,0 +1,1 @@
+{"name":"smart-glasses-core","vers":"0.2.0","deps":[{"name":"uniffi","req":"=0.33.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"74ea9e3072143e3eaefafdcf3f91114d02f3ca34271e9505a408a5784b63d2f6","features":{},"features2":{"uniffi":["dep:uniffi"]},"yanked":false,"rust_version":"1.101","pubtime":"2027-01-01T14:25:07Z","v":2}
