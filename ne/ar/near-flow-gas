@@ -1,0 +1,1 @@
+{"name":"near-flow-gas","vers":"0.1.0","deps":[{"name":"serde","req":"^1","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"58f40eaa5e117fe5b9faa889d091a091feb2afc17d6ff3d291a44521a0719f97","features":{},"yanked":false,"rust_version":"1.95","pubtime":"2027-01-01T17:49:18Z"}
