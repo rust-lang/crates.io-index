@@ -3,3 +3,4 @@
 {"name":"verdict-log","vers":"0.1.2","deps":[],"cksum":"00ad8672d7b5bf4721c3fca98ab880151a46567cc85c7f43ac735794d2db5ee9","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-30T08:02:38Z"}
 {"name":"verdict-log","vers":"0.1.3","deps":[],"cksum":"2526804d76de011c92482425dc5b22cab86ccb52f48a1f5889207412fd731bfd","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-30T10:10:41Z"}
 {"name":"verdict-log","vers":"0.1.4","deps":[],"cksum":"356c700cd19a3ecb88cae2379e47450f45ff188187a580c282e6d50b3469f4ac","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-30T14:55:11Z"}
+{"name":"verdict-log","vers":"0.1.5","deps":[],"cksum":"9a48f88f0705e479cdc216dec8e60076aa121dce638ebee7fdec91087a2d2064","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.85","pubtime":"2027-01-01T04:59:35Z"}
