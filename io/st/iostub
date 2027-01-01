@@ -1,2 +1,3 @@
 {"name":"iostub","vers":"0.1.0","deps":[],"cksum":"989bec84a55a5723bc39798341fede9a7591ce2f393d103503671b56aaa6fff4","features":{},"yanked":false,"pubtime":"2024-12-24T15:27:05Z"}
 {"name":"iostub","vers":"0.2.0","deps":[],"cksum":"12e89c658364612c79d9bd700df408cbee5f9b5bd9ad93476cd3cb74b543cf7a","features":{},"yanked":false,"pubtime":"2024-12-24T15:30:57Z"}
+{"name":"iostub","vers":"0.3.0","deps":[{"name":"embedded-io","req":"^0.6.1","features":["std"],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"0b8a4ff4b7850de33cdb1d2ff4eaa3b664be9e8a9f7e4c82906ebd3a38e8bcb0","features":{"embio":["embedded-io"]},"yanked":false,"pubtime":"2027-01-01T14:33:16Z"}
