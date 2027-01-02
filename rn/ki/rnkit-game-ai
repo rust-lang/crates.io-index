@@ -1,0 +1,1 @@
+{"name":"rnkit-game-ai","vers":"0.4.4","deps":[{"name":"bevy","req":"=0.20.1","features":["std","async_executor"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"79abfacb08c5fee993905f0b8f17837149f43b9e7f7c0788c90440263f1811fa","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2027-01-02T06:13:43Z"}
