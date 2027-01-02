@@ -1,1 +1,2 @@
 {"name":"petunia-jpeg","vers":"0.1.2","deps":[],"cksum":"c9a6978e331689816a1df1a89e64404f8d908316bba69e1a2532a91f98020297","features":{},"yanked":false,"rust_version":"1.93","pubtime":"2026-12-07T22:26:50Z"}
+{"name":"petunia-jpeg","vers":"0.2.0","deps":[{"name":"petunia-kernels","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"9f22c8563e32c6b01e61b7a61cacbc3dc3b70755e13983cdf449f6e97fee1907","features":{},"yanked":false,"rust_version":"1.93","pubtime":"2027-01-02T04:33:04Z"}
