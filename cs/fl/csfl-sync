@@ -5,3 +5,4 @@
 {"name":"csfl-sync","vers":"0.2.0","deps":[],"cksum":"47cd56c49dbd38c6d2e03d0e88906981976f7f15454b42ee6d10b2dfe559392d","features":{"default":[],"signing":[],"std":[]},"yanked":false,"pubtime":"2026-12-30T18:52:29Z"}
 {"name":"csfl-sync","vers":"0.3.0","deps":[],"cksum":"218392a354d59376f88792bb07a1e3e1180a63e600ed01f5b11d10872d4cbc72","features":{"canfd":[],"default":[],"signing":[],"std":[]},"yanked":false,"pubtime":"2026-12-31T02:44:39Z"}
 {"name":"csfl-sync","vers":"0.3.1","deps":[],"cksum":"c4b9c9e5e60c1a7b288196af19dd6f6c8775fdda7c6d450987acf60781f872a1","features":{"canfd":[],"default":[],"signing":[],"std":[]},"yanked":false,"rust_version":"1.87","pubtime":"2027-01-01T03:09:57Z"}
+{"name":"csfl-sync","vers":"0.3.2","deps":[],"cksum":"dd08e169df33869ac7b119c7f4aee35c46e5c6ad95112be2039d8b4535c4bd69","features":{"canfd":[],"default":[],"signing":[],"std":[]},"yanked":false,"rust_version":"1.87","pubtime":"2027-01-02T03:35:04Z"}
