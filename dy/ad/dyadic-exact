@@ -1,2 +1,3 @@
 {"name":"dyadic-exact","vers":"0.1.0","deps":[],"cksum":"463a1fd36e99370a016b9d5feebddd6621cdd903992d62f2c1d807d6999014cc","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.74","pubtime":"2026-12-31T00:28:57Z"}
 {"name":"dyadic-exact","vers":"0.2.0","deps":[],"cksum":"5a3bace4784280c746e35d0f418f7a0de5e5e093bee863df3c3cbf25adcde60d","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.74","pubtime":"2027-01-01T03:10:03Z"}
+{"name":"dyadic-exact","vers":"0.2.1","deps":[],"cksum":"56f599a93b1f88978ca2446207450f0cb3168692f1ecc3083204a2d433d62f06","features":{"default":["std"],"std":[]},"yanked":false,"rust_version":"1.74","pubtime":"2027-01-02T03:36:29Z"}
