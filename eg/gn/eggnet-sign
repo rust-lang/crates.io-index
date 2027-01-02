@@ -1,0 +1,1 @@
+{"name":"eggnet-sign","vers":"0.1.0","deps":[{"name":"aws-lc-rs","req":"=1.19.0","features":["non-fips","alloc"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"8d0b2e5db905b602ce863c9c15ffad6d0aac72391f4bb918443df04f31882194","features":{},"yanked":false,"rust_version":"1.89","pubtime":"2027-01-02T07:50:27Z"}
