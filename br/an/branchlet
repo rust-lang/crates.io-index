@@ -1,0 +1,1 @@
+{"name":"branchlet","vers":"0.1.0","deps":[{"name":"branchlet-flow","req":"^0.1.0","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"}],"cksum":"b189956217c56ccf598fe7a43683122c28d8692832d57e7b5e60b838ec1ef07e","features":{},"features2":{"flow":["dep:branchlet-flow"]},"yanked":false,"pubtime":"2027-01-02T06:10:02Z","v":2}
