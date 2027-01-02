@@ -1,0 +1,1 @@
+{"name":"keyway","vers":"0.0.0","deps":[{"name":"equivalent-flipped","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"515012a74cad8865576896c07a90261d9083169308d3565836690f4ff3578616","features":{"alloc":[],"default":["std"],"std":[]},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-02T05:55:03Z"}
