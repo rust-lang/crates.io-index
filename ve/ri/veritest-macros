@@ -1,1 +1,2 @@
 {"name":"veritest-macros","vers":"0.1.0","deps":[],"cksum":"3e27917186c91626f61f696e55d607361414f7b324f1a61dcb9d2ef0544ac22d","features":{},"yanked":false,"rust_version":"1.82","pubtime":"2027-01-01T09:41:40Z"}
+{"name":"veritest-macros","vers":"0.1.1","deps":[],"cksum":"8caef87f214fe3dcd9a89ad025678f798dc388a68152b56778f93766875bcfe8","features":{"always-check-contracts":[],"default":[]},"yanked":false,"rust_version":"1.82","pubtime":"2027-01-02T04:27:20Z"}
