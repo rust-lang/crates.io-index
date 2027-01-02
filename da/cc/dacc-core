@@ -10,3 +10,4 @@
 {"name":"dacc-core","vers":"1.0.0","deps":[],"cksum":"97b28fa2627c0a875d2a2fbe03997e952704cac7c0b542ccb50253d3315844ee","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2026-10-18T15:32:35Z"}
 {"name":"dacc-core","vers":"1.1.0","deps":[],"cksum":"0591fca414801968526efe130b4c738ae14e2fa4aa47e4e6d83e22e1c1dbc294","features":{},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-14T01:36:01Z"}
 {"name":"dacc-core","vers":"1.2.0","deps":[],"cksum":"bc142676d74be1224aa94a4c9aaa8db6a0b7efa9807ec60ae6522e67e63f1cc1","features":{"test-helpers":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2026-12-23T11:35:22Z"}
+{"name":"dacc-core","vers":"1.3.0","deps":[],"cksum":"2656fa91d2f5cfaff2d58c4bce2bbcccfe97dbab4ead1f03d185947acba5d160","features":{"test-helpers":[]},"yanked":false,"rust_version":"1.99.1","pubtime":"2027-01-02T04:14:54Z"}
