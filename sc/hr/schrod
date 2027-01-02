@@ -5,3 +5,4 @@
 {"name":"schrod","vers":"1.1.3","deps":[],"cksum":"19902b9f1afc33d90c4487e51f49b3e03dd99463cbda259cf957418b3ba5ef9f","features":{},"yanked":false,"pubtime":"2026-07-31T03:06:17Z"}
 {"name":"schrod","vers":"1.1.4","deps":[],"cksum":"bb07ab96e817b7028ff0f3d48efb1349d686c6d3dbaa56ebca66a7a4afc0029c","features":{},"yanked":false,"pubtime":"2026-08-01T16:46:30Z"}
 {"name":"schrod","vers":"1.2.4","deps":[{"name":"serde","req":"^1.0.229","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"ac9c5b572e5f6e1b41f4b9027afd168f394e8f60178a4a17530940cec4a8c894","features":{},"yanked":false,"pubtime":"2026-11-02T01:31:30Z"}
+{"name":"schrod","vers":"2.0.0","deps":[{"name":"serde","req":"^1.0.229","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"8c908d8325f76bd32942dc0bf76601238154ae1fd0c8398feaf52fb95fbb3c5e","features":{},"yanked":false,"pubtime":"2027-01-02T03:00:55Z"}
