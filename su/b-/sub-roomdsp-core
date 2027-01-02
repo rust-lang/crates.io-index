@@ -1,0 +1,1 @@
+{"name":"sub-roomdsp-core","vers":"0.3.1","deps":[{"name":"libm","req":"^0.2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"c537524d7b3885d8c24fcda6ff63fc555b1dacb0e14555a9bb92e196d143a77b","features":{"alloc":[],"default":[],"simd":[],"std":["alloc"]},"yanked":false,"rust_version":"1.89","pubtime":"2027-01-02T11:33:16Z"}
