@@ -1,0 +1,1 @@
+{"name":"lattice-encoder-embeddinggemma2","vers":"0.25.0","deps":[{"name":"lattice-encoder","req":"^0.25.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"cd0216e9810c55d7f53a0b50f8a579afa5b7c5eeb80af08be211b4fcdb7cfa76","features":{"write":[]},"yanked":false,"rust_version":"1.93","pubtime":"2027-01-02T09:53:06Z"}
