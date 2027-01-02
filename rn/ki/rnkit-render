@@ -1,0 +1,1 @@
+{"name":"rnkit-render","vers":"0.4.4","deps":[{"name":"bevy","req":"=0.20.1","features":["std","async_executor"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"ddd6cd3fd5bed9efd9f9c7425e4fdf03f83cb229508d35303e78702eb7b42139","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2027-01-02T08:13:42Z"}
