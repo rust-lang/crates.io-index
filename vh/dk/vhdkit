@@ -1,2 +1,3 @@
 {"name":"vhdkit","vers":"0.1.0","deps":[],"cksum":"1b0c3f105bbf326a41291a075b4bdecfbcbaba101f0c73c15c6e398622cb060c","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-05T16:44:48Z"}
 {"name":"vhdkit","vers":"0.1.1","deps":[],"cksum":"dac8679150d14fab61004447f9e34948639c53826fa4dc14a2ea5d9e2598f48d","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-14T07:09:27Z"}
+{"name":"vhdkit","vers":"0.2.0","deps":[],"cksum":"069173e410c85c806e6c5a8f5eb1329b94360ab9b54ef716cc2a10e541b572e9","features":{"write":[]},"yanked":false,"rust_version":"1.85","pubtime":"2027-01-02T08:11:29Z"}
