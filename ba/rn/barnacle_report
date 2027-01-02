@@ -20,3 +20,4 @@
 {"name":"barnacle_report","vers":"0.5.4","deps":[],"cksum":"599f357d9fc1cc3a33f13b3bf9667017a8fc1feb01285e2c65fb51f2bcf912fd","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-02T04:43:40Z"}
 {"name":"barnacle_report","vers":"0.6.0","deps":[],"cksum":"8a291961c2867ba227503adb2cac31929483fa2275c2d9ad66ab3224167148e3","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-02T04:49:24Z"}
 {"name":"barnacle_report","vers":"0.7.0","deps":[],"cksum":"155127baf956dfcb6aaf0e47d7d317c53dc890732767073cdee08ace7bd35782","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-02T07:33:12Z"}
+{"name":"barnacle_report","vers":"0.8.0","deps":[{"name":"barnacle_core","req":"^0.8.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"d9cc9b7648f1157bdf238c63026bf36c24804fb53ee1814b10358165606db22d","features":{},"yanked":false,"rust_version":"1.100","pubtime":"2027-01-02T09:12:21Z"}
