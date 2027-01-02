@@ -1,0 +1,1 @@
+{"name":"mold-coff-arm64","vers":"3.2.0","deps":[{"name":"mold-coff","req":"=3.2.0","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal"}],"cksum":"161449a8aafcfe9d899999b4da6650aa243ed9aa8d11de954c1e198f3ffb25fc","features":{},"yanked":false,"rust_version":"1.99","pubtime":"2027-01-02T06:52:12Z"}
