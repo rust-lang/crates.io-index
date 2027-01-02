@@ -1,0 +1,1 @@
+{"name":"rnkit-game-animation","vers":"0.4.4","deps":[{"name":"bevy","req":"=0.20.1","features":["std","async_executor"],"optional":false,"default_features":false,"target":null,"kind":"normal"}],"cksum":"cdea9450460200fb1c58794f73510d59d74a8dc769adbc3dbfb30f90c28b0789","features":{},"yanked":false,"rust_version":"1.97.1","pubtime":"2027-01-02T06:43:42Z"}
